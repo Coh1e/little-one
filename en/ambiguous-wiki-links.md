@@ -25,8 +25,8 @@ The xie report records backlink removal and recovery on Windows and WSL Ubuntu. 
 
 ## Related
 
-- [When are two files the same?](file-identity.md) After you resolve a path, decide whether progress follows a copy.
-- [Does a package contain the intended release?](verifying-release-packages.md) Check links against the delivered directory.
-- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) Check resolution after the candidate set changes.
+- [When are two files the same?](file-identity.md) An explicit path resolves the link. If it points to a copy, should that copy inherit reading progress?
+- [Does a package contain the intended release?](verifying-release-packages.md) A local link works. Will it still open if a translation is missing from the package? Check the extracted files.
+- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) Adding a namesake leaves the source text intact. Which parsed data can stay and which links need a new decision?
 
 [↩ Temple](README.md)

@@ -10,8 +10,16 @@
 - **双向链接**。用正文中的 Markdown 链接连接前提、后续问题或反例。写清读者为什么要沿链接继续读。新增或修改链接时，从目标笔记查回来源。反向阅读也有价值时，在目标笔记中补上回链，说明反向关系。
 - **受控中英文**。英文参照 ASD-STE100（Simplified Technical English，STE）。中文借鉴 STE 的术语和句法原则，按中文习惯写短句。同一概念在每种语言中固定用一个术语。一句只写一个动作或判断。写明谁在什么条件下做什么，以及怎样判断结果。中英文逐项核对结论、适用范围、证据和链接。
 
+## 索引和关联
+
+- 每个主题在问题索引中出现一次。保留症状、工具名和常用检索词。用一两句说明核心判断和适用边界。操作教程优先写清入口和排查条件。
+- 漫游给出起点和方向。沿实际链接走一遍，确认读者能抵达提到的问题。起点也要列入问题索引。
+- 关联说明应指出下一篇能补足的前提、解释的差异或验证的反例。分别从两端阅读，按各自的问题说明理由。只在有帮助时添加回链，不设数量要求。两种语言的目标保持一致。
+
 仅在获准维护时编辑。仓库全部公开。只收录可公开的证据和可独立验证的示例。同步更新双语索引。提交前核对差异。可运行 node check.mjs 检查结构。
 
 ## Editing
 
 Edit only when authorized. All files are public. Use one note per question. Include conditions, evidence, checks and counterexamples. Explain related links. Use consistent terms and short sentences. Match claims, limits and links across languages. Update both indexes. Review the diff and optionally run node check.mjs.
+
+List each topic once under Questions. Keep searchable symptoms and tool names. Give the main decision and its limits. Walk each trail from its starting note. Explain what the next note adds in each direction. Match link targets across languages. Add links for a reason, without quotas.

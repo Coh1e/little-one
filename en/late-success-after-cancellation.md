@@ -35,8 +35,8 @@ The Unsleep model tests inject late results. The cited Windows code reports resu
 
 ## Related
 
-- [How can automation preserve a manual action?](automation-feedback-loops.md) Identify the action if cleanup generates another notification.
-- [Why read output after closing stdin?](reading-after-stdin-eof.md) A child can continue after input ends.
-- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) A cancelled scan can leave the last complete result in place.
+- [How can automation preserve a manual action?](automation-feedback-loops.md) If cleanup triggers a notification, how can you recognize your own action without suppressing a new user request?
+- [Why read output after closing stdin?](reading-after-stdin-eof.md) Stopping a wait does not guarantee the work has stopped. What can a child still send after its input closes?
+- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) Why can you discard a partial scan after cancellation but still have to deal with a request that keeps the screen on?
 
 [↩ Temple](README.md)

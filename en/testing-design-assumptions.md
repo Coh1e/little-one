@@ -21,6 +21,6 @@ This is a proposed comparison. No user study took place.
 
 ## Related
 
-- [How can a write preserve later edits?](preserving-later-edits.md) Check for edits made during preview before you apply an old candidate.
+- [How can a write preserve later edits?](preserving-later-edits.md) An author changes the opening while trying two endings. How can you detect that edit before accepting an earlier draft?
 
 [↩ Temple](README.md)

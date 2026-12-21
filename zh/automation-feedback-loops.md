@@ -23,7 +23,7 @@
 
 ## 关联
 
-- [中文输入法怎样避免重复上屏？](ime-single-commit.md) 用两次相同输入检验按内容去重的风险。
-- [取消之后收到成功回调怎么办？](late-success-after-cancellation.md) 若通知到达时操作已取消，先核对外部影响。
+- [中文输入法怎样避免重复上屏？](ime-single-commit.md) 同一路径可能对应两次移动。怎样用连续输入两个「好」检验同一种误判？
+- [取消之后收到成功回调怎么办？](late-success-after-cancellation.md) 即使认出了自己的通知，用户也可能已取消操作。已经生效的请求该怎样收尾？
 
 [↩ 圣殿](README.md)

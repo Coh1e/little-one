@@ -16,8 +16,8 @@ www-kdbx `02a8345` 的[候选数据校验与回读比对](https://github.com/Coh
 
 ## 关联
 
-- [关闭输入后，为什么还要读取子进程输出？](reading-after-stdin-eof.md) 若字节来自子进程，确认调用方收到了末尾数据。
+- [关闭输入后，为什么还要读取子进程输出？](reading-after-stdin-eof.md) 回读一致却少了末尾数据？如果字节来自子进程，检查调用方何时停止读取。
 - [如何避免覆盖后续修改？](preserving-later-edits.md) 写入前确认目标仍可覆盖。
-- [怎样证明一次保存没有丢失数据？](verifying-saved-data.md) 字节一致后，再查生成阶段是否丢失字段。
+- [怎样证明一次保存没有丢失数据？](verifying-saved-data.md) 回读的每个字节都对，附件却不见了。怎样发现写入前就漏掉的内容？
 
 [↩ 圣殿](README.md)

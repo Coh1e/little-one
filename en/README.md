@@ -10,23 +10,25 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 
 - Identity and intent · [From a copied file to repeated input](file-identity.md)
 - Time and evidence · [From a write conflict to independent verification](preserving-later-edits.md)
+- Late answers · [From a cancelled request to a stale note index](late-success-after-cancellation.md)
+- What counts as success? · [From writing the right bytes to shipping the right version](checking-write-bytes.md)
 
 ## Questions
 
-- [How can you tell whether users need an abstraction?](testing-design-assumptions.md) · Repeat the task without the abstraction. Compare missed edits, unintended changes and repairs to identify which rules users need.
-- [When are two files the same?](file-identity.md) · Choose the identity key per record. Key reading progress by content digest, backup chains by file entry and versions within a chain by content.
-- [How can an editor commit an IME result once?](ime-single-commit.md) · Commit at most once per composition. Preview before completion. Cancel on empty output. Preserve identical text across rounds.
-- [How can automation preserve a manual action?](automation-feedback-loops.md) · Match by operation ID, target and expected effect. Suppress only a match. Clear suppression on failure or timeout.
-- [What if success arrives after cancellation?](late-success-after-cancellation.md) · Drop stale pure results. Reconcile acquired resources against current intent. Recheck before cleanup. Mark failed releases unconfirmed.
-- [Why read output after closing stdin?](reading-after-stdin-eof.md) · Drain stdout and stderr concurrently. After closing stdin, read both to EOF. Collect exit status independently.
-- [What did a save preserve?](verifying-saved-data.md) · Use an independent reader to check fields, attachments and history against the input list.
-- [Does a package contain the intended release?](verifying-release-packages.md) · Derive a manifest from the selected commit. Check omissions, extras, changed contents and relative links inside the package.
-- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) · In xie, prefer the local directory. Otherwise require one match in the notebook.
-- [How can a write preserve later edits?](preserving-later-edits.md) · Compare the current destination with the version at open. Keep both copies on conflict.
-- [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) · Windows Terminal → CMD /d /k → start.cmd → Clink. Route configuration to XDG_CONFIG_HOME, history to XDG_STATE_HOME and zoxide data to XDG_DATA_HOME.
-- [Did the destination receive the bytes from this write?](checking-write-bytes.md) · Compare the destination digest with the digest for this write.
-- [How can you identify manual edits after deployment?](restoring-settings.md) · Use the deployment result to detect later edits. Use the backup to recover old values.
-- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) · Reuse parsed text. Resolve targets against the complete candidate list.
-- [How can Clink search files, history and directories?](clink-search.md) · Check the script path, search commands and shortcuts.
-- [How can Clink show the prompt below the current path?](clink-prompt.md) · Use a Lua filter to show the path and prompt on separate lines.
-- [How can CMD show only five system details at startup?](cmd-fastfetch.md) · Check the five fields before adding the command to the startup script.
+- [How can you tell whether users need an abstraction?](testing-design-assumptions.md) · Ask an author to try two endings without the abstraction. Compare missed edits and the effort to fix them before adding rules to keep text in sync.
+- [When are two files the same?](file-identity.md) · Identical copies can share reading progress. A backup history follows a file entry, with content digests identifying versions within it.
+- [How can an editor commit an IME result once?](ime-single-commit.md) · Commit at most once per IME composition. If the user confirms 好 in two rounds, the editor should keep 好好.
+- [How can automation preserve a manual action?](automation-feedback-loops.md) · An automatic archiver needs to recognize a file the user moved back. Another action can affect the same path moments later.
+- [What if success arrives after cancellation?](late-success-after-cancellation.md) · After cancellation, a stale query result can be discarded. If a request already keeps the screen on, check what the user wants now.
+- [Why read output after closing stdin?](reading-after-stdin-eof.md) · A child can still write after stdin closes. Even after exit, the stdout and stderr pipes may still hold data.
+- [What did a save preserve?](verifying-saved-data.md) · Use an independent reader to check fields, attachments and history against a list. A matching writer and reader can both miss the same field.
+- [Does a package contain the intended release?](verifying-release-packages.md) · List the expected files from the selected commit. A manifest built from the package alone cannot reveal files that never made it in.
+- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) · xie prefers notes in the same directory. Add a file with the same name and a wiki link may still open, but lead to a different note.
+- [How can a write preserve later edits?](preserving-later-edits.md) · Compare the file with its version at open to avoid overwriting edits from another window. The draft already includes your own changes.
+- [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) · Trace startup from Windows Terminal through start.cmd to Clink. Use XDG directories to separate configuration, command history and zoxide data.
+- [Did the destination receive the bytes from this write?](checking-write-bytes.md) · Compare the digest of the file read back with that of the bytes sent. A match cannot rule out fields lost before the write.
+- [How can you identify manual edits after deployment?](restoring-settings.md) · To preserve manual edits, compare settings with the result of automated deployment. A backup taken before deployment only records the old values.
+- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) · Reuse the parsed text of unchanged notes. Adding a note with the same name can change which backlinks belong to each target.
+- [How can Clink search files, history and directories?](clink-search.md) · Use Ctrl+R with fzf for command history in Clink. Add fd for files and directories. Check the script path if shortcuts fail.
+- [How can Clink show the prompt below the current path?](clink-prompt.md) · Use prompt.lua to put the path and prompt on separate lines. Check which directory Clink loads before editing the script.
+- [How can CMD show only five system details at startup?](cmd-fastfetch.md) · Choose five fastfetch fields in config.jsonc. Verify the output on its own before adding the command to the CMD startup script.

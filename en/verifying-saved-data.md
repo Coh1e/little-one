@@ -28,7 +28,7 @@ The www-kdbx edit test restores the record after an edit. The save test writes t
 
 ## Related
 
-- [Did the destination receive the bytes from this write?](checking-write-bytes.md) First exclude a stale destination.
-- [Does a package contain the intended release?](verifying-release-packages.md) An independent list also detects missing package files.
+- [Did the destination receive the bytes from this write?](checking-write-bytes.md) An independent reader reports a missing field. First check whether it read the bytes just produced or an older version.
+- [Does a package contain the intended release?](verifying-release-packages.md) An input list can reveal a missing attachment. Where should the expected file list for a release come from?
 
 [↩ Temple](README.md)

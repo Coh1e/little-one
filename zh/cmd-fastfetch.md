@@ -42,5 +42,6 @@ fastfetch --config "%XDG_CONFIG_HOME%\fastfetch\config.jsonc"
 ## 关联
 
 - [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 单独运行成功后，核对启动脚本中的调用位置。
+- [恢复配置时怎样识别部署后的手工修改？](restoring-settings.md) 部署五项输出后又手工增减了字段。只凭原配置的备份，能认出这些改动吗？
 
 [↩ 圣殿](README.md)

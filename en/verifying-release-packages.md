@@ -16,7 +16,7 @@ This is a proposed test. A check of source files alone cannot confirm the conten
 
 ## Related
 
-- [What did a save preserve?](verifying-saved-data.md) Check records and attachments inside packaged data.
-- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) Recheck name lookup when package contents change.
+- [What did a save preserve?](verifying-saved-data.md) The packaged file matches the expected version byte for byte. How can you check whether its creator omitted a record?
+- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) An extra note with the same name can redirect a wiki link. Check the resolved path even when the link opens.
 
 [↩ Temple](README.md)

@@ -33,7 +33,7 @@ The xie browser bridge uses Emscripten 7.0.5. The Node test checks one commit pe
 
 ## Related
 
-- [When are two files the same?](file-identity.md) Decide which file owns a persistent edit record.
+- [When are two files the same?](file-identity.md) Composition boundaries distinguish input actions. If you copy the saved file, which records can follow the content?
 - [How can automation preserve a manual action?](automation-feedback-loops.md) Equal text or paths do not identify a repeated action.
 
 [↩ Temple](README.md)

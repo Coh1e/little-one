@@ -20,8 +20,8 @@ The www-kdbx browser code reads the destination after the stream closes. The sav
 
 ## Related
 
-- [Why read output after closing stdin?](reading-after-stdin-eof.md) For child output, check that the caller received the final bytes.
+- [Why read output after closing stdin?](reading-after-stdin-eof.md) Does the readback match but the end is missing? If a child produced the bytes, check when the caller stopped reading.
 - [How can a write preserve later edits?](preserving-later-edits.md) Check for competing edits before replacement.
-- [What did a save preserve?](verifying-saved-data.md) After a byte match, check for fields lost during generation.
+- [What did a save preserve?](verifying-saved-data.md) Every byte matches, yet an attachment is missing. How can you detect omissions that happened before the write?
 
 [↩ Temple](README.md)

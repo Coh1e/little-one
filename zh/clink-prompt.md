@@ -38,5 +38,6 @@ C:\Users\Example\Projects
 ## 关联
 
 - [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 过滤器没有生效时，检查启动入口。
+- [怎样在 Clink 中搜索文件、历史和目录？](clink-search.md) 提示符和搜索快捷键一起失效时，先核对两份 Lua 脚本是否放在 Clink 实际加载的目录。
 
 [↩ 圣殿](README.md)

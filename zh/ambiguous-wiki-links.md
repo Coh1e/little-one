@@ -21,8 +21,8 @@ xie `62ee07b` 的[同名解析规则](https://github.com/Coh1e/xie/blob/62ee07bc
 
 ## 关联
 
-- [怎样判断两个文件是同一个文件？](file-identity.md) 找到目标路径后，再决定进度是否跟随副本。
-- [发布包里装的是正确版本吗？](verifying-release-packages.md) 交付笔记前，用成品目录复查链接。
-- [正文没变时，哪些索引结果可以复用？](refreshing-backlinks.md) 同名候选变化时，检查缓存是否重新解析引用。
+- [怎样判断两个文件是同一个文件？](file-identity.md) 指定路径能消除跳转歧义。若目标是原件的副本，它该继承原来的阅读进度吗？
+- [发布包里装的是正确版本吗？](verifying-release-packages.md) 本地能跳转的链接，打包时漏掉译文后还能打开吗？在解压目录里再查一次。
+- [正文没变时，哪些索引结果可以复用？](refreshing-backlinks.md) 新增同名文件后，旧笔记的文字没变。哪些解析结果可以留下，哪些链接需要重新判断？
 
 [↩ 圣殿](README.md)

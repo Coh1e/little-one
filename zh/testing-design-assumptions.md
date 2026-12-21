@@ -21,6 +21,6 @@
 
 ## 关联
 
-- [如何避免覆盖后续修改？](preserving-later-edits.md) 试读时若作者改了正文，采纳旧候选前要检查版本。
+- [如何避免覆盖后续修改？](preserving-later-edits.md) 作者试读两个结尾时改了开头。采纳旧候选前，怎样发现这次修改？
 
 [↩ 圣殿](README.md)

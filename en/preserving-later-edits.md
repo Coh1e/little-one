@@ -19,9 +19,9 @@ The project guides specify the procedure and expected results. No tests were rer
 
 ## Related
 
-- [How can you tell whether users need an abstraction?](testing-design-assumptions.md) Use a preview task to test whether the extra rule protects the writer’s edits.
+- [How can you tell whether users need an abstraction?](testing-design-assumptions.md) Version checks reveal conflicts. To see whether an author also needs dialogue kept in sync, repeat the task without that rule.
 - [When are two files the same?](file-identity.md) Check that both reads refer to the same entry.
 - [Did the destination receive the bytes from this write?](checking-write-bytes.md) After approval, verify the bytes at the destination.
-- [How can you identify manual edits after deployment?](restoring-settings.md) For recovery, compare against the deployment result.
+- [How can you identify manual edits after deployment?](restoring-settings.md) A save uses the version at open. Why can a backup taken before deployment mislead you during recovery?
 
 [↩ Temple](README.md)

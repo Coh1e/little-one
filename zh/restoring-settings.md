@@ -19,7 +19,8 @@
 
 ## 关联
 
-- [如何避免覆盖后续修改？](preserving-later-edits.md) 普通保存需要比较打开时的版本。
-- [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 用终端启动配置区分用户变量和生成的状态。
+- [如何避免覆盖后续修改？](preserving-later-edits.md) 部署完成时的配置能暴露后续修改。两个窗口同时编辑文件时，哪个版本起同样的作用？
+- [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 恢复终端设置前，先分清哪些目录存配置，哪些保存后来积累的历史和数据。
+- [怎样让 CMD 启动时只显示五项系统信息？](cmd-fastfetch.md) 用 fastfetch 的字段清单做一次对照。部署后手工改一项，恢复时检查这项选择是否保留。
 
 [↩ 圣殿](README.md)

@@ -25,7 +25,7 @@ www-kdbx `02a8345` 的[编辑与恢复测试](https://github.com/Coh1e/www-kdbx/
 
 ## 关联
 
-- [目标文件收到本次写入的字节了吗？](checking-write-bytes.md) 先排除读到旧文件的可能。
-- [发布包里装的是正确版本吗？](verifying-release-packages.md) 同样可以用独立清单检查发布包有没有漏装文件。
+- [目标文件收到本次写入的字节了吗？](checking-write-bytes.md) 独立读取器发现字段缺失。先确认它读到的是本次生成的文件，还是旧版本。
+- [发布包里装的是正确版本吗？](verifying-release-packages.md) 记录清单能发现漏存的附件。检查发布包时，应从哪里取得应交付的文件清单？
 
 [↩ 圣殿](README.md)

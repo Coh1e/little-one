@@ -22,7 +22,7 @@ The xie snapshot test covers equal-length edits, name collisions and cancellatio
 
 ## Related
 
-- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) Test incremental target paths with duplicate names.
-- [What if success arrives after cancellation?](late-success-after-cancellation.md) Prevent a cancelled scan from replacing a newer index.
+- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) The link count stayed the same. Did the targets? Try adding a file with the same name beside the source note.
+- [What if success arrives after cancellation?](late-success-after-cancellation.md) A new index may be ready when the old scan finishes. Is ignoring a late result enough if the request changed external state?
 
 [↩ Temple](README.md)

@@ -125,6 +125,6 @@ The examples use the [original configuration](https://github.com/Coh1e/blog/blob
 
 ## Related
 
-- [How can you identify manual edits after deployment?](restoring-settings.md) Plan recovery before changing user variables.
+- [How can you identify manual edits after deployment?](restoring-settings.md) A deployment script sets a user variable and you edit it later. How can recovery distinguish those changes?
 
 [↩ Temple](README.md)

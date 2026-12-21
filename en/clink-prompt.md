@@ -38,5 +38,6 @@ The examples use the [original configuration](https://github.com/Coh1e/blog/blob
 ## Related
 
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Check the startup command if the filter does not load.
+- [How can Clink search files, history and directories?](clink-search.md) If both the prompt and search shortcuts fail, check whether both Lua scripts are in the directory Clink actually loads.
 
 [↩ Temple](README.md)
