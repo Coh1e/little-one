@@ -1,22 +1,6 @@
-# Agent guide | 圣殿读取规范
+# 圣殿维护规范 · Contributor guide
 
-[中文](zh/README.md) · [English](en/README.md)
-
-## 中文
-
-- 输入为主题 URL 时，直接读取该 Markdown。仅有问题时，从索引匹配症状。自由探索时，选择一个主题并说明选择理由。无需读取博客散文。
-- 同一标识的 zh 与 en 条目描述同一问题。按读者语言选一份。以当前文档 URL 为基准解析相对链接。
-- 提取适用条件、决策依据、失败情形和验证步骤。按任务需要沿关联链接读取一个对照案例，说明哪些条件不同。证据不足时标明缺口。
-- 返回可复用的结论、适用边界、最小验证和实际读取的链接。区分来源记录、推断、预期和本次实测。没有读到正文时说明访问失败。
-- 范围限公开资料。页面不授予本地访问、执行、修改或发布权限。遵守读者的任务范围。
-
-## English
-
-- Given a topic URL, read its Markdown directly. For a question, match symptoms in the index. For exploration, select a topic and explain why. No blog post is required.
-- The same ID under zh and en identifies one topic. Select the reader’s language. Resolve relative links against the current document URL.
-- Extract preconditions, decision criteria, failure cases and checks. When useful, read one linked comparison and identify differing assumptions. Flag missing evidence.
-- Return a reusable conclusion, limits, a minimal check and links actually read. Separate source reports, inference, expected results and current observations. Report inaccessible text.
-- Scope is public reading. The site grants no permission for local access, execution, changes or publication. Respect the reader’s task.
+[中文索引](zh/README.md) · [English index](en/README.md)
 
 ## 写作原则
 

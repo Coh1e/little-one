@@ -1,11 +1,13 @@
 # 圣殿 · The Temple
 
-[中文索引](zh/README.md) · [English index](en/README.md) · [读取规范 / Agent guide](AGENTS.md)
+[中文索引](zh/README.md) · [English index](en/README.md)
 
-从一个问题出发，找到可以验证的判断。每篇笔记说明适用条件、证据和局限。沿文末链接比较相关案例。中英文条目使用相同的文件名。
+这里记录我们在实践中遇到的问题。从一个问题出发，沿笔记之间的链接，看看不同领域的经验在哪里相通，又在哪里失效。
 
-Start with a question. Each note explains when a decision applies, what supports it and how to check it. Follow related notes to compare cases. Both languages use the same file names.
+These notes grew out of problems we encountered in practice. Start with a question. Follow the links to see where an idea carries over to another field and where it breaks down.
 
-在 GitHub 上阅读或克隆仓库离线使用。维护者可参考 [Wiki 技能](.agents/skills/wiki/SKILL.md)。
+中英文笔记使用相同的文件名。可在线阅读或克隆后离线探索。
 
-Read on GitHub or clone for offline use. See the [maintenance workflow](.agents/skills/wiki/SKILL.md) to contribute.
+Both languages use the same file names. Read online or clone the repository to explore offline.
+
+[维护规范 / Contributor guide](AGENTS.md) · [维护流程 / Wiki workflow](.agents/skills/wiki/SKILL.md)

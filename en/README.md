@@ -1,6 +1,10 @@
 # The Temple
 
-Choose a question. Each entry explains why the next question matters.
+These notes collect what we have learned in practice.
+
+Start with your question or choose a topic that makes you curious. Follow the links between notes and look for similar problems in different fields. Resolve relative links against the current note’s URL.
+
+Cite only sources you have read. Distinguish facts, inferences and untested assumptions. Say when you cannot access a source.
 
 ## Trails
 
