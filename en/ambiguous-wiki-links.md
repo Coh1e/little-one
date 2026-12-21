@@ -1,0 +1,32 @@
+# Why did an unchanged note lose a link?
+
+xie first looks in the directory of the source note. Otherwise the name must be unique in the notebook. A new file can change the target of an existing link.
+
+## Change the candidates one at a time
+
+Write `[[topic]]` in home.md at the notebook root. Refresh the link list after each action.
+
+| Action | Expected target |
+| --- | --- |
+| Add only sub/topic.md | sub/topic.md |
+| Add other/topic.md | Ambiguous. Neither note gets a backlink. Manual navigation allows a choice |
+| Remove other/topic.md | sub/topic.md again |
+| Add topic.md beside home.md | The local topic.md |
+
+The link still opens after the last step. Check the target path to detect the change. Use `[[sub/topic]]` in xie to select the path from the root. Check the path after a move or rename. Other tools can use different rules.
+
+## Evidence
+
+The xie report records backlink removal and recovery on Windows and WSL Ubuntu. Manual navigation permits a choice when a name is ambiguous. No tests were rerun for this review.
+
+- [xie / src/app/relations.c#L79-L116](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L79-L116)
+- [xie / README.md#L226-L229](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/README.md#L226-L229)
+- [xie / docs/design/files/navigation.md#L26-L46](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)
+
+## Related
+
+- [When are two files the same?](file-identity.md) After you resolve a path, decide whether progress follows a copy.
+- [Does a package contain the intended release?](verifying-release-packages.md) Check links against the delivered directory.
+- [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) Check resolution after the candidate set changes.
+
+[↩ Temple](README.md)

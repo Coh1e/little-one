@@ -1,0 +1,61 @@
+# 怎样在 Clink 中搜索文件、历史和目录？
+
+此例要求 CMD 已加载 Clink。先安装 fd、fzf 和 zoxide。确认 XDG_CONFIG_HOME 下的 `clink\scripts` 是当前脚本目录。
+
+## 加载扩展
+
+先备份同名脚本。下载地址跟随上游分支。重新启动 Clink 前检查脚本内容。
+
+```bat
+curl.exe -fL "https://raw.githubusercontent.com/chrisant996/clink-fzf/main/fzf.lua" -o "%XDG_CONFIG_HOME%\clink\scripts\fzf.lua"
+```
+
+```bat
+curl.exe -fL "https://raw.githubusercontent.com/shunsambongi/clink-zoxide/master/zoxide.lua" -o "%XDG_CONFIG_HOME%\clink\scripts\zoxide.lua"
+```
+
+在 start.cmd 的 clink inject 之前加入以下设置。双百分号用于批处理文件。
+
+```bat
+rem fzf + fd
+set "FZF_DEFAULT_OPTS=--height=70%% --layout=reverse --border=rounded --info=inline --cycle"
+set "FZF_DEFAULT_COMMAND=fd --type f --hidden --exclude .git --exclude node_modules"
+set "FZF_CTRL_T_COMMAND=fd --type f --hidden --exclude .git --exclude node_modules"
+set "FZF_ALT_C_COMMAND=fd --type d --hidden --exclude .git --exclude node_modules"
+```
+
+打开新会话。设置扩展后重新打开终端。
+
+```bat
+clink set fzf.default_bindings true
+clink set zoxide.hook pwd
+```
+
+## 验证快捷键
+
+```bat
+clink info
+clink set fzf.default_bindings
+clink set zoxide.hook
+zoxide query --list
+```
+
+|操作|功能|
+|---|---|
+|`Ctrl+T`|fd + fzf 搜索文件|
+|`Ctrl+R`|fzf 搜索命令历史|
+|`Alt+C`|fd + fzf 选择目录|
+|`z foo`|zoxide 智能跳转|
+|`zi`|zoxide + fzf 交互式目录选择|
+
+在临时目录按 Alt+C。应能选择已有子目录。若快捷键无效，核对脚本目录和插件版本。
+
+## 来源与证据
+
+示例依据[原始配置](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.zh.md)整理。本次未在新机器上运行。
+
+## 关联
+
+- [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 快捷键无效时，先核对 Clink 的脚本路径。
+
+[↩ 圣殿](README.md)
