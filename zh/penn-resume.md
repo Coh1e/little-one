@@ -6,7 +6,7 @@
 
 [首次协作与目录设置](penn.md)说明怎样找到同一篇文稿。换会话先确认本次可读范围。接手一部长篇，先问作者要解决什么问题。确认当前稿次、目录顺序、正文与大纲的区别。按需跟踪人物目标、关系、线索、未解问题和作者有意保留的歧义。说明读过哪些章节，哪些仍未读。
 
-Penn 0.15.0 的单篇参数只筛选结果。脚本先读作品内讨论，还可能读取候选引用的文件。只准看一篇且不能覆盖这些读取时，用作者提供的片段和讨论摘录回答。不要自行查全作或历史。
+Penn 0.16.0 的单篇参数只筛选结果。脚本先读作品内讨论，还可能读取候选引用的文件。只准看一篇且不能覆盖这些读取时，用作者提供的片段和讨论摘录回答。不要自行查全作或历史。
 
 ## 怎样从旧讨论找到一条决定？
 
@@ -38,7 +38,7 @@ Penn 0.15.0 的单篇参数只筛选结果。脚本先读作品内讨论，还�
 
 ## 作者改口会影响哪些候选？
 
-以下能力需要 0.15.0 配套的插件和技能。0.8.3 没有决定关联。旧候选仍用前面的检索方法找证据。
+以下能力需要 0.16.0 配套的插件和技能。0.8.3 没有决定关联。旧候选仍用前面的检索方法找证据。
 
 ### 让候选带上原话
 
@@ -69,7 +69,7 @@ node scripts/review.cjs impacts "作品目录" "第八章来源讨论ID" "原作
 
 ## 在另一张卡改口，怎样让下一位主笔找到？
 
-以下用 0.15.0 配套插件和技能。只读任务不写记录。先确认可读全作讨论。运行 `node scripts/review.cjs impacts "作品目录" --all`。核对 warnings。逐条检视 authors 中上次已读位置以后的原话，包含已回答的卡片。边界不明就回查全部。按人物别名、场次、地点和「照旧」等指代追查。没有登记的跨卡改口仍需主笔识别。聊天中的决定请作者写回批注。
+以下用 0.16.0 配套插件和技能。只读任务不写记录。先确认可读全作讨论。运行 `node scripts/review.cjs impacts "作品目录" --all`。核对 warnings。逐条检视 authors 中上次已读位置以后的原话，包含已回答的卡片。边界不明就回查全部。按人物别名、场次、地点和「照旧」等指代追查。没有登记的跨卡改口仍需主笔识别。聊天中的决定请作者写回批注。
 
 第二章说灯和雾笛都正常。第三十五章补充「那一夜只有灯坏了」。获准维护记录时，按随包技能用 `relate` 从旧作者消息指向新消息。取代用 replace，局部修订用 amend，限定范围用 limit，撤回误连用 retract。记录适用场次及保留项。再次改口从第二条连到第三条。用新讨论和新消息 ID 反查 impacts，沿 change.edges 查每次修订，读 changes 中的后续发言。未登记时查原讨论。问题、偏好和局部试验不能擅自升级成作品设定。
 
@@ -85,7 +85,7 @@ node scripts/review.cjs impacts "作品目录" "第八章来源讨论ID" "原作
 
 ## 哪些话还没读完，哪些正文还没修好？
 
-用 0.15.0 配套包。先核对本轮范围。只读任务不登记进度。下列命令在 penn-review 下运行。权限不足时请作者提供摘录。
+用 0.16.0 配套包。先核对本轮范围。只读任务不登记进度。下列命令在 penn-review 下运行。权限不足时请作者提供摘录。
 
 ```text
 node scripts/review.cjs inbox "作品目录"
@@ -105,7 +105,7 @@ inventory 仅在获准列目录时使用。它列非隐藏普通 Markdown，跳�
 
 ## 怎样核实读过的稿子、继承的条件和已修的正文？
 
-以下用 0.15.0。先核对权限。只读请求不改记录。命令在 penn-review 目录运行，前缀是 `node scripts/review.cjs`。阅读进度、决定和验收各有证据，不能相互替代。
+以下用 0.16.0。先核对权限。只读请求不改记录。命令在 penn-review 目录运行，前缀是 `node scripts/review.cjs`。阅读进度、决定和验收各有证据，不能相互替代。
 
 **文稿**。inbox 查作者发言。inventory 只列路径和讨论覆盖。reading 加相对路径读取一份文稿，--text 返回正文和进度历史。允许读取全部文稿时才用 inventory --reading。按包内技能用 mark-read 保存刚读到的 cursor、浏览或精读阶段、行号、证据和未决问题。跳读写明范围。文稿改动后查 changed，恢复后查 recheck。笔记按相对路径保存在作品的 .penn/reading，不随全库恢复回退，改名后重新认领阅读范围。不能把记录当成确实理解了作品的证明。
 
@@ -113,7 +113,7 @@ inventory 仅在获准列目录时使用。它列非隐藏普通 Markdown，跳�
 
 **修复**。impacts 和讨论查询可能回读有失效记录的正文。核对权限和 warnings。看 acceptedIssues 的原稿、当前正文、原问题候选和现行候选。verify 表示已替换待核验。早班停航时，作者把「赶上早班船」试改成「早班船离岸了」，问题仍在。写成「折船票」要查买票的前因、夜班安排和后文时间。读实际选择的文字，不能复用 AI 初稿的判断。
 
-采纳后对 currentCandidate 重新 audit，确认 valid 才用原问题标识（0.15.0 用 openedBy，0.12.0 用 candidate）、最新 revision、现稿 version 和理由执行 resolve。replacement 要求实际文字有变。manual 要求手改后重新定位。removed 要求核对删除后的空位。decision 要补引新决定再复核。keep 要作者明确决定保留。后两种附问题发现后的作者原话 ID 和讨论 ID。旧版关闭缺少证据可能重新出现。任何证据不足都保留问题。不要代为采纳、撤销或恢复。
+采纳后对 currentCandidate 重新 audit，确认 valid 才用原问题标识（0.16.0 用 openedBy，0.12.0 用 candidate）、最新 revision、现稿 version 和理由执行 resolve。replacement 要求实际文字有变。manual 要求手改后重新定位。removed 要求核对删除后的空位。decision 要补引新决定再复核。keep 要作者明确决定保留。后两种附问题发现后的作者原话 ID 和讨论 ID。旧版关闭缺少证据可能重新出现。任何证据不足都保留问题。不要代为采纳、撤销或恢复。
 
 **交接**。用 impacts --all 的 checks 对照阅读标记、缺失关系、受影响候选、复核和待修。另查未读文稿、普通待办、定位丢失及未关联项。写清实读范围、已确认修复、待核验、作者保留和下一步。定位变化或撤销后重查。空清单不能证明整部作品没有问题。
 
@@ -133,6 +133,37 @@ node scripts/review.cjs impacts "作品目录" --all
 3. 按变动文件的原路径查 impacts --file。对照每份候选的 materials、materialWarnings、作者决定和实际正文。旧引文仍在也要核对发言人、否定和适用范围。获准后用 materials 交完整引用清单及理由。每项给路径、当前版本和原句。只给理由会撤销全部材料依据。保留旧证据供追溯。没核实不能清空依据换取通过。
 4. 已关闭的修复可能重开。按 acceptedIssues 中每个 openedBy 分别处理。核对现行候选及历史问题的材料，再复核实际采纳稿，逐项 resolve 并重查。不同问题各记一条 audit invalid，避免为同一个问题重复建项。
 5. 《背光》中，十五日晚班停钟，十六日正常。改成十六日后，要重新检查「钟才响」。前章明确没带纸袋，既要查十八章捏袋口的动作，也要查十九章把袋子塞进抽屉的动作。没登记过的关系仍要查前因、后果、人物所知和读者已知。交接写清未读章节、仍待核实的推测、已修和未修的各个问题。
+
+## 主笔怎么知道自己读错了（0.16.0）
+
+《空座》里，年表写十六日，他却说十五日。主笔第一次读到这里，以为作者写错了。读到他看过改期短信，才发现他可能在撒谎。作者说“别解释他为什么撒谎”，主笔才有把握保留这句对白。下次接手，应该能找回每一步的依据。
+
+### 把你的判断留给下一次，也给它纠正的机会
+
+获准读取整部作品、材料与讨论后，在 penn-review 目录运行 `node scripts/review.cjs briefing 作品目录`。只读时在聊天中交接。另获准保存后才用 understand。记录在本作的 .penn/understanding，含引文和作者原话。备份时保留隐藏目录。不要把一个作者在此处的选择套给另一本书。
+
+先读 handoff.notes 的上次交接、questions 的疑问和 unread 的未读稿。再看 current 和 recheck。current 说明所引证据未触发复查，判断仍可能有误。核对 notes 和 questions 自己的 status。用 understanding 加主题 ID 找回原判断、证据、后来的修正和撤回理由。每次写后重新 briefing，使用最新 memoryCursor。下例中的版本、主题和讨论标识取实际值。
+
+```sh
+node scripts/review.cjs understand 作品目录 memoryCursor new fact "年表" "十六日发车" "查通知" "年表明示" --quote 年表.md 版本 "十六日晚班"
+node scripts/review.cjs understand 作品目录 memoryCursor new inference "候车" "可能记错日期" "查是否读过短信" "口述有出入" --uses 事实主题ID --quote 候车.md 版本 "十五。"
+node scripts/review.cjs understand 作品目录 memoryCursor 推断主题ID inference "候车" "他知情，可能在隐瞒" "查检票员反应" "补读短信后修正" --uses 事实主题ID --quote 候车.md 版本 "十五。" --quote 短信.md 版本 "他读完通知"
+node scripts/review.cjs understand 作品目录 memoryCursor new preference "仅此段" "不解释动机" "检查后文例外" "作者原话" --author 讨论ID 作者消息ID 末条ID
+node scripts/review.cjs understand 作品目录 memoryCursor new handoff "读完十八章" "保留对白，票面日期待查" "十九章验票" "看检票员是否识破" --uses 推断主题ID --uses 偏好主题ID
+node scripts/review.cjs understanding 作品目录 推断主题ID
+node scripts/review.cjs understand 作品目录 memoryCursor 旧主题ID withdraw "该段已改成梦境"
+```
+
+正文事实用 fact，人物所知用 knowledge，人物说法用 speech，分别引原文。作者意图 intent 和明确偏好 preference 要引作者消息。观察到作者几次删掉解释句，先用 inference 记下观察和反例，问清适用范围再更新。没定的事用 question。保留作者改口前后的区别，跨讨论改口要用 relate 关联。纠正判断时沿用 topic，重列仍有效的全部依据。--uses 绑定前提的当时版本。前提变化后，先核原话和原段，再逐项修正依赖它的推断与交接。
+
+### 为什么还有提醒？怎样接着改？
+
+- **年表又改了。** outstanding 里的 issueId 延续同一条影响，key 对应这次核验。查看 previous、reason 和 needsRecheck。已登记的 revise 会保留到明确核验或移除相关依赖。即使年表恢复原值，也要查作者是否撤销改期，回读已经改过的后文。
+- **一次验票出现三条提醒。** 对照直接引用、经前章传来的影响和采纳依据。确认是同一写作问题时，用 `node scripts/review.cjs group-impact 作品目录 十九.md cursor 验票日期 "同一验票动作" key1 key2`。在 impactGroups 看各条依据。问题名换成 - 可解除归组。各条仍需独立核验。
+- **只改了另一句。** 在 resolve 或 bind 的材料或决定后加 `--passage "他把纸票压平。"`，引用选区内唯一的文字。下一次采纳后仍要回读并 audit valid。局部句子和引用依据相符时可见 carried。引文重复、语境变化或出现否定词时重新检查。说话人、视角和跨句反讽仍靠主笔判断。
+- **改名后旧名已经给了新稿。** 查 warnings 和 identityAlerts，逐项对照原批注、锚点、目标版本和获准查看的历史。确认后结束写入，备份并关闭库。运行 `node scripts/review.cjs move-file 作品目录 序章.md 雪夜.md 雪夜版本 "移走原稿后重用旧名" --reuse 新序章版本`。核对两稿内容、身份、引用和定位。版本不符、历史混杂或副本不明时停下，分别核实。
+
+最后告诉作者读到哪里、保留哪句、为何改判、还有什么未解决。比如“他已经读过短信，我保留了那句‘十五’。检票员看见的是哪一天的票，还要从十九章验票处继续查。”更新 handoff 不会自动关闭正文问题。
 
 ## 换个会话，怎么接手《空座》（0.15.0）
 
@@ -214,6 +245,6 @@ node scripts/review.cjs context 作品目录 revision 批注ID 候选ID 年表.m
 
 ## 证据与复核
 
-对照 0.15.0 的[讨论读取](https://github.com/Coh1e/penn/blob/82e9e5984d0272b1ad17d401dd05e2f3dc33c8f4/skills/penn-review/scripts/penn.cjs)和[查询输出](https://github.com/Coh1e/penn/blob/82e9e5984d0272b1ad17d401dd05e2f3dc33c8f4/skills/penn-review/scripts/review.cjs)。用测试库在不同章节留下约定、修正与反例。新进程先只查目标篇，再查约定出处。比较普通查询和 `--all`。分别改变引文与语境。进程能重读记录，不能证明不同 AI 客户端会自动继承记忆。
+对照 0.16.0 的[讨论读取](https://github.com/Coh1e/penn/blob/0a2f63924c5b707c7b14de3c0464e4ee8b0ab098/skills/penn-review/scripts/penn.cjs)和[查询输出](https://github.com/Coh1e/penn/blob/0a2f63924c5b707c7b14de3c0464e4ee8b0ab098/skills/penn-review/scripts/review.cjs)。用测试库在不同章节留下约定、修正与反例。新进程先只查目标篇，再查约定出处。比较普通查询和 `--all`。分别改变引文与语境。进程能重读记录，不能证明不同 AI 客户端会自动继承记忆。
 
 [↩ 圣殿](README.md)
