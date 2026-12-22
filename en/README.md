@@ -15,6 +15,7 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 
 ## Questions
 
+- [How do you apply Sujian (素笺) to a reading site?](sujian.md) · Use Noto Sans SC, space and unobtrusive navigation for blogs, knowledge bases, documentation and book readers.
 - [Why does Ctrl+T do nothing in CMD after a Scoop install?](cmd-clink-scoop.md) · Test fd, the fzf pipeline and Clink bindings with one file.
 - [How can you tell whether users need an abstraction?](testing-design-assumptions.md) · Ask an author to try two endings without the abstraction. Compare missed edits and the effort to fix them before adding rules to keep text in sync.
 - [When are two files the same?](file-identity.md) · Identical copies can share reading progress. A backup history follows a file entry, with content digests identifying versions within it.
