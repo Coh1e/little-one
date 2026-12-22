@@ -35,4 +35,4 @@
 - [怎样让 Clink 在路径下一行显示提示符？](clink-prompt.md) · 用 prompt.lua 将路径和提示符分行显示。编辑脚本前，先确认 Clink 从哪个目录加载它。
 - [怎样让 CMD 启动时只显示五项系统信息？](cmd-fastfetch.md) · 在 config.jsonc 里选择 fastfetch 的五项输出。单独运行正确后，再接入 CMD 启动脚本。
 - [怎样让 AI 在原文旁试写？](penn.md) · 用 Penn 验证试读、讨论和采纳的边界。
-- [Penn 换会话后，怎样找回仍然有效的写作约定？](penn-resume.md) · 清查遗漏候选、补正判断依据、追溯作者决定与逐项核验修复
+- [Penn 换会话后，怎样找回仍然有效的写作约定？](penn-resume.md) · 逐项核对候选依据，续接清查进度，追踪替代稿、作者选择和正文核验
