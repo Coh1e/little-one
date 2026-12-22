@@ -35,4 +35,4 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 - [How can Clink show the prompt below the current path?](clink-prompt.md) · Use prompt.lua to put the path and prompt on separate lines. Check which directory Clink loads before editing the script.
 - [How can CMD show only five system details at startup?](cmd-fastfetch.md) · Choose five fastfetch fields in config.jsonc. Verify the output on its own before adding the command to the CMD startup script.
 - [How can AI suggest edits in context?](penn.md) · Check preview, discussion and acceptance in Penn.
-- [How can a new Penn session recover writing decisions that still apply?](penn-resume.md) · Find author replies and check obsolete notes, voice exceptions and stale suggestions.
+- [How can a new Penn session recover writing decisions that still apply?](penn-resume.md) · Find author replies, obsolete facts and voice exceptions. Trace changes across cards and revise accepted edits.

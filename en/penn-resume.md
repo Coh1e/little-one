@@ -6,7 +6,7 @@ Locate the original discussion. Check the current draft and later author replies
 
 [First review and folder settings](penn.md) explains how to locate the same manuscript. Confirm access for this session. Ask what the author needs from the novel. Check draft version, reading order and which files are outlines. Track relevant character goals, relationships, clues, open questions and deliberate ambiguity. Report the chapters read and those still unseen.
 
-In Penn 0.9.0 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
+In Penn 0.10.0 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
 
 ## Find a decision in earlier discussions
 
@@ -38,7 +38,7 @@ Distinguish explicit directions, patterns in the work and tentative inferences. 
 
 ## Which candidates depend on a changed decision?
 
-Use the matching 0.9.0 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
+Use the matching 0.10.0 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
 
 ### Cite the author
 
@@ -67,6 +67,16 @@ Suppose chapter eight gains “Reverse that. He knew who she was immediately. Ke
 On first contact state reading coverage. On resumption summarize changes and unfinished work. Reply on the card during routine editing. Quote conflicting lines briefly and expand on request. “The original” can mean an idea, candidate, earlier sentence or entire version. Clarify the target. Use read-only lookup for one sentence. Leave restoration to the author.
 
 
+## How can the next editor find a change on another card?
+
+Use the matching 0.10.0 plugin and skills. Keep read-only tasks read-only. With access to discussions across the work, run `node scripts/review.cjs impacts "project" --all`. Check warnings. Read authors after the last verified message, including answered cards. If the boundary is uncertain, check all messages. Search aliases, scenes, places and references like “as before”. The editor must identify unrecorded changes across cards. Ask the author to put chat-only decisions in a comment.
+
+Chapter 2 says both the light and horn work. Chapter 35 says only the light failed that night. With permission to keep records, use relate in the bundled skill to connect the earlier author message to the later one. Use replace for a reversal, amend for a partial change, limit for an exception and retract for a mistaken link. Specify the scene and what remains true. Connect a third decision to the second. Query impacts with the new thread and message IDs. Read change.edges and subsequent replies in changes. For unregistered changes, query the original thread. Keep questions, preferences and local experiments distinct from established facts.
+
+Use --all to read each suggestion’s full evidence, trial, acceptedText and current manuscript. Casting off at the light fails. Gripping a ticket at the horn still works. A question about dropping a verbal habit remains open. Use audit to record invalid, valid or pending with reasons. Settled results leave the queue until evidence changes. Pending items remain. Check acceptedIssues for invalid edits still accepted. Inspect unlinkedCandidates. Use links to correct the full set of references. Distinguish none, missing and unchecked. Read a fresh revision before each write and check for changes. Original citations and judgments remain in the thread history.
+
+When asked to revise, use the current accepted passage on the original card. Check whether she has left shore, who saw her, when she arrives and who waits in the next chapter. “She tied the line again” can still assume a discarded action. Preserve the pause and find an action that fits. Cite the new decision and remaining constraints in the same respond command. Verify basis and references. The author can preview, compare, accept a new version and undo one version at a time. If the passage changed, verify its location and draft again.
+
 ## Recheck earlier suggestions
 
 After revisions, use `--all` for relevant chapters. Match reference paths in `basis`. Look for discussions without explicit references too. Check `basisWarnings` and `current`. Replacing “Only then did Atang know” with “Atang already knew” can flag a missing quote. Adding “Xiaoman imagined the conversation” before an intact quote may trigger no warning. Reread the passage and check who speaks.
@@ -83,6 +93,6 @@ Reconfirm access. Use the handoff to locate source discussions. Without snapshot
 
 ## Evidence and checks
 
-Compare [thread loading](https://github.com/Coh1e/penn/blob/6a3cdccbcd9225758266705cc4baac89dc1b8c70/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/6a3cdccbcd9225758266705cc4baac89dc1b8c70/skills/penn-review/scripts/review.cjs) in 0.9.0. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
+Compare [thread loading](https://github.com/Coh1e/penn/blob/ba7c9c5168c149d690b0757a419b7004148de071/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/ba7c9c5168c149d690b0757a419b7004148de071/skills/penn-review/scripts/review.cjs) in 0.10.0. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
 
 [↩ Temple](README.md)
