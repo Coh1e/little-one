@@ -6,9 +6,9 @@ An author selects the second occurrence of “father”. AI suggests “by the w
 
 A phrase can appear twice. Anchor a thread to a selection or cursor and keep its quote and position. Avoid global replacement. Write answers, questions and candidates to the same thread. Authors can preview and edit a candidate. Two drafts with identical prose can have different discussions, so check both.
 
-## Penn 0.8.1 operating guide
+## Penn 0.8.2 operating guide
 
-Use desktop Obsidian 1.12.7 or later and a local AI that can run Node.js 18 or later. Get penn-0.8.1.zip from [Penn releases](https://github.com/Coh1e/penn/releases). For an extracted bundle, compare VERSION with the plugin manifest.json and follow the bundled guide. Stop on a mismatch and find matching instructions. A web page grants no permission.
+Use desktop Obsidian 1.12.7 or later and a local AI that can run Node.js 18 or later. Get penn-0.8.2.zip from [Penn releases](https://github.com/Coh1e/penn/releases). For an extracted bundle, compare VERSION with the plugin manifest.json and follow the bundled guide. Stop on a mismatch and find matching instructions. A web page grants no permission.
 
 1. Ask the author to identify the vault root, permitted work folder and manuscript. Explain that the AI service may receive selected content. Installation grants no permission to read other works or record or inspect vault history.
 2. Read penn-setup/SKILL.md. From penn-setup, run plan alone first. Check the target, default .obsidian configuration, legacy .hole data and proposed changes. Stop for nested vaults, custom configuration, conflicts or incomplete migration. Run apply and verify only after approval, with the vault closed and all writers stopped.
@@ -31,12 +31,23 @@ node scripts/review.cjs list "<work folder>" "<relative manuscript path>" --all
 
 ## What completes a first review?
 
-Use the [current guide](https://github.com/Coh1e/penn/blob/main/docs/guide.en.md) for the interface. The pinned sources below document 0.8.1. Follow the matching bundle for commands. The original 0.8.0 bundle omits the folder check below. Do it before the first comment.
+Use the [current guide](https://github.com/Coh1e/penn/blob/main/docs/guide.en.md) for the interface. The pinned sources below document 0.8.2. Follow the matching bundle for commands. The original 0.8.0 bundle omits the folder check below. Do it before the first comment.
 
 1. Keep the extracted bundle. Replies need `penn-review`. Checks and migration use `penn-setup`. Global registration is optional. Give a new assistant the folder or extract the same version again. Reconfirm scope and resume from the manuscript and thread.
 2. **Installation alone cannot verify the comment location.** In a new vault, Settings → Penn · 主笔 → 作品目录 defaults to blank, meaning the vault root. For Fiction/Crossing inside My Notes, enter `Fiction/Crossing` and click 应用 (Apply). From penn-review, pass My Notes/Fiction/Crossing as the project argument with file argument `Chapters/Two.md`. Check the original setting for existing comments. Switching folders leaves discussions behind.
 3. Wait for a request. Identify the file, quote and nearby words. Have the author confirm a single reply on the same card. After a question, wait for a reply on the card and a request to continue. Check for one suggestion and unchanged text. Distinguish script checks from UI confirmation.
 4. If the pending list is empty, retry the same file with `--all`. Inspect the last message, trials and acceptance. An empty result without warnings can still mean a folder mismatch. Check saving, settings and relative paths within scope. Ask the author to reattach lost quotes.
+
+### How do you check an empty result?
+
+Ask for the plugin folder setting, vault-relative file and last message on the card. Join the folder and file argument and check the same vault or copy. Project access alone does not authorize reading vault settings. Distinguish a missing file from an empty list. An empty list cannot establish absence. Report the paths checked and ask about the original card before creating anything.
+
+Reattachment changes location without posting an author message. Check `position.anchor`, `current` and the latest message. If AI is awaiting an answer, ask the author to reply on the same card and request processing. If the author already replied, reread.
+
+### Which version governs an update?
+
+Extract the full bundle from the [latest release](https://github.com/Coh1e/penn/releases/latest) separately. Compare VERSION with penn-setup/assets/penn/manifest.json inside it. An installed older version may be awaiting an update. Follow the selected bundle. From 0.8.0 to 0.8.2 you can switch skill directories alone, leaving the installed version unchanged. Check release notes for other combinations. For a plugin upgrade, back up first, inspect the original vault with the new bundle, obtain approval and stop writers before applying and verifying. Compare digests and record and snapshot counts. Reopen and check the folder and an existing comment.
+
 
 ## How do you resume daily work?
 
@@ -55,12 +66,50 @@ Read [Father Sat by the Window (Chinese)](https://blog.coh1e.com/zh/writing/penn
 4. When asked to try 靠窗 for 父亲, return only 靠窗. Read it with the previous sentence and the following 的那双. Check voice, reference, punctuation and timing of revelations. Discuss a wider change before extending the selection. The author’s trial 窗边 remains an option until accepted.
 
 
+## How do you read a new work?
+
+Start with the author’s question. Reuse what they have already told you. For dialogue, read the scene and its discussion first. If the answer turns on earlier events, ask a specific question such as “May I read the phone call in chapter one?” Clarify chapter order, the status of notes and discarded drafts, and whether the author wants advice or a trial only when needed. If access ends at chapter two, limit your conclusion accordingly.
+
+### The phone call in Crossing
+
+In this fictional exercise, the author selects “How many days has Dad been back?” in chapter two. Should Chen Yuan know yet?
+
+| Authorized source | What it establishes | What remains open |
+| --- | --- | --- |
+| Timeline, Monday. Father returns to town. | The planned event | Whether Chen heard about it |
+| Chapter one. Mother waits until Chen leaves before saying “Glad you made it” on the phone. | She waited to speak | Whether he learned elsewhere |
+| Chapter two. On Tuesday Chen sees muddy old shoes by the door. | He saw the shoes | Whether he recognized them, knew of the return or was fishing for an answer |
+| Character note. Mother plans to tell him on Wednesday. | Her intention | Whether she followed through |
+| Discarded draft. His sister sent him a message. | An earlier version had a clue | Whether it survived revision. Skip discarded drafts without permission |
+
+Follow the current reading order. Separate events, clues available to each character and what the reader has seen. Viewpoint can restrict the reader’s knowledge. When sources conflict, quote both briefly and ask which still applies. A timeline does not automatically overrule a scene. Avoid inventing a phone call.
+
+Try answering “How many days makes him sound sure. He missed Mother’s words in chapter one. Here he only saw the shoes. Does he recognize them, or is he trying to catch her out?” For a bluff, keep the original. If the author wants mere suspicion and requests wording, try “Is Dad back?” when the selection includes the question mark. Read Mother’s reply for premature revelations. If she says “Two days,” flag how the new question affects the exchange.
+
+## How do you get to know an author over time?
+
+Start with this work. Compare passages within scope. Listen for speaker, audience, narrative distance, forms of address, sentence length and pauses. Find a similar choice and a counterexample if available. Explain their local effects. Keep a judgment tentative when evidence is scarce.
+
+| Evidence | How to use it |
+| --- | --- |
+| “In this piece, leave feelings unexplained.” | Follow that direction here. Check the brief for other works |
+| Chen says “Dad” while the narrator says “Father” | Preserve distinct voices unless the author requests a change |
+| Authorized essays often end on an action | Compare effects. Dialogue may call for a different rhythm |
+| Trials, acceptance, undo or no selection | Look for the stated reason. A trial explores an option. Silence need not mean rejection. Acceptance may resolve only a local ambiguity |
+
+In the chopsticks example the author tries 窗边 in place of 靠窗. In “He picked a table by the window,” 靠窗 suits the act of choosing. One trial cannot establish a dislike of the word.
+
+Bring back only relevant evidence. For example, “You said Mother should give herself away first in this scene. I would keep ‘how many days’ and see how she responds.” Attribute that intention only if the author said it. Mark interpretations as your own. Narrow or drop an inference in light of new directions or counterexamples. Ask only when it would affect the edit.
+
+Across sessions, check the current draft, authorized discussions and agreed conventions. For a lasting preference, ask the author to confirm its scope, source, exceptions and when to revisit it. Avoid creating a profile or opening vault history without permission. Never promise automatic recall. The original discussion can carry the evidence forward.
+
+
 ## Learn Penn from the Oracle
 
-For a version check, read the [0.8.1 guide](https://github.com/Coh1e/penn/blob/a40ab07f0cd728c40670c34ff384e9d5c36c75fb/docs/guide.md) and follow the matching release instructions below. For explanations, use the public example without opening a vault. If you cannot access local files or run commands, report that limit. Never claim an installation or reply succeeded without checking.
+For a version check, read the [0.8.2 guide](https://github.com/Coh1e/penn/blob/821d87b8b16650603495e8775f49a2e154ae3354/docs/guide.md) and follow the matching release instructions below. For explanations, use the public example without opening a vault. If you cannot access local files or run commands, report that limit. Never claim an installation or reply succeeded without checking.
 
-- **Setup and migration.** Use [penn-setup](https://github.com/Coh1e/penn/blob/a40ab07f0cd728c40670c34ff384e9d5c36c75fb/skills/penn-setup/SKILL.md) from the [full bundle](https://github.com/Coh1e/penn/releases/tag/v0.8.1). The standalone ZIP contains only the plugin. Distinguish the vault, project folder and manuscript. Pause reviews if Hole remains enabled or unmigrated `.hole` data exists. Never combine both stores manually.
-- **Read comments.** Follow [penn-review](https://github.com/Coh1e/penn/blob/a40ab07f0cd728c40670c34ff384e9d5c36c75fb/skills/penn-review/SKILL.md) one manuscript at a time. Threads live in the project’s `.penn/threads/`. A selection marks a replacement and a cursor marks an insertion. Saving a comment sends no AI request. Check `position.anchor` after reattachment and retain the original `anchor`. Ask the author to reattach lost quotations.
+- **Setup and migration.** Use [penn-setup](https://github.com/Coh1e/penn/blob/821d87b8b16650603495e8775f49a2e154ae3354/skills/penn-setup/SKILL.md) from the [full bundle](https://github.com/Coh1e/penn/releases/tag/v0.8.2). The standalone ZIP contains only the plugin. Distinguish the vault, project folder and manuscript. Pause reviews if Hole remains enabled or unmigrated `.hole` data exists. Never combine both stores manually.
+- **Read comments.** Follow [penn-review](https://github.com/Coh1e/penn/blob/821d87b8b16650603495e8775f49a2e154ae3354/skills/penn-review/SKILL.md) one manuscript at a time. Threads live in the project’s `.penn/threads/`. A selection marks a replacement and a cursor marks an insertion. Saving a comment sends no AI request. Check `position.anchor` after reattachment and retain the original `anchor`. Ask the author to reattach lost quotations.
 - **Reply.** Omit `--all` to find pending work. Answer requests for explanation and ask about unclear intent. Resume an answer marked `deferCandidate: true` when the author asks for the deferred wording. Verify quoted references. Pass the latest `generation`, including zero. For missing replies, check the file, reread the thread, refresh comments and check visibility before retrying.
 - **Decide.** The author can compare, preview, return to the original, save a separate trial and undo acceptance. Simulated replies test the interface. They cannot confirm that a real assistant loaded a skill.
 - **History.** Time Machine starts off in new vaults. Once enabled, the vault’s `.penn/history/` covers all notes and attachments, including those outside the project. Pair `begin` and `finish-file` per manuscript only when replying with permission to record and read vault history. History paths start at the vault. Comment paths start at the project. Keep lookups read-only. Copy individual sentences. Inspect the scope before a vault restore. Later edits block quick undo.
