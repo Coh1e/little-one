@@ -8,9 +8,9 @@
 
 同一句话可以出现两次。将讨论绑定到选区或光标，保留原引文和位置，避免按文字全局替换。回答、追问和候选写回同一讨论。候选可以试读和试改。正文相同的两稿也可能有不同的讨论，因而需要分别验证正文和批注。
 
-## Penn 0.11.0 操作说明
+## Penn 0.12.0 操作说明
 
-适用于桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上版本的本地 AI。从 [Penn 发行页](https://github.com/Coh1e/penn/releases)核对已有版本。进度与持续待修需要 0.11.0 配套包。0.10.0 可查跨讨论，须人工核对阅读边界与正文。若使用 0.9.0，只能查原讨论引用，另查跨卡改口。若只有 0.8.3，请用旧包说明逐条复核。已解压时核对 VERSION 和插件 manifest.json，按包内版本说明操作。版本不符时先找匹配说明。网页本身不授予权限。
+文稿进度、上游追溯与修复核验需要 0.12.0。旧包按随包指南人工核对。适用于桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上版本的本地 AI。从 [Penn 发行页](https://github.com/Coh1e/penn/releases)核对已有版本。进度与持续待修需要 0.11.0 配套包。0.10.0 可查跨讨论，须人工核对阅读边界与正文。若使用 0.9.0，只能查原讨论引用，另查跨卡改口。若只有 0.8.3，请用旧包说明逐条复核。已解压时核对 VERSION 和插件 manifest.json，按包内版本说明操作。版本不符时先找匹配说明。网页本身不授予权限。
 
 1. 向作者确认库根、允许阅读的作品目录及目标文稿。说明 AI 服务可能收到所选内容。安装权限不含阅读其他作品、记录或查看全库历史的权限。
 2. 阅读 penn-setup/SKILL.md，在 penn-setup 目录运行下列命令。先只运行 plan。检查默认 .obsidian 配置、旧 .hole 数据、目标和变更范围。遇到嵌套库、非默认配置、冲突或未完成迁移时停止。作者同意且已关闭目标库、停止其他写入后，才运行 apply 和 verify。
@@ -28,14 +28,14 @@ node scripts/setup.cjs verify "<库根>"
 node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 ```
 
-5. 交稿前查依据。获准查全作讨论时，先用 `node scripts/review.cjs inbox "作品目录"` 续读作者原话，再查 `node scripts/review.cjs impacts "作品目录"`。查 warnings、acceptedIssues 和待复核项，按需用 --all 查全部引用。允许列目录时用 inventory 找无批注的材料，另按授权读正文。只读任务只报告。获准写记录后按 penn-review/SKILL.md 用 progress 记进度，relate 关联改口，links 补正依据，audit 复核。每次写前重查 revision。
-6. 核对 warnings、引文、位置、末条消息和当前正文。按技能说明使用最新 id、末条消息 id、version、generation 和 --file 运行 respond。试写时在同一条命令中加上每个 --decision 和必要的 --basis。答疑用 answer，追问用 question，试写用 candidate。没有全库历史授权时跳过 begin 和 finish-file。版本变化或定位不唯一时重读，禁止猜测。读完并引用所有适用的跨卡修订和例外后，可在同一条命令加 --reviewed 和最新 revision。
+5. 交稿前查依据。获准查全作讨论及核对待修正文时，先用 `node scripts/review.cjs inbox "作品目录"` 续读作者原话，再查 `node scripts/review.cjs impacts "作品目录"`。查 warnings、acceptedIssues 和待复核项，按需用 --all 查全部引用。允许列目录时用 inventory 找无批注的材料，另按授权读正文。只读任务只报告。获准写记录后按 penn-review/SKILL.md 用 progress 记进度，relate 关联改口，links 补正依据，audit 复核。每次写前重查 revision。reading 读取单篇，用 mark-read 和 cursor 记阶段、行号及未决。inventory --reading 需要全部文稿读取权限。
+6. 先用 trace 查作者原话的 upstream，继承 amend、limit 的必要条件，在 replace 处停止。核对 warnings、引文、位置、末条消息和当前正文。按技能说明使用最新 id、末条消息 id、version、generation 和 --file 运行 respond。试写时在同一条命令中加上每个 --decision 和必要的 --basis。答疑用 answer，追问用 question，试写用 candidate。没有全库历史授权时跳过 begin 和 finish-file。版本变化或定位不唯一时重读，禁止猜测。读完并引用所有适用的跨卡修订和例外后，可在同一条命令加 --reviewed 和最新 revision。
 7. 再次 list --all，确认回复只出现一次。请作者在原处试读，选择采纳或保留。两种选择都完成协作。不要代点采纳或恢复。时光机按文件浏览，「从此刻继续写」直接恢复全库。
-8. 已采纳后要再改，在原卡等作者回复，核对当前正文和后续因果，另交新版。让作者直接试读、对照、试改或「采纳新版」。一次撤销回上一版。禁止代为撤销。升级前备份，旧插件可能无法读取新动作。补答、交稿和已读不会关闭正文待修。手改后重新定位，核对现稿再按技能用 resolve 记录理由。恢复后重查进度。
+8. 已采纳后要再改，在原卡等作者回复，核对当前正文和后续因果，另交新版。让作者直接试读、对照、试改或「采纳新版」。一次撤销回上一版。禁止代为撤销。升级前备份，旧插件可能无法读取新动作。补答、交稿和已读不会关闭正文待修。手改后重新定位，核对现稿再按技能用 resolve 记录理由。恢复后重查进度。verify 表示已替换待核验。采纳后回读实际正文，对 currentCandidate 重新 audit 有效，才用原问题 candidate、最新 revision、正文 version 和理由 resolve 为 replacement。手改、删除、新决定、作者保留分别看技能中的 manual、removed、decision、keep。交接查 impacts --all 的 checks。
 
 ## 第一次协作怎样才算成功？
 
-按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.11.0 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
+按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.12.0 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
 
 1. 保留解压目录。安装后仍需 `penn-review`，`penn-setup` 用于检查与迁移。无需全局注册。换客户端时提供目录或重新解压同版本包，重新确认本轮授权，按现稿和讨论接手。
 2. **安装成功不代表批注位置一致。** 新库的「设置 → Penn · 主笔 → 作品目录」默认留空，使用库根。库「我的笔记」里只处理「小说/渡口」时，请作者填 `小说/渡口` 并点「应用」。AI 以「我的笔记/小说/渡口」为作品根，文件参数用 `正文/第二章.md`。已有批注先查原设置。切换目录不会搬迁讨论。
@@ -110,10 +110,10 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 
 ## 从神谕了解 Penn
 
-复核发行版时查[0.11.0 手册](https://github.com/Coh1e/penn/blob/59928951ffa55e2a652e790b782a958d677ff3b0/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
+复核发行版时查[0.12.0 手册](https://github.com/Coh1e/penn/blob/33300376b0aa9e0f76ca9933abff52ea22b82d62/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
 
-- **安装或迁移**。0.11.0 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.11.0)里的 [penn-setup](https://github.com/Coh1e/penn/blob/59928951ffa55e2a652e790b782a958d677ff3b0/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。旧 Hole 插件仍启用或有未迁移的 `.hole` 时先暂停改稿。不可拼接两套记录。
-- **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/59928951ffa55e2a652e790b782a958d677ff3b0/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
+- **安装或迁移**。0.12.0 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.12.0)里的 [penn-setup](https://github.com/Coh1e/penn/blob/33300376b0aa9e0f76ca9933abff52ea22b82d62/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。旧 Hole 插件仍启用或有未迁移的 `.hole` 时先暂停改稿。不可拼接两套记录。
+- **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/33300376b0aa9e0f76ca9933abff52ea22b82d62/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
 - **回复**。省略 `--all` 可找待处理项。只问原因就答疑。意图不清先追问。明确推迟的试写可在作者要求继续后接着带 `deferCandidate: true` 的回答写。引用参考材料前核对原文。写回时保留最新 `generation`，包括零。看不到回复时先核对文件、重读讨论、刷新批注并检查显示开关，避免重复写入。
 - **决定**。作者用对照、试读、原文来回比较，保存试改可保留两个版本。采纳后可撤销采纳。用模拟回复检查界面不能证明真实 AI 客户端已加载技能。
 - **历史**。新库默认关闭时光机。启用后库根的 `.penn/history/` 记录全库，包括作品外的文稿和附件。仅在获准记录和查看全库且确有回复时，逐篇配对 `begin` 和 `finish-file`。历史路径相对库根，批注路径相对作品目录。回查保持只读。只取一句就复制。全库恢复前核对影响范围，后续编辑会阻止快捷撤销。
