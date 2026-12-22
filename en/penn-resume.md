@@ -6,7 +6,7 @@ Locate the original discussion. Check the current draft and later author replies
 
 [First review and folder settings](penn.md) explains how to locate the same manuscript. Confirm access for this session. Ask what the author needs from the novel. Check draft version, reading order and which files are outlines. Track relevant character goals, relationships, clues, open questions and deliberate ambiguity. Report the chapters read and those still unseen.
 
-In Penn 0.10.0 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
+In Penn 0.11.0 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
 
 ## Find a decision in earlier discussions
 
@@ -38,7 +38,7 @@ Distinguish explicit directions, patterns in the work and tentative inferences. 
 
 ## Which candidates depend on a changed decision?
 
-Use the matching 0.10.0 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
+Use the matching 0.11.0 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
 
 ### Cite the author
 
@@ -69,7 +69,7 @@ On first contact state reading coverage. On resumption summarize changes and unf
 
 ## How can the next editor find a change on another card?
 
-Use the matching 0.10.0 plugin and skills. Keep read-only tasks read-only. With access to discussions across the work, run `node scripts/review.cjs impacts "project" --all`. Check warnings. Read authors after the last verified message, including answered cards. If the boundary is uncertain, check all messages. Search aliases, scenes, places and references like “as before”. The editor must identify unrecorded changes across cards. Ask the author to put chat-only decisions in a comment.
+Use the matching 0.11.0 plugin and skills. Keep read-only tasks read-only. With access to discussions across the work, run `node scripts/review.cjs impacts "project" --all`. Check warnings. Read authors after the last verified message, including answered cards. If the boundary is uncertain, check all messages. Search aliases, scenes, places and references like “as before”. The editor must identify unrecorded changes across cards. Ask the author to put chat-only decisions in a comment.
 
 Chapter 2 says both the light and horn work. Chapter 35 says only the light failed that night. With permission to keep records, use relate in the bundled skill to connect the earlier author message to the later one. Use replace for a reversal, amend for a partial change, limit for an exception and retract for a mistaken link. Specify the scene and what remains true. Connect a third decision to the second. Query impacts with the new thread and message IDs. Read change.edges and subsequent replies in changes. For unregistered changes, query the original thread. Keep questions, preferences and local experiments distinct from established facts.
 
@@ -83,6 +83,26 @@ After revisions, use `--all` for relevant chapters. Match reference paths in `ba
 
 For accepted edits, check the current draft. For open suggestions, identify changed premises. For undone edits, check for remaining effects. Lack of acceptance does not establish rejection. Report what still holds, what changed and what remains uncertain. Only edit on request.
 
+## What remains unread or unrepaired?
+
+Use the matching 0.11.0 bundle. Confirm scope first. Keep read-only tasks read-only. Run these commands in penn-review. Use supplied excerpts if access is limited.
+
+```text
+node scripts/review.cjs inbox "project"
+node scripts/review.cjs inventory "project"
+node scripts/review.cjs impacts "project"
+```
+
+Check warnings. The inbox tracks author message IDs, including answered threads. The default shows unfinished work. Use --unread for unread messages and checks after a restore. Use --all to include completed items. After a restore, verify previous and reason against the restored timeline. With write permission, use progress per message. Distinguish read, understood, recorded, pending and done. Classify decisions, revisions, exceptions, preferences, proposals, unrelated remarks and unclear references. Skipped chapters stay unread. Editors share progress in this work. Do not assume older messages were read before the upgrade.
+
+Use inventory only with permission to list the work folder. It lists ordinary Markdown files, excluding hidden paths and links. If hasThread is false, read relevant material separately within scope. State what you read and what is missing. Only the scene list may show that the outbound journey took place the day before the holiday.
+
+Check acceptedIssues and open reviews in impacts. Use --all for full evidence. Restoring the Willow Bay stop makes departure possible. If Jiu must stay aboard, “Jiu jumped off at Willow Bay” still fails. Check whether he cannot go home or chooses to stay. Who waits outside? Who knows in the next scene? Verify every necessary condition. Correct verdicts that contradict their reasons.
+
+Before sending, read all applicable revisions and exceptions. Cite each with --decision. Once verified, add --reviewed with the latest revision to the same respond command. This distinguishes known links from later changes. Leave unverified evidence open. Distinguish original, trial and accepted wording. Accepting identical text or undoing that acceptance alone does not invalidate a verdict. Check evidenceChanged, wording and previousAudit. The last field is historical.
+
+Track repairs independently. The states are open, proposed and check-location. A reply, pending verdict, new suggestion or completed reading cannot fix a passage. Check the text after acceptance and check the earlier issue after undo. After a manual edit, reattach the passage and read it in context. Use resolve with the current version and reason. If the original works again, explicitly record valid. Hand off the current problem, proposed text, unread material, open decisions and next step. See the bundled penn-review/SKILL.md for commands.
+
 ## Resume in another session
 
 For a review, check the latest request, deferred wording and later edits. To continue writing, also read the previous scene ending. Check viewpoint, character goals, planted clues and what can be revealed next. Reasons mentioned only in chat may disappear. The author can reply on the original card or bring a handoff like this one.
@@ -93,6 +113,6 @@ Reconfirm access. Use the handoff to locate source discussions. Without snapshot
 
 ## Evidence and checks
 
-Compare [thread loading](https://github.com/Coh1e/penn/blob/ba7c9c5168c149d690b0757a419b7004148de071/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/ba7c9c5168c149d690b0757a419b7004148de071/skills/penn-review/scripts/review.cjs) in 0.10.0. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
+Compare [thread loading](https://github.com/Coh1e/penn/blob/59928951ffa55e2a652e790b782a958d677ff3b0/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/59928951ffa55e2a652e790b782a958d677ff3b0/skills/penn-review/scripts/review.cjs) in 0.11.0. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
 
 [↩ Temple](README.md)
