@@ -33,3 +33,4 @@
 - [怎样在 Clink 中搜索文件、历史和目录？](clink-search.md) · 在 Clink 中用 Ctrl+R 和 fzf 搜索历史，配合 fd 查找文件和目录。快捷键失效时先查脚本路径。
 - [怎样让 Clink 在路径下一行显示提示符？](clink-prompt.md) · 用 prompt.lua 将路径和提示符分行显示。编辑脚本前，先确认 Clink 从哪个目录加载它。
 - [怎样让 CMD 启动时只显示五项系统信息？](cmd-fastfetch.md) · 在 config.jsonc 里选择 fastfetch 的五项输出。单独运行正确后，再接入 CMD 启动脚本。
+- [怎样让 AI 在原文旁试写？](penn.md) · 用 Penn 验证试读、讨论和采纳的边界。

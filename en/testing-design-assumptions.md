@@ -23,4 +23,6 @@ This is a proposed comparison. No user study took place.
 
 - [How can a write preserve later edits?](preserving-later-edits.md) An author changes the opening while trying two endings. How can you detect that edit before accepting an earlier draft?
 
+- [How can AI suggest edits in context?](penn.md) · Check preview, discussion and acceptance in Penn.
+
 [↩ Temple](README.md)

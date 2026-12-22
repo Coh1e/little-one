@@ -33,3 +33,4 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 - [How can Clink search files, history and directories?](clink-search.md) · Use Ctrl+R with fzf for command history in Clink. Add fd for files and directories. Check the script path if shortcuts fail.
 - [How can Clink show the prompt below the current path?](clink-prompt.md) · Use prompt.lua to put the path and prompt on separate lines. Check which directory Clink loads before editing the script.
 - [How can CMD show only five system details at startup?](cmd-fastfetch.md) · Choose five fastfetch fields in config.jsonc. Verify the output on its own before adding the command to the CMD startup script.
+- [How can AI suggest edits in context?](penn.md) · Check preview, discussion and acceptance in Penn.
