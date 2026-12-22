@@ -1,6 +1,6 @@
 # 笔记没改，为什么双链失效？
 
-xie 优先选择来源笔记同目录的目标。若同目录没有目标，整个笔记根目录内只能有一个同名候选。新增文件也能改变原链接的去向。
+www-editor 优先选择来源笔记同目录的目标。若同目录没有目标，整个笔记根目录内只能有一个同名候选。新增文件也能改变原链接的去向。
 
 ## 逐步改变候选集合
 
@@ -13,11 +13,11 @@ xie 优先选择来源笔记同目录的目标。若同目录没有目标，整�
 | 移除 other/topic.md | 恢复为 sub/topic.md |
 | 在 home.md 旁添加 topic.md | 同目录的 topic.md |
 
-最后一步仍能打开链接。核对目标路径才能发现变化。要固定子目录目标，在 xie 中写 `[[sub/topic]]`。移动或改名后复查路径。其他工具可能使用不同的查找规则。
+最后一步仍能打开链接。核对目标路径才能发现变化。要固定子目录目标，在 www-editor 中写 `[[sub/topic]]`。移动或改名后复查路径。其他工具可能使用不同的查找规则。
 
 ## 来源与证据
 
-xie `62ee07b` 的[同名解析规则](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L79-L116)决定自动入链。[交互跳转](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/README.md#L226-L229)允许用户选路径。[项目实测记录](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)记载 Windows 和 WSL Ubuntu 终端版中，新增同名文件后原入链消失。删除新文件后入链恢复。本次未重跑测试。
+www-editor `62ee07b` 的[同名解析规则](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L79-L116)决定自动入链。[交互跳转](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/README.md#L226-L229)允许用户选路径。[项目实测记录](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)记载 Windows 和 WSL Ubuntu 终端版中，新增同名文件后原入链消失。删除新文件后入链恢复。本次未重跑测试。
 
 ## 关联
 

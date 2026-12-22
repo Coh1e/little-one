@@ -25,7 +25,7 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 - [Why read output after closing stdin?](reading-after-stdin-eof.md) · A child can still write after stdin closes. Even after exit, the stdout and stderr pipes may still hold data.
 - [What did a save preserve?](verifying-saved-data.md) · Use an independent reader to check fields, attachments and history against a list. A matching writer and reader can both miss the same field.
 - [Does a package contain the intended release?](verifying-release-packages.md) · List the expected files from the selected commit. A manifest built from the package alone cannot reveal files that never made it in.
-- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) · xie prefers notes in the same directory. Add a file with the same name and a wiki link may still open, but lead to a different note.
+- [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) · www-editor prefers notes in the same directory. Add a file with the same name and a wiki link may still open, but lead to a different note.
 - [How can a write preserve later edits?](preserving-later-edits.md) · Compare the file with its version at open to avoid overwriting edits from another window. The draft already includes your own changes.
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) · Trace startup from Windows Terminal through start.cmd to Clink. Use XDG directories to separate configuration, command history and zoxide data.
 - [Did the destination receive the bytes from this write?](checking-write-bytes.md) · Compare the digest of the file read back with that of the bytes sent. A match cannot rule out fields lost before the write.

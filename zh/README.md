@@ -25,7 +25,7 @@
 - [关闭输入后，为什么还要读取子进程输出？](reading-after-stdin-eof.md) · 关闭 stdin 后，子进程仍能输出。即使进程已经退出，stdout 和 stderr 管道里也可能还有数据。
 - [怎样证明一次保存没有丢失数据？](verifying-saved-data.md) · 用独立读取器按清单核对字段、附件和历史。配套的读写器可能一起漏掉同一个字段。
 - [发布包里装的是正确版本吗？](verifying-release-packages.md) · 从选定提交列出应交付的文件。只看发布包自己的清单，发现不了从未装入的文件。
-- [笔记没改，为什么双链失效？](ambiguous-wiki-links.md) · xie 优先匹配同目录笔记。新增同名文件后，双链可能仍能打开，却指向了另一篇笔记。
+- [笔记没改，为什么双链失效？](ambiguous-wiki-links.md) · www-editor 优先匹配同目录笔记。新增同名文件后，双链可能仍能打开，却指向了另一篇笔记。
 - [如何避免覆盖后续修改？](preserving-later-edits.md) · 保存前对照打开时的版本，避免覆盖另一窗口的修改。当前草稿已经包含自己的编辑。
 - [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) · 从 Windows Terminal 追到 start.cmd 和 Clink。用 XDG 目录分开配置、命令历史和 zoxide 数据。
 - [目标文件收到本次写入的字节了吗？](checking-write-bytes.md) · 回读目标文件，与本次写入的字节比较摘要。字节一致，生成文件时仍可能漏掉字段。

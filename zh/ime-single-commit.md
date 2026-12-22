@@ -4,7 +4,7 @@
 
 ## 重放一轮组合
 
-xie 浏览器版使用独立的临时输入框。普通键盘输入走另一条路径。
+www-editor 浏览器版使用独立的临时输入框。普通键盘输入走另一条路径。
 
 | 事件 | 编辑器的动作 | 本轮累计提交次数 |
 | --- | --- | --- |
@@ -24,8 +24,8 @@ xie 浏览器版使用独立的临时输入框。普通键盘输入走另一条�
 
 ## 来源与证据
 
-- xie `62ee07b` · [事件处理与绑定](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/browser_ime.c#L27-L82)和[输入路径与验证范围](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/architecture/layers.md#L26-L36)。该版浏览器输入桥接依赖 Emscripten 7.0.5。
-- [Node 事件测试](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_browser_ime.c#L33-L59)重复 100 轮，断言每轮只提交一次。[浏览器探针](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/browser_ime_dom.c#L10-L59)另查焦点、组合事件和取消。项目记录区分了合成事件与实机输入，收录时未重跑测试。
+- www-editor `62ee07b` · [事件处理与绑定](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/browser_ime.c#L27-L82)和[输入路径与验证范围](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/architecture/layers.md#L26-L36)。该版浏览器输入桥接依赖 Emscripten 7.0.5。
+- [Node 事件测试](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_browser_ime.c#L33-L59)重复 100 轮，断言每轮只提交一次。[浏览器探针](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/browser_ime_dom.c#L10-L59)另查焦点、组合事件和取消。项目记录区分了合成事件与实机输入，收录时未重跑测试。
 
 ## 关联
 

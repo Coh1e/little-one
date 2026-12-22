@@ -13,9 +13,9 @@
 
 ## 来源与证据
 
-xie `62ee07b` 在刷新时[重新判断目标与替换缓存](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L274-L330)。[内存快照对照测试](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L2299-L2365)覆盖等长修改、同名文件增删和中途取消。[磁盘测试](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L3356-L3380)检查读取和复用次数。
+www-editor `62ee07b` 在刷新时[重新判断目标与替换缓存](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L274-L330)。[内存快照对照测试](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L2299-L2365)覆盖等长修改、同名文件增删和中途取消。[磁盘测试](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L3356-L3380)检查读取和复用次数。
 
-[项目实测记录](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)记载来源笔记的解析结果得到复用。WSL 的 Windows 挂载目录曾收不到新增通知。手动刷新可用。本次未重跑测试。
+[项目实测记录](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)记载来源笔记的解析结果得到复用。WSL 的 Windows 挂载目录曾收不到新增通知。手动刷新可用。本次未重跑测试。
 
 ## 关联
 

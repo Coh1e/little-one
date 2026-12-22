@@ -4,7 +4,7 @@ Commit at most once per composition. Use the composition state to identify the c
 
 ## Replay one composition
 
-The browser version of xie uses a temporary input field for the input method editor (IME). Ordinary keyboard input follows a separate path.
+The browser version of www-editor uses a temporary input field for the input method editor (IME). Ordinary keyboard input follows a separate path.
 
 | Event | Editor action | Total commits in this composition |
 | --- | --- | --- |
@@ -24,12 +24,12 @@ Keep input events that handle paste or ordinary text. Synthetic events check eve
 
 ## Evidence
 
-The xie browser bridge uses Emscripten 7.0.5. The Node test checks one commit per composition for 100 rounds. A browser probe checks focus, composition events and cancellation. No tests were rerun for this review.
+The www-editor browser bridge uses Emscripten 7.0.5. The Node test checks one commit per composition for 100 rounds. A browser probe checks focus, composition events and cancellation. No tests were rerun for this review.
 
-- [xie / src/app/browser_ime.c#L27-L82](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/browser_ime.c#L27-L82)
-- [xie / docs/design/architecture/layers.md#L26-L36](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/architecture/layers.md#L26-L36)
-- [xie / test/test_browser_ime.c#L33-L59](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_browser_ime.c#L33-L59)
-- [xie / test/browser_ime_dom.c#L10-L59](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/browser_ime_dom.c#L10-L59)
+- [www-editor / src/app/browser_ime.c#L27-L82](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/browser_ime.c#L27-L82)
+- [www-editor / docs/design/architecture/layers.md#L26-L36](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/architecture/layers.md#L26-L36)
+- [www-editor / test/test_browser_ime.c#L33-L59](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_browser_ime.c#L33-L59)
+- [www-editor / test/browser_ime_dom.c#L10-L59](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/browser_ime_dom.c#L10-L59)
 
 ## Related
 

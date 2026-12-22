@@ -13,12 +13,12 @@ If only manual refresh works, check delivery of file change notifications separa
 
 ## Evidence
 
-The xie snapshot test covers equal-length edits, name collisions and cancellation. The disk test checks read and reuse counts. The project reports reuse of parsed notes. On a Windows mount in WSL, a notification failed to arrive. Manual refresh worked. No tests were rerun for this review.
+The www-editor snapshot test covers equal-length edits, name collisions and cancellation. The disk test checks read and reuse counts. The project reports reuse of parsed notes. On a Windows mount in WSL, a notification failed to arrive. Manual refresh worked. No tests were rerun for this review.
 
-- [xie / src/app/relations.c#L274-L330](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L274-L330)
-- [xie / test/test_tui.c#L2299-L2365](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L2299-L2365)
-- [xie / test/test_tui.c#L3356-L3380](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L3356-L3380)
-- [xie / docs/design/files/navigation.md#L26-L46](https://github.com/Coh1e/xie/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)
+- [www-editor / src/app/relations.c#L274-L330](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/src/app/relations.c#L274-L330)
+- [www-editor / test/test_tui.c#L2299-L2365](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L2299-L2365)
+- [www-editor / test/test_tui.c#L3356-L3380](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/test/test_tui.c#L3356-L3380)
+- [www-editor / docs/design/files/navigation.md#L26-L46](https://github.com/Coh1e/www-editor/blob/62ee07bce1f7676f3b35b641f6a4e70c72fdc32e/docs/design/files/navigation.md#L26-L46)
 
 ## Related
 
