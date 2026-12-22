@@ -6,7 +6,7 @@ Locate the original discussion. Check the current draft and later author replies
 
 [First review and folder settings](penn.md) explains how to locate the same manuscript. Confirm access for this session. Ask what the author needs from the novel. Check draft version, reading order and which files are outlines. Track relevant character goals, relationships, clues, open questions and deliberate ambiguity. Report the chapters read and those still unseen.
 
-In Penn 0.8.3 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
+In Penn 0.9.0 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
 
 ## Find a decision in earlier discussions
 
@@ -36,6 +36,37 @@ In chapter six the author says “Try ending Atang’s scenes with action. Xiaom
 
 Distinguish explicit directions, patterns in the work and tentative inferences. Check draft period, genre, character, reason, exceptions and later choices. Compare older work cautiously. “There is no counter here” can correct a fact. “Add nothing to this sentence” also limits this edit. Neither establishes a dislike of objects. Revise old inferences when the author changes direction. Do not create a profile without permission.
 
+## Which candidates depend on a changed decision?
+
+Use the matching 0.9.0 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
+
+### Cite the author
+
+In Last Ferry, the author confirms in chapter twenty that the woman is his aunt. In eight, he has not recognized her. In two, the author says to ask a question if he has not recognized her and call out once if he has. “Can I help you?” in forty-two depends on the last two directions. Kinship determines how to address her after recognition. Link only the messages that affect this suggestion.
+
+From `penn-review`, append `--decision threadID authorMessageID lastReadMessageID rationale` to `respond ... candidate` for each decision. Use the source thread ID, the author message ID and the ID of the final message you read in that thread. The last one can be an AI reply. Reread if another message arrives. Each link saves the full author message, date, source and rationale in the target thread. Confirm permission to copy the message. Use `--basis` for manuscript quotes.
+
+### Check changes on resumption
+
+With access to all project discussions, run these read-only queries. Check `warnings` first. The project-wide count of candidates without decision links is `unlinked`.
+
+```sh
+node scripts/review.cjs impacts "project"
+node scripts/review.cjs impacts "project" "sourceThreadID"
+node scripts/review.cjs impacts "project" "sourceThreadID" "originalAuthorMessageID"
+```
+
+The first finds links with later author messages or unverifiable sources. The others return all references to the specified discussion or decision, including unchanged links. Use the original cited ID. The new reply may have no links yet. Run this check even if no requests are pending. Inspect target, candidate, acceptance and trial details in `results`. Follow `links` back to the source. Single-file `list --all` also reports candidates in `decisionWarnings`.
+
+Suppose chapter eight gains “Reverse that. He knew who she was immediately. Keep the rest.” No search term may match. Even if `AuthorHits` stays the same, read through the end. Resolve “that”. Separate fact, character knowledge, pretence, reader knowledge, reveal timing and wording. If only recognition changes and he is sincere, the question loses its basis. Kinship and the conditional rule still apply. When asked for a new suggestion, try “Auntie!” and cite the updated decision.
+
+“She carried an umbrella” also triggers review but may leave the question valid. AI replies alone do not trigger it. Search separately for corrections on other cards, changes made only in chat and older unlinked candidates. Check references like “as before” and “the first version”. Ask when unclear. A notice requests judgment. It cannot undo acceptance. Discussing it does not clear it.
+
+### Report only what helps
+
+On first contact state reading coverage. On resumption summarize changes and unfinished work. Reply on the card during routine editing. Quote conflicting lines briefly and expand on request. “The original” can mean an idea, candidate, earlier sentence or entire version. Clarify the target. Use read-only lookup for one sentence. Leave restoration to the author.
+
+
 ## Recheck earlier suggestions
 
 After revisions, use `--all` for relevant chapters. Match reference paths in `basis`. Look for discussions without explicit references too. Check `basisWarnings` and `current`. Replacing “Only then did Atang know” with “Atang already knew” can flag a missing quote. Adding “Xiaoman imagined the conversation” before an intact quote may trigger no warning. Reread the passage and check who speaks.
@@ -52,6 +83,6 @@ Reconfirm access. Use the handoff to locate source discussions. Without snapshot
 
 ## Evidence and checks
 
-Compare [thread loading](https://github.com/Coh1e/penn/blob/0d51fc759cbcd806b7c5c2547306f5ef0bf6d479/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/0d51fc759cbcd806b7c5c2547306f5ef0bf6d479/skills/penn-review/scripts/review.cjs) in 0.8.3. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
+Compare [thread loading](https://github.com/Coh1e/penn/blob/6a3cdccbcd9225758266705cc4baac89dc1b8c70/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/6a3cdccbcd9225758266705cc4baac89dc1b8c70/skills/penn-review/scripts/review.cjs) in 0.9.0. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
 
 [↩ Temple](README.md)
