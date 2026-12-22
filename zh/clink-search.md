@@ -56,6 +56,7 @@ zoxide query --list
 
 ## 关联
 
+- [Scoop 装好了，为什么 CMD 里 Ctrl+T 没反应？](cmd-clink-scoop.md) 选择框为空和按键无响应要分开查。
 - [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 快捷键无效时，先核对 Clink 的脚本路径。
 - [怎样让 Clink 在路径下一行显示提示符？](clink-prompt.md) Ctrl+R 失效时，可用同目录的自定义提示符作对照。提示符生效只说明它自己的脚本已加载。
 

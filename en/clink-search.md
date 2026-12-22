@@ -56,6 +56,7 @@ The examples use the [original configuration](https://github.com/Coh1e/blog/blob
 
 ## Related
 
+- [Why does Ctrl+T do nothing in CMD after a Scoop install?](cmd-clink-scoop.md) Distinguish an empty picker from an unresponsive shortcut.
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Check the Clink script path if shortcuts fail.
 - [How can Clink show the prompt below the current path?](clink-prompt.md) If Ctrl+R fails, compare it with a custom prompt in the same directory. A working prompt only confirms that its own script loaded.
 

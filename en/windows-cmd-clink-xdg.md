@@ -125,6 +125,7 @@ The examples use the [original configuration](https://github.com/Coh1e/blog/blob
 
 ## Related
 
+- [Why does Ctrl+T do nothing in CMD after a Scoop install?](cmd-clink-scoop.md) Once the paths match, test the programs and bindings.
 - [How can you identify manual edits after deployment?](restoring-settings.md) A deployment script sets a user variable and you edit it later. How can recovery distinguish those changes?
 
 [↩ Temple](README.md)
