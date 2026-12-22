@@ -8,9 +8,9 @@
 
 同一句话可以出现两次。将讨论绑定到选区或光标，保留原引文和位置，避免按文字全局替换。回答、追问和候选写回同一讨论。候选可以试读和试改。正文相同的两稿也可能有不同的讨论，因而需要分别验证正文和批注。
 
-## Penn 0.21.2 操作说明
+## Penn 0.21.3 操作说明
 
-本节适用于 0.21.2、桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上的本地 AI。核对 [Penn 发行页](https://github.com/Coh1e/penn/releases)、VERSION 和插件 manifest.json。版本不符时先找匹配包。旧包按随包指南操作。网页本身不授予权限。
+本节适用于 0.21.3、桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上的本地 AI。核对 [Penn 发行页](https://github.com/Coh1e/penn/releases)、VERSION 和插件 manifest.json。版本不符时先找匹配包。旧包按随包指南操作。网页本身不授予权限。
 
 1. 向作者确认库根、允许阅读的作品目录及目标文稿。说明 AI 服务可能收到所选内容。安装权限不含阅读其他作品、记录或查看全库历史的权限。
 2. 阅读 penn-setup/SKILL.md，在 penn-setup 目录运行下列命令。先只运行 plan。检查默认 .obsidian 配置、旧 .hole 数据、目标和变更范围。遇到嵌套库、非默认配置、冲突或未完成迁移时停止。作者同意且已关闭目标库、停止其他写入后，才运行 apply 和 verify。
@@ -46,13 +46,15 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 20. 无关改动或等义整理先核对语境，再用 retain 沿用结论。按 coverage.byFile、toInspect、newLeads 接手，premise 逐项核对，inspect 记清查进度。用 --replaces 交替代稿，旧稿用 replacement 补记。按技能和[接手专题](penn-resume.md)追踪 deliveries，分别核对作者原话、实际落稿和遗留问题。
 21. 按写作问题查 issues 和 coverage.openIssues。每次替代逐项继承，区分作者暂缓、拒绝、并存、保留和选稿。核对 prose 的实际正文，按技能逐项解决，回看 recheck。
 
-0.21.2 · “用上一版”沿当前候选的替代关系找前稿。“用第二版”按同卡候选出现顺序计数。作者先选、实际采纳、回读核验是三个步骤。核验选中稿后，未选稿退出催办。只接受意思明确的整条回复。否定、混合指令、反问和无法确认的说法登记 clarify，回原卡问清楚。
+0.21.3 · “用上一版”沿当前候选的替代关系找前稿。“用第二版”按同卡候选出现顺序计数。作者先选、实际采纳、回读核验是三个步骤。核验选中稿后，未选稿退出催办。只接受意思明确的整条回复。否定、混合指令、反问和无法确认的说法登记 clarify，回原卡问清楚。
 
-0.21.2 · 从第三稿选回第一稿时，先看所选稿的 selectedFrom 和问题的 drafts。实际采纳并核验后，第二、三稿停止催办。后稿发现的问题逐件回到第一稿核实，不能由一次选稿全部结案。若正文后来又改了，查看 recheck。
+0.21.3 · 从第三稿选回第一稿时，先看所选稿的 selectedFrom 和问题的 drafts。实际采纳并核验后，第二、三稿停止催办。后稿发现的问题逐件回到第一稿核实，不能由一次选稿全部结案。若正文后来又改了，查看 recheck。
+
+0.21.3 · 过期交接和待问仍在 handoff.outdated。它们提到某条候选，只提醒你更新进度。查真正依赖了错误判断的旧稿时看 corrections，先分清预告和已经登记的纠错。
 
 ## 第一次协作怎样才算成功？
 
-按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.21.2 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
+按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.21.3 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
 
 1. 保留解压目录。安装后仍需 `penn-review`，`penn-setup` 用于检查与迁移。无需全局注册。换客户端时提供目录或重新解压同版本包，重新确认本轮授权，按现稿和讨论接手。
 2. **安装成功不代表批注位置一致。** 新库的「设置 → Penn · 主笔 → 作品目录」默认留空，使用库根。库「我的笔记」里只处理「小说/渡口」时，请作者填 `小说/渡口` 并点「应用」。AI 以「我的笔记/小说/渡口」为作品根，文件参数用 `正文/第二章.md`。已有批注先查原设置。切换目录不会搬迁讨论。
@@ -127,10 +129,10 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 
 ## 从神谕了解 Penn
 
-复核发行版时查[0.21.2 手册](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
+复核发行版时查[0.21.3 手册](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
 
-- **安装或迁移**。0.21.2 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.21.2)里的 [penn-setup](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。旧 Hole 插件仍启用或有未迁移的 `.hole` 时先暂停改稿。不可拼接两套记录。
-- **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
+- **安装或迁移**。0.21.3 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.21.3)里的 [penn-setup](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。旧 Hole 插件仍启用或有未迁移的 `.hole` 时先暂停改稿。不可拼接两套记录。
+- **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
 - **回复**。省略 `--all` 可找待处理项。只问原因就答疑。意图不清先追问。明确推迟的试写可在作者要求继续后接着带 `deferCandidate: true` 的回答写。引用参考材料前核对原文。写回时保留最新 `generation`，包括零。看不到回复时先核对文件、重读讨论、刷新批注并检查显示开关，避免重复写入。
 - **决定**。作者用对照、试读、原文来回比较，保存试改可保留两个版本。采纳后可撤销采纳。用模拟回复检查界面不能证明真实 AI 客户端已加载技能。
 - **历史**。新库默认关闭时光机。启用后库根的 `.penn/history/` 记录全库，包括作品外的文稿和附件。仅在获准记录和查看全库且确有回复时，逐篇配对 `begin` 和 `finish-file`。历史路径相对库根，批注路径相对作品目录。回查保持只读。只取一句就复制。全库恢复前核对影响范围，后续编辑会阻止快捷撤销。

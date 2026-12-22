@@ -6,7 +6,7 @@ Locate the original discussion. Check the current draft and later author replies
 
 [First review and folder settings](penn.md) explains how to locate the same manuscript. Confirm access for this session. Ask what the author needs from the novel. Check draft version, reading order and which files are outlines. Track relevant character goals, relationships, clues, open questions and deliberate ambiguity. Report the chapters read and those still unseen.
 
-In Penn 0.21.2 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
+In Penn 0.21.3 a file argument filters results. The script reads project discussions first. It can also read files cited by candidates. If access to one chapter does not cover those reads, work from excerpts the author supplies. Do not expand to the project or vault history on your own.
 
 ## Find a decision in earlier discussions
 
@@ -38,7 +38,7 @@ Distinguish explicit directions, patterns in the work and tentative inferences. 
 
 ## Which candidates depend on a changed decision?
 
-Use the matching 0.21.2 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
+Use the matching 0.21.3 plugin and skill. Version 0.8.3 has no decision links. Search earlier discussions manually for older candidates.
 
 ### Cite the author
 
@@ -69,7 +69,7 @@ On first contact state reading coverage. On resumption summarize changes and unf
 
 ## How can the next editor find a change on another card?
 
-Use the matching 0.21.2 plugin and skills. Keep read-only tasks read-only. With access to discussions across the work, run `node scripts/review.cjs impacts "project" --all`. Check warnings. Read authors after the last verified message, including answered cards. If the boundary is uncertain, check all messages. Search aliases, scenes, places and references like “as before”. The editor must identify unrecorded changes across cards. Ask the author to put chat-only decisions in a comment.
+Use the matching 0.21.3 plugin and skills. Keep read-only tasks read-only. With access to discussions across the work, run `node scripts/review.cjs impacts "project" --all`. Check warnings. Read authors after the last verified message, including answered cards. If the boundary is uncertain, check all messages. Search aliases, scenes, places and references like “as before”. The editor must identify unrecorded changes across cards. Ask the author to put chat-only decisions in a comment.
 
 Chapter 2 says both the light and horn work. Chapter 35 says only the light failed that night. With permission to keep records, use relate in the bundled skill to connect the earlier author message to the later one. Use replace for a reversal, amend for a partial change, limit for an exception and retract for a mistaken link. Specify the scene and what remains true. Connect a third decision to the second. Query impacts with the new thread and message IDs. Read change.edges and subsequent replies in changes. For unregistered changes, query the original thread. Keep questions, preferences and local experiments distinct from established facts.
 
@@ -85,7 +85,7 @@ For accepted edits, check the current draft. For open suggestions, identify chan
 
 ## What remains unread or unrepaired?
 
-Use the matching 0.21.2 bundle. Confirm scope first. Keep read-only tasks read-only. Run these commands in penn-review. Use supplied excerpts if access is limited.
+Use the matching 0.21.3 bundle. Confirm scope first. Keep read-only tasks read-only. Run these commands in penn-review. Use supplied excerpts if access is limited.
 
 ```text
 node scripts/review.cjs inbox "project"
@@ -105,7 +105,7 @@ Track repairs independently. The states are open, proposed and check-location. A
 
 ## How can an editor verify reading, inherited conditions and repairs?
 
-Use 0.21.2. Check permissions first. Leave records unchanged for read-only work. Run the commands from penn-review with the prefix `node scripts/review.cjs`. Reading, decisions and verification require separate evidence.
+Use 0.21.3. Check permissions first. Leave records unchanged for read-only work. Run the commands from penn-review with the prefix `node scripts/review.cjs`. Reading, decisions and verification require separate evidence.
 
 **Manuscripts.** Use inbox for author messages. Plain inventory lists paths and discussion coverage. Use reading with a relative path to read one file. Add --text for text and progress history. Use inventory --reading only with permission to read all manuscripts. Follow the bundled skill. Pass the latest cursor, stage, line and notes to mark-read. Specify skipped sections, evidence and open questions. Check changed after edits and recheck after a restore. Notes in .penn/reading follow relative paths and do not roll back with vault history. Check renames separately. A record cannot prove comprehension.
 
@@ -113,7 +113,7 @@ Use 0.21.2. Check permissions first. Leave records unchanged for read-only work.
 
 **Repairs.** Review queries can read passages with invalid verdicts. Check access and warnings. Compare original and actual text and both candidate IDs in acceptedIssues. The verify state means a replacement awaits verification. If the ferry was cancelled, changing “She caught the morning ferry” to “The morning ferry sailed” leaves the conflict. If she folds her ticket, check when she bought it, the evening service and later scenes. Read the actual insertion.
 
-After acceptance, audit currentCandidate again. Once valid, use resolve with the issue identifier (openedBy in 0.21.2, candidate in 0.12.0), fresh revision, current version and reason. The replacement must change the passage. Use manual after reattaching a hand edit, removed after verifying an empty position, decision after citing and checking a changed decision, and keep for an explicit author exception. The last two require a later author statement and its thread ID. Earlier closures without evidence may reopen. Leave uncertainty open. Never accept, undo or restore for the author.
+After acceptance, audit currentCandidate again. Once valid, use resolve with the issue identifier (openedBy in 0.21.3, candidate in 0.12.0), fresh revision, current version and reason. The replacement must change the passage. Use manual after reattaching a hand edit, removed after verifying an empty position, decision after citing and checking a changed decision, and keep for an explicit author exception. The last two require a later author statement and its thread ID. Earlier closures without evidence may reopen. Leave uncertainty open. Never accept, undo or restore for the author.
 
 **Handoff.** Compare checks in impacts --all with reading claims, missing relations, affected candidates, reviews and repairs. Check unread files, pending requests, lost positions and unlinked suggestions separately. Report actual coverage, verified repairs, replacements awaiting checks, author exceptions and next steps. Recheck after undo or a location change. An empty list cannot certify the work.
 
@@ -134,11 +134,15 @@ node scripts/review.cjs impacts "project" --all
 4. Closed repairs can reopen. Handle each openedBy in acceptedIssues separately. Recheck sources for the current suggestion and earlier issue. Audit the actual insertion. Resolve and verify each issue. Record distinct issues with separate audit invalid actions. Avoid duplicates.
 5. In Backlight the evening bell is silent on the 15th and rings on the 16th. A date change requires another look at “the bell finally rang.” If Qiu brought no bag, check both her grip in chapter 18 and the bag in the drawer in chapter 19. Search for unrecorded causes and consequences. Check what the characters and reader know. Report unread chapters, uncertain inferences, repairs and remaining issues.
 
-0.21.2 · “Use the previous draft” follows the replacement link. Numbered drafts count candidates in thread order. Selection, adoption and verification are separate. Verify the chosen draft to retire the alternative. Record clarify and ask about negation, mixed replies or ambiguous instructions.
+0.21.3 · “Use the previous draft” follows the replacement link. Numbered drafts count candidates in thread order. Selection, adoption and verification are separate. Verify the chosen draft to retire the alternative. Record clarify and ask about negation, mixed replies or ambiguous instructions.
 
-0.21.2 · When the author returns from draft three to draft one, check selectedFrom and each issue’s drafts. Adoption and verification retire reminders for the skipped versions. Reassess each issue against the selected text. Revisit recheck after later edits.
+0.21.3 · When the author returns from draft three to draft one, check selectedFrom and each issue’s drafts. Adoption and verification retire reminders for the skipped versions. Reassess each issue against the selected text. Revisit recheck after later edits.
 
-## Where did the original problem go after three drafts? (0.21.2)
+0.21.3 · The default impacts list filters for drafts needing review. An audit can still require a separate correction disposition. Check next, fresh and previous in corrections.
+
+0.21.3 · Outdated notes and questions remain in handoff.outdated. Mentioning a candidate in a handoff does not create a correction. Check corrections for dependencies on actual judgments, distinguishing previews from recorded work.
+
+## Where did the original problem go after three drafts? (0.21.3)
 
 The first draft wrongly says Xu Ning missed a shift change. The next removes the explanation. The author moves a cup to the edge of the desk. A later edit changes enamel to glass. The third draft restores enamel. Whether the gesture should be gentler remains a separate question.
 
@@ -150,7 +154,7 @@ The first draft wrongly says Xu Ning missed a shift change. The next removes the
 
 “Make it gentler” could mean pushing the cup with two fingers. Adding “without a sound” may imply a wish to avoid alerting someone. Check viewpoint, listeners and intent before adding that implication.
 
-## Does a scenery edit reopen every review? (0.21.2)
+## Does a scenery edit reopen every review? (0.21.3)
 
 Changing two trees to three leaves “Qing had already read the letter” intact. Reread the scene and timeline. If the trees have no bearing on the reading, record why with `retain refresh`. A new sentence saying she forged the letter changes the interpretation even if the quotation survives. Investigate missing or repeated quotations and other counterevidence. Use `retain reword` only for equivalent wording. Preserve who, when, scope, negation and certainty.
 
@@ -160,7 +164,7 @@ Changing two trees to three leaves “Qing had already read the letter” intact
 
 **Follow the author’s choice.** The author says she read it before entering. Try “She sat beside the piano and looked up at him. ‘Let me guess?’” Cite the old draft, intended fix and remaining work with --replaces. Wait for the author. Read any reply and cite an explicit choice to keep the original. After adoption, reread the actual wording in context, resolve outstanding issues and verify the passage. Recheck after undo or loss of location.
 
-## Can an empty queue hide an old mistake? (0.21.2)
+## Can an empty queue hide an old mistake? (0.21.3)
 
 A broken radio led the editor to assume the brother had missed the ferry cancellation. “She believed him. He was in the dark too.” A signed receipt overturns the assumption. If the draft lacked a citation, the queue could be empty while that line survived.
 
@@ -172,7 +176,7 @@ A broken radio led the editor to assume the brother had missed the ferry cancell
 
 **Report separate counts.** For example, six drafts include three linked, one explicitly independent and two awaiting inspection. One draft still has two unresolved premises. Chapter three remains unread and one accepted passage awaits verification. Check downstream effects, repairs and messages separately. Report gaps without writing in read-only mode.
 
-## What happens to drafts after a misreading? (0.21.2)
+## What happens to drafts after a misreading? (0.21.3)
 
 I gave Cen Qing a light tone when she said the ferry would run. I thought her phone was off before the cancellation notice arrived. A signed receipt places it earlier. That rules out ignorance. It leaves her motive open. The tone may still work for a different reason.
 
@@ -181,7 +185,7 @@ I gave Cen Qing a light tone when she said the ferry would run. I thought her ph
 3. Revise or withdraw the original topic and revisit dependent inferences. Inspect handoff.corrections.open. A preview precedes correction. After correction each item persists until addressed. Follow routes through direct citations, premises, author messages and overlapping passages. Legacy reconstructions can be incomplete. Even with an empty affected list, check `impacts --all`, unlinked drafts, discussions and accepted text for undocumented connections.
 4. Leave a concrete handoff. “Keep the tone, withdraw the rationale. Ask about the attendant in chapter three. Verify the accepted line in chapter six.” Keep unresolved work open. Reread actual prose and check each repair before closing. Inspect closed, history and reopened items. Bind the next note to its tasks and run briefing again. In read-only mode report findings. Obtain permission before storing quotations, judgments or dispositions.
 
-## How to keep a misreading out of the next session (0.21.2)
+## How to keep a misreading out of the next session (0.21.3)
 
 In Empty Seat the inspector circles the 15th in a column. A reviewer assumes the column is on the ticket and asks the next session to change the 15th to the 16th. The author later specifies that the ticket shows the 16th. The circle is on the interview record. Following the old instruction would erase the intended discrepancy.
 
@@ -330,6 +334,6 @@ Reconfirm access. Use the handoff to locate source discussions. Without snapshot
 
 ## Evidence and checks
 
-Compare [thread loading](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/skills/penn-review/scripts/review.cjs) in 0.21.2. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
+Compare [thread loading](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/skills/penn-review/scripts/review.cjs) in 0.21.3. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
 
 [↩ Temple](README.md)

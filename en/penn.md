@@ -8,9 +8,9 @@ An author selects the second occurrence of “father”. AI suggests “by the w
 
 A phrase can appear twice. Anchor a thread to a selection or cursor and keep its quote and position. Avoid global replacement. Write answers, questions and candidates to the same thread. Authors can preview and edit a candidate. Two drafts with identical prose can have different discussions, so check both.
 
-## Penn 0.21.2 operating guide
+## Penn 0.21.3 operating guide
 
-Use 0.21.2 with desktop Obsidian 1.12.7 or later and a local AI that can run Node.js 18 or later. Check [Penn releases](https://github.com/Coh1e/penn/releases), VERSION and the plugin manifest.json. Stop on a mismatch. Follow the bundled guide for older versions. A web page grants no permission.
+Use 0.21.3 with desktop Obsidian 1.12.7 or later and a local AI that can run Node.js 18 or later. Check [Penn releases](https://github.com/Coh1e/penn/releases), VERSION and the plugin manifest.json. Stop on a mismatch. Follow the bundled guide for older versions. A web page grants no permission.
 
 1. Ask the author to identify the vault root, permitted work folder and manuscript. Explain that the AI service may receive selected content. Installation grants no permission to read other works or record or inspect vault history.
 2. Read penn-setup/SKILL.md. From penn-setup, run plan alone first. Check the target, default .obsidian configuration, legacy .hole data and proposed changes. Stop for nested vaults, custom configuration, conflicts or incomplete migration. Run apply and verify only after approval, with the vault closed and all writers stopped.
@@ -46,13 +46,15 @@ node scripts/review.cjs list "<work folder>" "<relative manuscript path>" --all
 20. Check context before using retain for incidental edits or equivalent wording. Resume from coverage.byFile, toInspect and newLeads. Use premise for individual checks and inspect for progress. Send replacements with --replaces or record older links with replacement. Follow deliveries through author choice, accepted text and remaining issues using the skill and [resumption guide](penn-resume.md).
 21. Track each problem through issues and coverage.openIssues. Carry items separately, distinguish author choices, check actual prose and resolve each item. Revisit recheck entries.
 
-0.21.2 · “Use the previous draft” follows the replacement link. Numbered drafts count candidates in thread order. Selection, adoption and verification are separate. Verify the chosen draft to retire the alternative. Record clarify and ask about negation, mixed replies or ambiguous instructions.
+0.21.3 · “Use the previous draft” follows the replacement link. Numbered drafts count candidates in thread order. Selection, adoption and verification are separate. Verify the chosen draft to retire the alternative. Record clarify and ask about negation, mixed replies or ambiguous instructions.
 
-0.21.2 · When the author returns from draft three to draft one, check selectedFrom and each issue’s drafts. Adoption and verification retire reminders for the skipped versions. Reassess each issue against the selected text. Revisit recheck after later edits.
+0.21.3 · When the author returns from draft three to draft one, check selectedFrom and each issue’s drafts. Adoption and verification retire reminders for the skipped versions. Reassess each issue against the selected text. Revisit recheck after later edits.
+
+0.21.3 · Outdated notes and questions remain in handoff.outdated. Mentioning a candidate in a handoff does not create a correction. Check corrections for dependencies on actual judgments, distinguishing previews from recorded work.
 
 ## What completes a first review?
 
-Use the [current guide](https://github.com/Coh1e/penn/blob/main/docs/guide.en.md) for the interface. The pinned sources below document 0.21.2. Follow the matching bundle for commands. The original 0.8.0 bundle omits the folder check below. Do it before the first comment.
+Use the [current guide](https://github.com/Coh1e/penn/blob/main/docs/guide.en.md) for the interface. The pinned sources below document 0.21.3. Follow the matching bundle for commands. The original 0.8.0 bundle omits the folder check below. Do it before the first comment.
 
 1. Keep the extracted bundle. Replies need `penn-review`. Checks and migration use `penn-setup`. Global registration is optional. Give a new assistant the folder or extract the same version again. Reconfirm scope and resume from the manuscript and thread.
 2. **Installation alone cannot verify the comment location.** In a new vault, Settings → Penn · 主笔 → 作品目录 defaults to blank, meaning the vault root. For Fiction/Crossing inside My Notes, enter `Fiction/Crossing` and click 应用 (Apply). From penn-review, pass My Notes/Fiction/Crossing as the project argument with file argument `Chapters/Two.md`. Check the original setting for existing comments. Switching folders leaves discussions behind.
@@ -127,10 +129,10 @@ Across sessions, check the current draft, authorized discussions and agreed conv
 
 ## Learn Penn from the Oracle
 
-For a version check, read the [0.21.2 guide](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/docs/guide.md) and follow the matching release instructions below. For explanations, use the public example without opening a vault. If you cannot access local files or run commands, report that limit. Never claim an installation or reply succeeded without checking.
+For a version check, read the [0.21.3 guide](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/docs/guide.md) and follow the matching release instructions below. For explanations, use the public example without opening a vault. If you cannot access local files or run commands, report that limit. Never claim an installation or reply succeeded without checking.
 
-- **Setup and migration.** For 0.21.2, use [penn-setup](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/skills/penn-setup/SKILL.md) from the [full bundle](https://github.com/Coh1e/penn/releases/tag/v0.21.2). The standalone ZIP contains only the plugin. Distinguish the vault, project folder and manuscript. Pause reviews if Hole remains enabled or unmigrated `.hole` data exists. Never combine both stores manually.
-- **Read comments.** Follow [penn-review](https://github.com/Coh1e/penn/blob/35c02b635e518bdbba7dcec8565f2ff7162081b1/skills/penn-review/SKILL.md) one manuscript at a time. Threads live in the project’s `.penn/threads/`. A selection marks a replacement and a cursor marks an insertion. Saving a comment sends no AI request. Check `position.anchor` after reattachment and retain the original `anchor`. Ask the author to reattach lost quotations.
+- **Setup and migration.** For 0.21.3, use [penn-setup](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/skills/penn-setup/SKILL.md) from the [full bundle](https://github.com/Coh1e/penn/releases/tag/v0.21.3). The standalone ZIP contains only the plugin. Distinguish the vault, project folder and manuscript. Pause reviews if Hole remains enabled or unmigrated `.hole` data exists. Never combine both stores manually.
+- **Read comments.** Follow [penn-review](https://github.com/Coh1e/penn/blob/fc289e43b4984440cab7a0f238509ef2ee856bda/skills/penn-review/SKILL.md) one manuscript at a time. Threads live in the project’s `.penn/threads/`. A selection marks a replacement and a cursor marks an insertion. Saving a comment sends no AI request. Check `position.anchor` after reattachment and retain the original `anchor`. Ask the author to reattach lost quotations.
 - **Reply.** Omit `--all` to find pending work. Answer requests for explanation and ask about unclear intent. Resume an answer marked `deferCandidate: true` when the author asks for the deferred wording. Verify quoted references. Pass the latest `generation`, including zero. For missing replies, check the file, reread the thread, refresh comments and check visibility before retrying.
 - **Decide.** The author can compare, preview, return to the original, save a separate trial and undo acceptance. Simulated replies test the interface. They cannot confirm that a real assistant loaded a skill.
 - **History.** Time Machine starts off in new vaults. Once enabled, the vault’s `.penn/history/` covers all notes and attachments, including those outside the project. Pair `begin` and `finish-file` per manuscript only when replying with permission to record and read vault history. History paths start at the vault. Comment paths start at the project. Keep lookups read-only. Copy individual sentences. Inspect the scope before a vault restore. Later edits block quick undo.
