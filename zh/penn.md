@@ -33,7 +33,7 @@
 本节适用于 0.21.13、桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上的本地 AI。核对 [Penn 发行页](https://github.com/Coh1e/penn/releases)、VERSION 和插件 manifest.json。版本不符时先找匹配包。旧包按随包指南操作。网页本身不授予权限。
 
 1. 向作者确认库根、允许阅读的作品目录及目标文稿。说明 AI 服务可能收到所选内容。安装权限不含阅读其他作品、记录或查看全库历史的权限。
-2. 阅读 penn-setup/SKILL.md，在 penn-setup 目录运行下列命令。先只运行 plan。检查默认 .obsidian 配置、旧 .hole 数据、目标和变更范围。遇到嵌套库、非默认配置、冲突或未完成迁移时停止。作者同意且已关闭目标库、停止其他写入后，才运行 apply 和 verify。
+2. 阅读 penn-setup/SKILL.md，在 penn-setup 目录运行下列命令。先只运行 plan。检查默认 .obsidian 配置、Penn 数据、目标和变更范围。遇到嵌套库、非默认配置、冲突或未完成的安装时停止。作者同意且已关闭目标库、停止其他写入后，才运行 apply 和 verify。
 
 ```sh
 node scripts/setup.cjs plan "<库根>"
@@ -80,7 +80,7 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 
 按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.21.13 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
 
-1. 保留解压目录。安装后仍需 `penn-review`，`penn-setup` 用于检查与迁移。无需全局注册。换客户端时提供目录或重新解压同版本包，重新确认本轮授权，按现稿和讨论接手。
+1. 保留解压目录。安装后仍需 `penn-review`，`penn-setup` 用于检查与升级。无需全局注册。换客户端时提供目录或重新解压同版本包，重新确认本轮授权，按现稿和讨论接手。
 2. **安装成功不代表批注位置一致。** 新库的「设置 → Penn · 主笔 → 作品目录」默认留空，使用库根。库「我的笔记」里只处理「小说/渡口」时，请作者填 `小说/渡口` 并点「应用」。AI 以「我的笔记/小说/渡口」为作品根，文件参数用 `正文/第二章.md`。已有批注先查原设置。切换目录不会搬迁讨论。
 3. 收到处理请求再查。复述文件名、引文及邻近文字。请作者核对同一张卡片出现一条回复。追问后等作者在卡片补答，再按新请求试写。重读确认候选只有一份、原文未变。只能验证脚本时说明界面待确认。
 4. 普通列表为空时，对同一篇用 `--all`。有记录就看末条消息、试改与采纳状态。没有记录也没有警告，仍可能是目录不符。核对保存、插件设置和相对路径，不越权查全库。位置丢失请作者重新定位。
@@ -155,7 +155,7 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 
 复核发行版时查[0.21.13 手册](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
 
-- **安装或迁移**。0.21.13 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.21.13)里的 [penn-setup](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。旧 Hole 插件仍启用或有未迁移的 `.hole` 时先暂停改稿。不可拼接两套记录。
+- **安装或升级**。0.21.13 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.21.13)里的 [penn-setup](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。
 - **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
 - **回复**。省略 `--all` 可找待处理项。只问原因就答疑。意图不清先追问。明确推迟的试写可在作者要求继续后接着带 `deferCandidate: true` 的回答写。引用参考材料前核对原文。写回时保留最新 `generation`，包括零。看不到回复时先核对文件、重读讨论、刷新批注并检查显示开关，避免重复写入。
 - **决定**。作者用对照、试读、原文来回比较，保存试改可保留两个版本。采纳后可撤销采纳。用模拟回复检查界面不能证明真实 AI 客户端已加载技能。
