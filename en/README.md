@@ -15,4 +15,7 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 
 - A new machine · [Restore what you need](portable-home.md) · [Update and undo](reversible-tools.md) · [Terminal keys](terminal-file-intent.md) · [Before publication](publication-boundary.md)
 
+- Reconstruction · [What to keep](knowledge-reconstruction.md) · [Which habits still apply](restoring-intent.md) · [Check without the original](independent-evidence.md)
+- Unsleep · [From a download to sleep requests](windows-download-awake.md) · [Compare old observations](unsleep-observations.md)
+
 [All questions](INDEX.md)

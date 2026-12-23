@@ -21,6 +21,10 @@ Unsleep 分别请求系统防休眠和屏幕常亮。让系统防休眠先生效
 
 若允许并发会话，在旧回调到达前启动新会话。检查旧请求的清理操作是否误释放新资源。单次请求测试不覆盖这种情况。
 
+## 谁还能执行清理？
+
+区分会话停止、本次持有已确认释放、所有持有者均已释放。[计数请求](unsleep-requests.md)减一次后仍可能有余额。如果进程在清理前消失，正常退出路径无法证明剩余效果。另查平台回收了什么，还有谁在持有。先对照[独立持有者](windows-download-awake.md)，再判断效果归谁。
+
 ## 来源与证据
 
 - Unsleep `0c580ec` · [请求状态与故障规则](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/design/behavior.md#L24-L64)、[结果处理与释放判断](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/src/core/model.c#L450-L521)和 [Windows 调用](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/src/win32/app.c#L312-L360)。

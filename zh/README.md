@@ -15,4 +15,7 @@
 
 - 换机 · [只恢复需要的能力](portable-home.md) · [更新与撤销](reversible-tools.md) · [终端按键](terminal-file-intent.md) · [发布前检查](publication-boundary.md)
 
+- 重新实现 · [哪些知识值得留下](knowledge-reconstruction.md) · [哪些习惯仍适用](restoring-intent.md) · [没有原实现怎样检错](independent-evidence.md)
+- Unsleep · [从下载走到电源请求](windows-download-awake.md) · [对照旧版观察](unsleep-observations.md)
+
 [全部问题](INDEX.md)

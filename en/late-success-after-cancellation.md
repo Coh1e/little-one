@@ -21,6 +21,10 @@ For a read-only check, close the backup list in www-kdbx. This changes the view 
 
 For concurrent sessions, start another session before the old callback arrives. Check that cleanup keeps the new resources. A single request test does not cover this case.
 
+## Who can still clean up?
+
+Distinguish stopping, confirming release of this holder’s share and releasing every holder’s share. [Request counts](unsleep-requests.md) can survive a single decrement. If the process disappears before cleanup, the normal exit path proves nothing about the remaining effect. Check what the platform reclaims and whether another holder remains. Compare [independent holders](windows-download-awake.md) before attributing the result.
+
 ## Evidence
 
 The Unsleep model tests inject late results. The cited Windows code reports results synchronously. Actual power behavior still needs a device test. The www-kdbx example covers only a view update. No tests were rerun for this review.
