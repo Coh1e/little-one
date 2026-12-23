@@ -4,7 +4,7 @@ Let readers start reading when they open a link. Keep the text in one continuous
 
 ## Start with one article
 
-Use an article with a heading, long paragraphs, links and code. These starting values come from the [blog stylesheet](https://github.com/Coh1e/blog/blob/main/assets/css/main.css).
+Use an article with a heading, long paragraphs, links and code. Try the sample palette below. Switch between light and dark themes on the same paragraph. Check body text, secondary text, links and keyboard focus in each theme.
 
 | Role | Light | Dark |
 | --- | --- | --- |

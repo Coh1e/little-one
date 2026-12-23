@@ -121,7 +121,7 @@ clink info
 
 ## 来源与证据
 
-示例依据[原始配置](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.zh.md)整理。本次未在新机器上运行。
+示例来自作者曾用的 Windows 终端配置。按第 10 步核对新会话实际使用的目录。第 11 步展示包含可选组件的布局。未在全新安装上复测。
 
 ## 关联
 

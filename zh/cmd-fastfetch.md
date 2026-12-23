@@ -37,7 +37,7 @@ fastfetch --config "%XDG_CONFIG_HOME%\fastfetch\config.jsonc"
 
 ## 来源与证据
 
-示例依据[原始配置](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.zh.md)整理。本次未在新机器上运行。
+示例来自作者曾用的 fastfetch 配置。先用上面的命令核对五项输出，再在新 CMD 窗口比对启动输出。未在全新安装上复测。
 
 ## 关联
 

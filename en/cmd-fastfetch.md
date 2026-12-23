@@ -37,7 +37,7 @@ Expect only the operating system, kernel, uptime, CPU and memory. Check that the
 
 ## Evidence
 
-The examples use the [original configuration](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md). No test ran on a fresh installation.
+This example comes from a fastfetch setup the author used. Check the five fields with the command above. Compare them with the startup output in a new CMD window. No fresh installation was tested.
 
 ## Related
 

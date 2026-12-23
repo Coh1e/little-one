@@ -58,7 +58,7 @@ If fzf previews are enabled, check the candidate path type first. List the entri
 
 ## Evidence
 
-The examples use the [original configuration](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md). No test ran on a fresh installation.
+This example comes from a terminal setup the author used. An isolated session covered extension loading and directory previews. The full setup was not retested on a fresh installation.
 
 ## Related
 

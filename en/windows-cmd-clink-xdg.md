@@ -121,7 +121,7 @@ This example includes all optional extensions.
 
 ## Evidence
 
-The examples use the [original configuration](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md). No test ran on a fresh installation.
+This example comes from a Windows terminal setup the author used. Use step 10 to check the directories in a new session. Step 11 shows the layout with optional components. No fresh installation was tested.
 
 ## Related
 

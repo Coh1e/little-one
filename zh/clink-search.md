@@ -58,7 +58,7 @@ zoxide query --list
 
 ## 来源与证据
 
-示例依据[原始配置](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.zh.md)整理。本次未在新机器上运行。
+示例来自作者曾用的终端配置。隔离会话验证了扩展加载和目录预览。未在全新安装上复测整套配置。
 
 ## 关联
 

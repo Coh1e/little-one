@@ -33,7 +33,7 @@ Check the font if the symbol is missing. The original profile uses Maple Mono at
 
 ## Evidence
 
-The examples use the [original configuration](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md). No test ran on a fresh installation.
+This example comes from a Clink setup the author used. Change directories twice. Each time, check for the new path on the first line and the prompt on the next line. No fresh installation was tested.
 
 ## Related
 
