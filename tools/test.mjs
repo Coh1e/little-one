@@ -26,6 +26,16 @@ try {
   for(const name of ['zh','en','tools','shared','check.mjs'])
     cpSync(join(root,name),join(dir,name),{recursive:true})
   run('check.mjs')
+  const sample=join(dir,'zh/README.md')
+  const original=readFileSync(sample,'utf8')
+  try {
+    writeFileSync(sample,original+'\n待审稿使用 translationKey。\n')
+    run('check.mjs')
+  } finally {writeFileSync(sample,original)}
+  reject('zh/README.md',s=>s+'\n<!-- local-only -->\n',/zh\/README.md: review local material/)
+  reject('en/portable-home.md',s=>s+'\n<!--LOCAL-ONLY-->\n',/en\/portable-home.md: review local material/)
+  for(const term of ['local-only','私有来源','本地来源记录','.tools/review/', '.tools\\review\\'])
+    reject('zh/README.md',s=>s+'\n'+term+'\n',/review local material/)
   const before=readFileSync(join(dir,'zh/INDEX.md'),'utf8')
   run('tools/index.mjs')
   assert.equal(readFileSync(join(dir,'zh/INDEX.md'),'utf8'),before)

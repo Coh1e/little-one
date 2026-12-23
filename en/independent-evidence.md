@@ -14,4 +14,10 @@ If equality becomes acceptable today, change the current rule and its tests. Kee
 
 People decide current preferences. Old replays show what the core did. Platform effects need observations in the target environment. Another model repeating the same interpretation adds no new source. Without independent evidence, return the dispute to a person or a real-world check. See [how to determine scope](restoring-intent.md).
 
+## What can agreement miss?
+
+In one Unsleep simulation, both Haskell and C reduced an interval to its final sample. They agreed but could miss the transient dip above. A separate exercise deliberately changed admission, stop logic and expected results together to allow equality. Two independent sessions accepted the incorrect boundary. The [old core replay](unsleep-observations.md) supplied independent grounds for correction. Both sessions used the same model. This cannot predict other models.
+
+Inputs can also hide a distinction. If an interface delivers one event per cycle, exit followed by sleep cannot check [same-cycle priority](unsleep-session.md). Name the two outcomes first. Check whether the difference can be triggered and seen. Mark it uncovered if it cannot be expressed.
+
 [↩ The Temple](README.md)

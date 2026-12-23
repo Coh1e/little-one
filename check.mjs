@@ -13,7 +13,7 @@ function inspect(lang){
     const md=read(lang+'/'+file)
     assert.match(file,/^(README|INDEX|[a-z0-9-]+)\.md$/)
     assert.match(md,/^# /)
-    assert.doesNotMatch(md,/local-only|私有来源|待审稿|本地来源记录|translationKey|\.tools[\\/]/i)
+    assert.doesNotMatch(md,/local-only|私有来源|本地来源记录|\.tools[\\/]/i,lang+'/'+file+': review local material')
     const refs=links(lang,file)
     if(file==='README.md'){
       assert.match(md,lang==='zh'?/^## 漫游$/m:/^## Trails$/m)
