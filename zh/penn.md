@@ -8,29 +8,48 @@
 
 同一句话可以出现两次。将讨论绑定到选区或光标，保留原引文和位置，避免按文字全局替换。回答、追问和候选写回同一讨论。候选可以试读和试改。正文相同的两稿也可能有不同的讨论，因而需要分别验证正文和批注。
 
-## Penn 0.21.13 操作说明
+## Penn 0.21.18 操作说明
 
-0.21.13 · 逐章精读前后都查 `briefing 作品 --summary` 的 closeReading。total 是可见文稿数，含附录，按授权目录核对缺章。remaining 中 through 指最近一次同版本连续阅读自报位置，endLine 是最后一个非空行。依次读完全文，输出被截断要从断点补齐。标记 partial 留下读到的行号，读至章末才标 close。浏览 skim、专项核查 checked 和关键词命中不代替精读。checked 不覆盖同版精读记录。作品改动或恢复后重新核对。complete 只统计记录，不能证明读懂。
+### 怎样听出对白的弦外之音？
+
+改中文对白，先连读前后的称呼、虚词、停顿和动作。分清谁在说、谁在转述、谁有机会作答。试着读出原句和改句，指出改动让哪一种理解消失了。回找同一人换了听众的说法，也找作者直说的反例。把本处取舍、全书写法和修订者明说的偏好分开记录。
+
+0.21.17 查找线索时可跨汉字之间的单个换行（LF 或 CRLF），不跨空行。核对原文时回读命中行和上下文。逐字引证仍须保留原换行。漏报不等于没有反例，命中也不证明人物动机。
+长篇交接时，先查 summary.pending。doneWithoutReply 列出末条作者消息已登记 done、卡上未回复的讨论。回看原话和理由，作者要求停议时别补客套回复。新消息仍须核对。只有确实处理完才记 done。
+
+判断、范围与作者引文合计至少 24 个汉字时，文稿里散落的自动双字命中只列 reference。连续四字相同、显式 --watch 命中仍提示 review。短名、异名及关键物件请逐项加 --watch。作者消息、判断间的关系与引证变化另查。弱线索仍可查阅，改稿前须回读原场景。
+
+交接前和接手时，即使待办为空，也要用现稿反查最近一稿的判断。把一句里的动作、时间和动机拆开。凡写「还没」「早已」「这才」「因为」，分别找出两端原句，顺读中间的转场和相反证据。分清事发生、人物得知、读者听说的时间。后文说东西已备好，只能证明说话时已备好。没写准备时刻就留空。把无法证明的先后从判断和交接中撤掉，复查依赖它的候选与采纳稿。收尾逐句对照实际引文，不能拿待办清零作证。
+
+读长回时，在 briefing 的 handoff.leads 中按 hits[].locations 找显式追踪词和首个匹配长语的首次位置。from、to 是从 1 起算的原文行号。line 优先指向追踪词，lines 只预览十行。回读时跨过回末和下回开头，分清说书人的插话、人物转述和亲眼所见。同一词多次出现仍须通读，底本缺字只记疑点。
+
+首稿退回并决定保留原文时，查 coverage.issues 的 firstKeep。仅限原卡只有这一份候选、未采纳、现稿仍是原选区、作者在交稿后的最新消息明确单独说「保留原文」等。先核对决定和依据，完成 inspect checked，复核退稿为 audit invalid，再逐项用 `issue 作品 memoryCursor 问题ID keep 理由 首稿ID --author 作者消息ID`，核实 resolved。多重或暂缓意见不截取关键词，未取得明确短答时保留未决，不冒充作者补话。作者改口或正文变化回查 recheck。已有替代稿仍沿用 delivery keep。
+
+两条长篇推断仅靠「上回」「說書人」等常用叙述词凑够匹配，其他重合双字不足两项时，只作参考。显式追踪和连续四字命中仍须复核。
+
+逐条回读后，可用 `lead 作品 memoryCursor --batch 键1 unrelated 理由1 键2 recheck 理由2` 依次写入多条独立结论。每条都要核原段，理由写清各自证据。有关或存疑的线索留待核实。recheck 只撤回排除。整组先校验，重复键、旧游标或无效项不写。若中途写盘中断，重新 briefing 核对已写项后再续，不假定整组回滚。
+
+0.21.18 · 逐章精读前后都查 `briefing 作品 --summary` 的 closeReading。total 是可见文稿数，含附录，按授权目录核对缺章。remaining 中 through 指最近一次同版本连续阅读自报位置，endLine 是最后一个非空行。依次读完全文，输出被截断要从断点补齐。标记 partial 留下读到的行号，读至章末才标 close。浏览 skim、专项核查 checked 和关键词命中不代替精读。checked 不覆盖同版精读记录。作品改动或恢复后重新核对。complete 只统计记录，不能证明读懂。
 
 每章记下开场建立的预期、中段让它动摇的细节、章末发生了什么变化。回读旧章时，把当时能知道的事和后来才得到的解释分开。人物说错话，先查他当时见过什么、怕什么、在向谁说话。伏笔兑现要回指最初的场景。判断叙述习惯至少比较两处和一个反例。把文本中的写法、推测的创作意图、这次修订者明说的要求分别记录，别把其中一种写成另一种。
 
 收尾另看 summary.awaitingChoice。它列出原卡末条仍与选区一致、未采纳且没有待复核警示的候选，包括第一稿。等作者选择，勿当作漏答再写一稿。遇到改口、手改或失效，先看原讨论和最新正文。
 
-0.21.13 · 复发先比较候选 wording、实际采纳文字和现稿 current。作者手改才引入的问题，用 issue reopen 跟踪，原候选仍正确就保留原判。不要用 audit invalid 评价现稿。只有旧候选本身也错，才按提示追加 `--draft "候选 wording 全文"`。已有修复记录按下面的 --recheck 或 --new 区分。
+0.21.18 · 复发先比较候选 wording、实际采纳文字和现稿 current。作者手改才引入的问题，用 issue reopen 跟踪，原候选仍正确就保留原判。不要用 audit invalid 评价现稿。只有旧候选本身也错，才按提示追加 `--draft "候选 wording 全文"`。已有修复记录按下面的 --recheck 或 --new 区分。
 
-0.21.13 · 重审已经采纳过的失效稿，先查 acceptedIssues 和 verifiedRepairs。补依据、改措辞或复发仍是同一问题时用 `audit 作品 revision 讨论 候选 invalid 理由 --recheck openedBy`。沿用该候选的原修复记录，保留本轮理由。只有确实独立的新问题才加 `--new`。不要用同一条失效理由重复建单。旧版已有多条记录仍逐条核实，不自动合并。
+0.21.18 · 重审已经采纳过的失效稿，先查 acceptedIssues 和 verifiedRepairs。补依据、改措辞或复发仍是同一问题时用 `audit 作品 revision 讨论 候选 invalid 理由 --recheck openedBy`。沿用该候选的原修复记录，保留本轮理由。只有确实独立的新问题才加 `--new`。不要用同一条失效理由重复建单。旧版已有多条记录仍逐条核实，不自动合并。
 
 作者手改并重新定位后，issues 中 canManual 列出可供核对的候选。对照原稿、现稿和最新要求，用 `issue 作品 memoryCursor 问题ID manual 理由 候选ID` 单独核实仍成立的一项，其他项可继续等待替代稿。canResolve 为空也要查 canManual。
 
-0.21.13 · 收尾查 summary.authorChecks。它列出漏查的作者决定，包括已引用作品判断的候选。作者决定看 authorDecisionStatus 和 links。作品理解看 premises 和 inspect。两者独立，理解为 none 且 checked 时，作者决定仍可能 unchecked。回看原话及改口，使用 `links 作品 revision 讨论 候选 linked 理由 来源讨论 作者消息 讨论末条 影响`，可重复来源组。确实无关用 `links 作品 revision 讨论 候选 none 理由`。随后重查 audit 和 toInspect。
+0.21.18 · 收尾查 summary.authorChecks。它列出漏查的作者决定，包括已引用作品判断的候选。作者决定看 authorDecisionStatus 和 links。作品理解看 premises 和 inspect。两者独立，理解为 none 且 checked 时，作者决定仍可能 unchecked。回看原话及改口，使用 `links 作品 revision 讨论 候选 linked 理由 来源讨论 作者消息 讨论末条 影响`，可重复来源组。确实无关用 `links 作品 revision 讨论 候选 none 理由`。随后重查 audit 和 toInspect。
 
 手改后旧候选的选区与现稿不符就不能直接点采纳。原卡没有待答消息时，只在对话中给建议。请作者在原卡回复后，再基于现稿交替代稿。
 
-0.21.13 · 接手和收尾都运行 `briefing 作品 --summary`。只缩短输出，仍需全作读取权限。用完整 briefing 按 ID 回查。逐条查 priorities、toInspect 和 audit，旧稿 superseded 也可能漏检。unlinked 里的 unchecked 要核对作者决定，确无关联才记 none。pending、inbox、missingRelations、openIssues、repairs 和 warnings 分开看。各项可能重叠。说明仍待作者选择或重新定位的部分，未读篇目另报。不要只凭收件箱空就说全部完成。
+0.21.18 · 接手和收尾都运行 `briefing 作品 --summary`。只缩短输出，仍需全作读取权限。用完整 briefing 按 ID 回查。逐条查 priorities、toInspect 和 audit，旧稿 superseded 也可能漏检。unlinked 里的 unchecked 要核对作者决定，确无关联才记 none。pending、inbox、missingRelations、openIssues、repairs 和 warnings 分开看。各项可能重叠。说明仍待作者选择或重新定位的部分，未读篇目另报。不要只凭收件箱空就说全部完成。
 
-0.21.13 · 交稿后立刻查 briefing，按候选逐项补齐 premises、inspect 和 issue。比如钟已坏、屋里无人，分两项登记。同一张卡再写时沿用原问题 ID。哪怕没有新消息，也要比较 original、trial、accepted 和 current。作者删掉了屋里的人，仍写着钟在响，整稿应在采纳后 audit invalid。清查完成、另有同稿问题待修、prose.canVerifyPart 为真时，用 `issue 作品 memoryCursor 问题ID partial 理由 候选ID "空屋里"`，引用现稿选区内唯一的已修片段。只结这一项，另一项 carry 到替代稿。下一次先查 recheck，回读两处，复发才 reopen。正文位置丢失请作者重新定位。手改后，逐件核对原卡和当前选区，先处理已采纳正文的待修记录。曾采纳的替代稿经重新定位、清查、全部关联问题在该稿上逐项 issue manual 后，delivery 显示 manual，旧稿停止催办。再次改动后比较 verifiedText 和 current，不能靠旧记录认定修好。
+0.21.18 · 交稿后立刻查 briefing，按候选逐项补齐 premises、inspect 和 issue。比如钟已坏、屋里无人，分两项登记。同一张卡再写时沿用原问题 ID。哪怕没有新消息，也要比较 original、trial、accepted 和 current。作者删掉了屋里的人，仍写着钟在响，整稿应在采纳后 audit invalid。清查完成、另有同稿问题待修、prose.canVerifyPart 为真时，用 `issue 作品 memoryCursor 问题ID partial 理由 候选ID "空屋里"`，引用现稿选区内唯一的已修片段。只结这一项，另一项 carry 到替代稿。下一次先查 recheck，回读两处，复发才 reopen。正文位置丢失请作者重新定位。手改后，逐件核对原卡和当前选区，先处理已采纳正文的待修记录。曾采纳的替代稿经重新定位、清查、全部关联问题在该稿上逐项 issue manual 后，delivery 显示 manual，旧稿停止催办。再次改动后比较 verifiedText 和 current，不能靠旧记录认定修好。
 
-本节适用于 0.21.13、桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上的本地 AI。核对 [Penn 发行页](https://github.com/Coh1e/penn/releases)、VERSION 和插件 manifest.json。版本不符时先找匹配包。旧包按随包指南操作。网页本身不授予权限。
+本节适用于 0.21.18、桌面 Obsidian 1.12.7 及以上和能运行 Node.js 18 及以上的本地 AI。核对 [Penn 发行页](https://github.com/Coh1e/penn/releases)、VERSION 和插件 manifest.json。版本不符时先找匹配包。旧包按随包指南操作。网页本身不授予权限。
 
 1. 向作者确认库根、允许阅读的作品目录及目标文稿。说明 AI 服务可能收到所选内容。安装权限不含阅读其他作品、记录或查看全库历史的权限。
 2. 阅读 penn-setup/SKILL.md，在 penn-setup 目录运行下列命令。先只运行 plan。检查默认 .obsidian 配置、Penn 数据、目标和变更范围。遇到嵌套库、非默认配置、冲突或未完成的安装时停止。作者同意且已关闭目标库、停止其他写入后，才运行 apply 和 verify。
@@ -66,19 +85,19 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 20. 无关改动或等义整理先核对语境，再用 retain 沿用结论。按 coverage.byFile、toInspect、newLeads 接手，premise 逐项核对，inspect 记清查进度。用 --replaces 交替代稿，旧稿用 replacement 补记。按技能和[接手专题](penn-resume.md)追踪 deliveries，分别核对作者原话、实际落稿和遗留问题。
 21. 按写作问题查 issues 和 coverage.openIssues。每次替代逐项继承，区分作者暂缓、拒绝、并存、保留和选稿。核对 prose 的实际正文，按技能逐项解决，回看 recheck。
 
-0.21.13 · “用上一版”沿当前候选的替代关系找前稿。“用第二版”按同卡候选出现顺序计数。作者先选、实际采纳、回读核验是三个步骤。核验选中稿后，未选稿退出催办。只接受意思明确的整条回复。否定、混合指令、反问和无法确认的说法登记 clarify，回原卡问清楚。
+0.21.18 · “用上一版”沿当前候选的替代关系找前稿。“用第二版”按同卡候选出现顺序计数。作者先选、实际采纳、回读核验是三个步骤。核验选中稿后，未选稿退出催办。只接受意思明确的整条回复。否定、混合指令、反问和无法确认的说法登记 clarify，回原卡问清楚。
 
-0.21.13 · 从第三稿选回第一稿时，先看所选稿的 selectedFrom 和问题的 drafts。实际采纳并核验后，第二、三稿停止催办。后稿发现的问题逐件回到第一稿核实，不能由一次选稿全部结案。若正文后来又改了，查看 recheck。
+0.21.18 · 从第三稿选回第一稿时，先看所选稿的 selectedFrom 和问题的 drafts。实际采纳并核验后，第二、三稿停止催办。后稿发现的问题逐件回到第一稿核实，不能由一次选稿全部结案。若正文后来又改了，查看 recheck。
 
-0.21.13 · 过期交接和待问仍在 handoff.outdated。它们提到某条候选，只提醒你更新进度。查真正依赖了错误判断的旧稿时看 corrections，先分清预告和已经登记的纠错。
+0.21.18 · 过期交接和待问仍在 handoff.outdated。它们提到某条候选，只提醒你更新进度。查真正依赖了错误判断的旧稿时看 corrections，先分清预告和已经登记的纠错。
 
-0.21.13 · 一条作者消息可能同时要求二章改稿、三章只讨论。先按章拆出唯一原话，跨卡修订用 relate --part 限定新决定。候选用 --decision-part，判断用 --author-part。旧候选用 links 重列完整依据并标明片段。两边都限定且片段不相交，才排除无关上游。按 missingDecisions 逐条核对，交稿前查准材料的原文件名。
+0.21.18 · 一条作者消息可能同时要求二章改稿、三章只讨论。先按章拆出唯一原话，跨卡修订用 relate --part 限定新决定。候选用 --decision-part，判断用 --author-part。旧候选用 links 重列完整依据并标明片段。两边都限定且片段不相交，才排除无关上游。按 missingDecisions 逐条核对，交稿前查准材料的原文件名。
 
-0.21.13 · 交一条同时依赖物件和人物所知的候选时，两项都要写全。用 `--topic 物件主题ID 物件修订ID "辨认手电" --topic 知情主题ID 知情修订ID "控制视角"`。每项前两个值取自 briefing 的 handoff.current 中同一条记录的 topic、id。参数不全时改命令，判断过期时先重读。
+0.21.18 · 交一条同时依赖物件和人物所知的候选时，两项都要写全。用 `--topic 物件主题ID 物件修订ID "辨认手电" --topic 知情主题ID 知情修订ID "控制视角"`。每项前两个值取自 briefing 的 handoff.current 中同一条记录的 topic、id。参数不全时改命令，判断过期时先重读。
 
 ## 第一次协作怎样才算成功？
 
-按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.21.13 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
+按[当前手册](https://github.com/Coh1e/penn/blob/main/docs/guide.md)核对界面。下方固定提交用于复核 0.21.18 行为。执行脚本看同版本包内说明。原 0.8.0 包未列出下面的目录核对步骤，请在写第一条批注前完成。
 
 1. 保留解压目录。安装后仍需 `penn-review`，`penn-setup` 用于检查与升级。无需全局注册。换客户端时提供目录或重新解压同版本包，重新确认本轮授权，按现稿和讨论接手。
 2. **安装成功不代表批注位置一致。** 新库的「设置 → Penn · 主笔 → 作品目录」默认留空，使用库根。库「我的笔记」里只处理「小说/渡口」时，请作者填 `小说/渡口` 并点「应用」。AI 以「我的笔记/小说/渡口」为作品根，文件参数用 `正文/第二章.md`。已有批注先查原设置。切换目录不会搬迁讨论。
@@ -153,10 +172,10 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 
 ## 从神谕了解 Penn
 
-复核发行版时查[0.21.13 手册](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
+复核发行版时查[0.21.18 手册](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
 
-- **安装或升级**。0.21.13 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.21.13)里的 [penn-setup](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。
-- **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/8c3ec53976088747fa053764fbc23315848bbc0c/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
+- **安装或升级**。0.21.18 用[完整包](https://github.com/Coh1e/penn/releases/tag/v0.21.18)里的 [penn-setup](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/skills/penn-setup/SKILL.md)。独立包只含插件。区分库根、作品目录和单篇文稿。
+- **读批注**。按 [penn-review](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/skills/penn-review/SKILL.md) 逐篇处理。讨论在作品的 `.penn/threads/`。选区表示替换，单独光标表示插入。保存批注不会自动请求 AI。用 `position.anchor` 核对重新定位后的引文，保留原始 `anchor`。位置丢失时请作者重新定位。
 - **回复**。省略 `--all` 可找待处理项。只问原因就答疑。意图不清先追问。明确推迟的试写可在作者要求继续后接着带 `deferCandidate: true` 的回答写。引用参考材料前核对原文。写回时保留最新 `generation`，包括零。看不到回复时先核对文件、重读讨论、刷新批注并检查显示开关，避免重复写入。
 - **决定**。作者用对照、试读、原文来回比较，保存试改可保留两个版本。采纳后可撤销采纳。用模拟回复检查界面不能证明真实 AI 客户端已加载技能。
 - **历史**。新库默认关闭时光机。启用后库根的 `.penn/history/` 记录全库，包括作品外的文稿和附件。仅在获准记录和查看全库且确有回复时，逐篇配对 `begin` 和 `finish-file`。历史路径相对库根，批注路径相对作品目录。回查保持只读。只取一句就复制。全库恢复前核对影响范围，后续编辑会阻止快捷撤销。
