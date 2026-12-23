@@ -15,7 +15,7 @@
 
 以下指南描述了验证方法和预期结果。收录时核对了指定版本的文档，未重跑项目测试。
 
-- [workstation · 验证配置恢复](https://github.com/Coh1e/workstation/blob/6e959618284093f560f1ee27127286282512e67e/docs/agents/restore.md) · `docs/agents/restore.md`，版本 `6e95961`。支持区分备份与部署结果、验证手工修改能否保留。
+- workstation · 验证配置恢复 (本地备份 `workstation 6e959618284093f560f1ee27127286282512e67e:docs/agents/restore.md`) · `docs/agents/restore.md`，版本 `6e95961`。支持区分备份与部署结果、验证手工修改能否保留。
 
 ## 关联
 

@@ -14,7 +14,7 @@
 
 ## 依据
 
-[SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-setup-env/SKILL.md) · [SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-sync-config/SKILL.md)
+SKILL.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-setup-env/SKILL.md`) · SKILL.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-sync-config/SKILL.md`)
 
 ## 关联
 

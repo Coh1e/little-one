@@ -6,7 +6,7 @@
 
 ## 依据
 
-[README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/emacs/README.md) · [my-input.el](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/emacs/lisp/my-input.el)
+README.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/emacs/README.md`) · my-input.el (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/emacs/lisp/my-input.el`)
 
 ## 关联
 

@@ -8,7 +8,7 @@ Windows 上曾用 Termole 启动 CMD，由 Clink 接入 fzf。Zsh 可用原生�
 
 ## 依据
 
-[README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/clink/README.md) · [README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/zsh/README.md)
+README.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/clink/README.md`) · README.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/zsh/README.md`)
 
 ## 关联
 

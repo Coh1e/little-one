@@ -15,7 +15,7 @@ If the deployment result is missing, review each difference. Stop automatic repl
 
 The project guides specify the procedure and expected results. No tests were rerun for this review.
 
-- [workstation / docs/agents/restore.md](https://github.com/Coh1e/workstation/blob/6e959618284093f560f1ee27127286282512e67e/docs/agents/restore.md)
+- workstation / docs/agents/restore.md (local backup `workstation 6e959618284093f560f1ee27127286282512e67e:docs/agents/restore.md`)
 
 ## Related
 

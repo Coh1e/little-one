@@ -14,7 +14,7 @@ Historical results cover arguments, pipes, exit codes and environment overrides 
 
 ## Evidence
 
-[README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/README.md) · [SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-manage-pkg/SKILL.md)
+README.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:README.md`) · SKILL.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-manage-pkg/SKILL.md`)
 
 ## Related
 

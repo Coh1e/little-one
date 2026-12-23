@@ -22,7 +22,7 @@ fd --type f | fzf
 
 ## Evidence
 
-The [older setup](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md) installs programs, loads Lua and enables bindings separately. The [later setup](https://github.com/Coh1e/workstation/blob/13378b69384229aa1b458aaf6dad92df7bff7764/README.md) moved away from Scoop. These checks have not run on a fresh installation.
+The [older setup](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md) installs programs, loads Lua and enables bindings separately. The later setup (local backup `workstation 13378b69384229aa1b458aaf6dad92df7bff7764:README.md`) moved away from Scoop. These checks have not run on a fresh installation.
 
 ## Related
 

@@ -10,7 +10,7 @@
 
 ## 依据
 
-[privacy.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/docs/agents/privacy.md) · [Privacy.Tests.ps1](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/tools/Privacy.Tests.ps1)
+privacy.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:docs/agents/privacy.md`) · Privacy.Tests.ps1 (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:tools/Privacy.Tests.ps1`)
 
 [最小读取示例](../shared/read-tree.ps1)只从指定提交列出文件树。它禁用替换对象，保留 NUL 路径分隔，捕获读取错误。它不扫描文件正文，也不能单独证明发布安全。
 

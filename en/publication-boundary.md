@@ -10,7 +10,7 @@ The [minimal reader](../shared/read-tree.ps1) lists a specified commit tree with
 
 ## Evidence
 
-[privacy.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/docs/agents/privacy.md) · [Privacy.Tests.ps1](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/tools/Privacy.Tests.ps1)
+privacy.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:docs/agents/privacy.md`) · Privacy.Tests.ps1 (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:tools/Privacy.Tests.ps1`)
 
 The [minimal reader](../shared/read-tree.ps1) lists a specified commit tree with replacements disabled, NUL delimiters and error checks. It does not scan file contents or establish publication safety.
 

@@ -50,6 +50,12 @@ zoxide query --list
 
 Press Alt+C in a test directory. Expect to select an existing child directory. If the shortcut fails, check the script path and plugin versions.
 
+## Duplicate extension loading or directory preview errors
+
+In an isolated Windows CMD session, Clink scanned the same extension in two locations. Use clink info to check the active script directories. Load each extension from one location only. Keep edited copies outside the scan paths. Start a new session and check that each extension loads once.
+
+If fzf previews are enabled, check the candidate path type first. List the entries for a directory. Show the content for a text file. Do not pass a directory to a text reader. This distinction restored directory previews in that session. Retest with Chinese paths that contain spaces. Use Ctrl+T to check file selection. Use Alt+C to check directory previews and navigation.
+
 ## Evidence
 
 The examples use the [original configuration](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.en.md). No test ran on a fresh installation.

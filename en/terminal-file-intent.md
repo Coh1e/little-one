@@ -8,7 +8,7 @@ Select several Chinese file names containing spaces. Check that each remains one
 
 ## Evidence
 
-[README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/clink/README.md) · [README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/zsh/README.md)
+README.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/clink/README.md`) · README.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/zsh/README.md`)
 
 ## Related
 

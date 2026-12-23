@@ -22,7 +22,7 @@ fd --type f | fzf
 
 ## 来源与证据
 
-[旧版配置](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.zh.md)分别安装程序、加载 Lua 和启用绑定。[后续配置](https://github.com/Coh1e/workstation/blob/13378b69384229aa1b458aaf6dad92df7bff7764/README.md)已从 Scoop 迁出。以上是复核步骤，未在全新环境实测。
+[旧版配置](https://github.com/Coh1e/blog/blob/1d1b1827dea97262a0a7e0e9be7955d1836d62ed/content/posts/windows-cmd-clink-xdg/index.zh.md)分别安装程序、加载 Lua 和启用绑定。后续配置 (本地备份 `workstation 13378b69384229aa1b458aaf6dad92df7bff7764:README.md`)已从 Scoop 迁出。以上是复核步骤，未在全新环境实测。
 
 ## 关联
 

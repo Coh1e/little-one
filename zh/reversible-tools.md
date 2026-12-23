@@ -12,7 +12,7 @@
 
 ## 依据
 
-[SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-manage-pkg/SKILL.md) · [SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-cleanup/SKILL.md) · [README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/local/bin/README.md)
+SKILL.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-manage-pkg/SKILL.md`) · SKILL.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-cleanup/SKILL.md`) · README.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/local/bin/README.md`)
 
 ## 关联
 

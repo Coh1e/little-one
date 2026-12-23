@@ -6,7 +6,7 @@ Two other useful goals are opening a path containing spaces at a specified line 
 
 ## Evidence
 
-[README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/emacs/README.md) · [my-input.el](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/emacs/lisp/my-input.el)
+README.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/emacs/README.md`) · my-input.el (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/emacs/lisp/my-input.el`)
 
 ## Related
 

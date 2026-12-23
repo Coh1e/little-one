@@ -12,7 +12,7 @@ Hiding a context menu should leave associations, startup and default apps alone.
 
 ## Evidence
 
-[SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-manage-pkg/SKILL.md) · [SKILL.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/.agents/skills/win-cleanup/SKILL.md) · [README.md](https://github.com/Coh1e/workstation/blob/a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783/dotfiles/local/bin/README.md)
+SKILL.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-manage-pkg/SKILL.md`) · SKILL.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-cleanup/SKILL.md`) · README.md (local backup `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:dotfiles/local/bin/README.md`)
 
 ## Related
 
