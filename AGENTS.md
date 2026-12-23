@@ -2,6 +2,14 @@
 
 [中文索引](zh/README.md) · [English index](en/README.md)
 
+## 入口与写入边界
+
+直接用 Obsidian 打开仓库。主题按语言平铺，中文为源，英文由 AI 生成，对照意图、数值、失败分支、反例和证据后入库。文件名稳定，链接使用标准相对路径。标题、语言和反链由工具推导。其他属性仅在需要时补充。保留原始依据，区分事实、偏好和历史经验。
+
+普通检索只读。写入前必须使用 [.agents/skills/wiki/SKILL.md](.agents/skills/wiki/SKILL.md)，展示候选差异、行为影响、验证和未验项。未经人类明确确认，不写入正式工作树。提交和发布另需授权。
+
+zh/README.md 和 en/README.md 保留人工漫游入口。目录由 tools/index.mjs 生成，勿手改 INDEX.md。短代码由中文原样复制到英文。共享实现放 shared/，维护工具放 tools/。按需提高表达精度。正式流程使用受控中文和 Haskell IR，发布前必须通过 MicroHs 类型检查、语义测试和计划验证，另行核对平台实际效果。
+
 ## 写作原则
 
 **一篇笔记回答一个问题，用双链说明问题之间的关系，用受控中英文表达同一结论。**
@@ -16,10 +24,10 @@
 - 漫游给出起点和方向。沿实际链接走一遍，确认读者能抵达提到的问题。起点也要列入问题索引。
 - 关联说明应指出下一篇能补足的前提、解释的差异或验证的反例。分别从两端阅读，按各自的问题说明理由。只在有帮助时添加回链，不设数量要求。两种语言的目标保持一致。
 
-仅在获准维护时编辑。仓库全部公开。只收录可公开的证据和可独立验证的示例。同步更新双语索引。提交前核对差异。可运行 node check.mjs 检查结构。
+仅在获准维护时编辑。仓库全部公开。只收录可公开的证据和可独立验证的示例。在候选副本生成双语目录。提交前核对差异。可运行 node check.mjs 检查结构。
 
 ## Editing
 
 Edit only when authorized. All files are public. Use one note per question. Include conditions, evidence, checks and counterexamples. Explain related links. Use consistent terms and short sentences. Match claims, limits and links across languages. Update both indexes. Review the diff and optionally run node check.mjs.
 
-List each topic once under Questions. Keep searchable symptoms and tool names. Give the main decision and its limits. Walk each trail from its starting note. Explain what the next note adds in each direction. Match link targets across languages. Add links for a reason, without quotas.
+Generate both INDEX.md files with tools/index.mjs. Use the Wiki Skill and obtain explicit approval of the preview before writing. Keep searchable symptoms and tool names. Give the main decision and its limits. Walk each trail from its starting note. Explain what the next note adds in each direction. Match link targets across languages. Add links for a reason, without quotas.
