@@ -8,7 +8,7 @@ Assign stable identifiers to works and chapters. Manage titles, dates, order and
 
 Use sample as the translation key and first-walk as the slug. Changing the title must preserve the pairing and old URL. Prefer lowercase letters, digits and hyphens in paths. Leave absent translations absent.
 
-`translationKey` identifies a group of translations. The home page selects excerpts by language and matches each excerpt’s `key` to the essay’s translation key. The `slug` sets the last part of the URL. Keep both values for Chinese and English. Set the title, description and publication date for each language. The published English URL is `/en/writing/first-walk/`.
+`translationKey` identifies a group of translations. The home page selects excerpts by language and matches each excerpt’s `key` to the essay’s translation key. The `slug` sets the last part of the URL. Use the translation key as the usual directory name for new works. Keep existing directories. Versions share a translation key. Each language keeps its published slug and has its own title, description and publication date. The published English URL is `/en/writing/first-walk/`.
 
 Allow only one published match per language and translation key. Check [preview conflicts](blog-review.md) before replacement.
 

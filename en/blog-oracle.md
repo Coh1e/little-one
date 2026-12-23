@@ -16,7 +16,7 @@ Use both URLs as visible link text and destinations. Copy the trimmed textConten
 
 ## Verification
 
-Check both home pages and both versions of a selected topic. The copied prompt must contain exactly two absolute URLs. With wikiTopics alone it still starts at README. That field does not replace wiki. Generating a URL does not prove the note exists. Check each target and the fallback before release.
+Check both home pages and both versions of a selected topic. The copied prompt must contain exactly two absolute URLs. Setting only `wikiTopics = ["*"]` associates the essay with the whole Temple. It still starts at README in the same language. Add `wiki = "sujian"` and expect sujian.md in that language instead. Generating a URL does not prove the note exists. Check each target and the fallback before release.
 
 ## Rebuild checks
 
