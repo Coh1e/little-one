@@ -15,14 +15,16 @@ The author chooses the work, language and revision to release. Preview, permissi
 
 Redirect the root to /zh/ with 302. Copy the Chinese 404 page to the root 404.html. Unknown paths must return an error status. Redirect /wiki and /wiki/ to the Chinese Temple entry with 301. Map existing language entries, old topic slugs and .html paths to Markdown in the same language first. Use /wiki/* last to pass remaining paths to raw files on the main branch of the Temple. The old /AGENTS.md also has a migration rule. Do not assume every new short path exists.
 
-The site’s llms.txt gives the repository and both language entries. Keep Temple snapshots out of public. Verify primary and fallback [Oracle](blog-oracle.md) URLs. If deployment fails or the revision differs, report the visible revision and remaining checks. Keep the approved text. Obtain the applicable authorization for rollback or republication.
+Keep Temple snapshots out of public. On failure or mismatch report the visible version and unchecked items. Keep approved work. Rollback or republication requires authorization.
 
 ## Rebuild checks
 
 Use the [legacy snapshot](../shared/blog/_redirects) to compare source, destination, status and order for 51 rules. Both /wiki/zh/ambiguous-wiki-links and its .html form use 301 to reach the same Markdown. A wildcard cannot add the extension. Decide which routes a new site inherits.
 
+For the original stack, copy the shared [_headers](../shared/blog/_headers) unchanged to static/_headers. Every build must produce public/_headers at the root of the publish directory alongside public/_redirects. Rebuild the test site from an empty output directory and compare the result byte for byte with the original. Stop delivery if the file is missing or differs. Other hosts may use equivalent configuration. Verify actual responses separately.
+
 The original site declares Content-Type text/markdown; charset=utf-8 and Content-Disposition inline for /AGENTS.md and /wiki/:lang/:topic.md. The destination controls headers after redirects. The robots.txt content is User-agent: *.
 
 ## How do I preserve the machine entry format?
 
-Serve [llms.txt](../shared/blog/llms.txt) at the site root. Keep its Markdown heading and three labeled links to the repository and the Chinese and English indexes. Check the default entries in the [oracle](blog-oracle.md). Three bare URLs can resolve to the same destinations but lose the labels and language hints.
+Serve [llms.txt](../shared/blog/llms.txt) at the site root. Keep its Markdown heading and three labeled links to the repository and the Chinese and English indexes. Check the default and fallback URLs in the [oracle](blog-oracle.md). Three bare URLs can resolve to the same destinations but lose the labels and language hints.

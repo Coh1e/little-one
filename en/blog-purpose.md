@@ -1,10 +1,10 @@
 # Where do you start to rebuild Coh1e’s blog?
 
-Start with the purpose and design choices that people define in the Temple. The blog is the result of those decisions. The blog repository on GitHub serves only to track versions of the implementation. You do not need that repository to rebuild the site.
+People define the purpose and design in the Temple. The blog implements those choices. Its GitHub repository only tracks versions. Rebuilding requires no access to it.
 
 ## Who uses the blog?
 
-The author publishes essays and fiction at blog.coh1e.com. Each language can ship separately. Readers can open a page and read it directly. They can also give the Oracle prompt to their AI. It starts at the Temple entry in the same language or at a specified note. Readers choose the next question. They do not need AI to read.
+The author publishes essays and fiction independently per language at blog.coh1e.com. Read directly or give the [Oracle](blog-oracle.md) to your AI to explore from the matching language entry or a chosen note. Readers choose their questions and need no AI to read. No essay needs an assigned topic.
 
 ## What determines the appearance?
 
@@ -14,10 +14,27 @@ These decisions apply to this product. Read the author’s published work to lea
 
 ## How do you check the result?
 
-Open a home page with sample work on a phone and a desktop. Disable scripts. Readers must still be able to open a work and finish it. Then check that the Oracle can take an independent question to the Temple. If a release puts a mandatory introduction in front of the reading links, record the discrepancy. Change the definition in the Temple only after a person approves the change.
+On phone and desktop, use the [keyboard](blog-access.md) to reach a sample work from home. Finish it without scripts. Try taking a question to the Temple through the Oracle. A mandatory introduction blocking reading is a discrepancy. Only people can approve a change to the definition.
 
 ## When the implementation conflicts with intent
 
 Separate the human requirement, reproducible behavior and remaining uncertainty. Keep reader tasks when changing stacks. If a new template hides the next chapter without scripts, record the discrepancy. People decide whether to drop that entry. Check backlinks for affected pages. Knowledge changes do not authorize edits or publication.
 
-Follow [keyboard reading](blog-access.md) and the [Oracle](blog-oracle.md) to see what readers can do. Use [fictional works](blog-fixtures.md) to check [build results](blog-checks.md) independently. Essays need no assigned topic.
+## Choose a reading path
+
+For purpose alone, stop here. To plan the site, follow [identity](blog-identity.md), [home](blog-home.md), [reading](blog-reading.md), [works](blog-content.md), [links](blog-links.md), [fiction](blog-books.md) and the Oracle above.
+
+For a specific task go straight to its topic. For a close match check [layout](blog-layout.md), [samples and images](blog-fixtures.md) and [builds](blog-checks.md). Retest with fresh content.
+
+## How do you follow a dependency?
+
+When a note delegates a rule to another topic, follow the relative link to its definition and check where it applies. For [themes](blog-theme.md), read the colors in [Sujian](sujian.md) and map them to the blog roles. Skip unrelated topics.
+
+If a link breaks or you only have an excerpt, consult the [index](INDEX.md) in the same language. From the root of a complete copy, the commands below list outgoing links, read a target and find its backlinks. Record any remaining gap and distinguish guesses from human decisions.
+
+```sh
+node tools/query.mjs zh out blog-theme
+node tools/query.mjs zh get sujian
+node tools/query.mjs zh in sujian
+```
+Replace zh with en for English.

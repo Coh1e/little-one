@@ -14,7 +14,7 @@ Take the first 3 works by [fiction update time](blog-books.md). Take the first 5
 
 ## Verification
 
-Use 4 fiction works, 6 essays and 2 eligible excerpts. Compare visible counts at 700px and 701px. Reopen on both sides of Shanghai midnight and check attribution. Without scripts, the first eligible excerpt must remain.
+Use 4 fiction works, 6 essays and 2 eligible excerpts. Compare visible counts at 700px and 701px. Reopen on both sides of Shanghai midnight and check attribution. Without scripts, the first eligible excerpt must remain. Hold fonts and viewport constant. Try short excerpts, the wrap boundary and two lines. Check available width, marks, wrapping and shelf positions in normal flow.
 
 ## Rebuild checks
 

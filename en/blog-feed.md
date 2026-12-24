@@ -6,7 +6,12 @@ Let readers subscribe to all public essays in the current language. Keep pages, 
 
 ## Current implementation
 
-Give each indexable page its absolute canonical URL and hreflang links for real versions. Use zh-CN or en as the locale and zh_CN or en_US for Open Graph. Set the JSON-LD type to WebSite on the home page, BlogPosting on essays and WebPage on other regular pages. For essays include the headline, publication date of that version and an organization author named after the site. Set noindex on 404 pages.
+Use absolute self canonicals and real hreflang alternates on indexable pages. In JSON-LD use WebSite for home, BlogPosting for essays and WebPage for other regular pages. Date each language version independently.
+
+| Language key | HTML lang and JSON-LD inLanguage | Open Graph locale |
+|---|---|---|
+| zh | zh-CN | zh_CN |
+| en | en | en_US |
 
 Prefer an explicit description for an essay. Otherwise turn the automatic summary into plain text and decode entities. Replace aliased wiki links with their labels before removing other double brackets. Apply Hugo truncate 150 and trim whitespace. This runs before [body link resolution](blog-links.md). A visible alias in a summary does not prove that the target exists.
 
@@ -20,7 +25,7 @@ Publish [single-language and translated samples](blog-translations.md). Compare 
 
 Use only the site name for the home title. Use Page · Site elsewhere. For each indexable page include @context, @type, name, url, description, inLanguage and image in JSON-LD. Add headline, datePublished and author for essays. Set article:published_time to the same date and time. Set twitter:card to summary_large_image. Include title, site_name, type, locale, url, description, image, image:alt, image:width and image:height in Open Graph. Use article for essays and website elsewhere. Use absolute image URLs.
 
-The original stack also emits index.xml for posts, fiction and each chapter book directory. Each self link points to its own feed. Each feed still lists essays in that language. Compare paths and entries with the [fixtures](blog-fixtures.md). Record the compatibility difference if another stack keeps only the main feed.
+The original stack also emits index.xml for posts, fiction and each chapter book directory. Each self link points to its own feed. Each feed still lists essays in that language. Compare paths and entries with the [fixtures](blog-fixtures.md). Record the compatibility difference if another stack keeps only the main feed. For stack parity verify the generated sitemap.xml, zh/sitemap.xml and en/sitemap.xml.
 
 ## Which fields depend on the page type?
 

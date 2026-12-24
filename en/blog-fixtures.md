@@ -2,11 +2,11 @@
 
 ## Product requirements
 
-Test how the site handles content. Use fictional works. Write down expected results before you generate the site. If you derive all expectations from the output, missing pages can disappear from the expectations too.
+Test with invented works. Derive expectations from inputs before building so missing pages stay detectable.
 
 ## Independent tests for the current implementation
 
-These are proposed acceptance tests for a rebuild. Some original checks depend on existing articles and fixed URLs. Create equivalent checks for your samples.
+Replace checks tied to original works and URLs with equivalent assertions on your own samples.
 
 1. Create home and section templates for Chinese and English. Keep the layout, fonts and interface assets. Initialize data/excerpts.json to {"zh":[],"en":[]}. Use an empty array for permalinks.json. Build and check both home pages and the error pages. Do not show invented works or excerpts when no work is public.
 2. Add an English essay with the slug sample. Add a separate draft. Put /en/writing/sample/ in the permanent URL list. Only the public essay should appear as a page, in English search and in the feed. Rename the public essay and check its original URL.
@@ -19,7 +19,7 @@ These are proposed acceptance tests for a rebuild. Some original checks depend o
 
 ## Rebuild checks
 
-Build an empty site and a first post independently. Then use the fictional files keyed by relative path in [sample.json](../shared/blog/sample.json) on a separate test site. Keep them out of production. [expected.json](../shared/blog/expected.json) lists 29 HTML files, 10 XML files and 11 share images. Compare paths and image sizes. Also check [old URLs](blog-deploy.md) and [first activation](blog-oracle.md).
+After the empty site and first essay, use a separate test site. [sample.json](../shared/blog/sample.json) stores fictional inputs by relative path. Keep them out of production. [expected.json](../shared/blog/expected.json) lists 29 HTML files, 10 XML files and 11 share images. Compare paths and image sizes. Also check [old URLs](blog-deploy.md) and [first activation](blog-oracle.md).
 
 The references show the Chinese home page and /zh/writing/walk/ in Edge 159 at 820px height, device pixel ratio 1 and reduced motion. Fonts and year can change pixels.
 

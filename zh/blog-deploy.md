@@ -15,14 +15,16 @@
 
 根路径以 302 指向 /zh/。把中文 404 页面复制为根级 404.html。未知路径应返回缺页状态。旧 /wiki 和 /wiki/ 以 301 指向中文圣殿入口。已有语言入口、旧主题短名和 .html 地址优先显式映射到同语言 Markdown。最后用 /wiki/* 将剩余路径转到圣殿主分支对应的原始文件。旧 /AGENTS.md 也有迁移规则。不要从这些规则推断任意新短名都存在。
 
-站点的 llms.txt 提供仓库和双语入口。public 不再包含圣殿快照。检查[神谕](blog-oracle.md)首选地址与备用地址。若部署失败或版本不符，报告实际可见版本和未验项。保留获准稿件。回退或重新发布另按授权处理。
+public 不含圣殿快照。部署失败或版本不符时报告可见版本和未验项，保留获准稿件。回退或重发另需授权。
 
 ## 重建核对
 
 用[旧址快照](../shared/blog/_redirects)核对 51 条规则的来源、目标、状态码和顺序。无扩展名及 .html 的 /wiki/zh/ambiguous-wiki-links 均以 301 到达同一份 Markdown。通配规则不会补扩展名。另建站点先决定继承范围。
 
+原方案将共享的 [_headers](../shared/blog/_headers) 原样放入 static/_headers。每次构建都要在发布目录根部生成 public/_headers，与 public/_redirects 同级。清空测试站输出后重建，逐字节比对原件。文件缺失或内容不符时停止交付。其他托管平台可用等效配置，另验实际响应。
+
 原站给 /AGENTS.md 和 /wiki/:lang/:topic.md 声明 Content-Type 为 text/markdown; charset=utf-8，Content-Disposition 为 inline。跳转后的响应头由目标服务决定。robots.txt 内容为 User-agent: *。
 
 ## 怎样保留机器入口的格式？
 
-将 [llms.txt](../shared/blog/llms.txt) 放在站点根路径。保留 Markdown 标题和三条带名称的链接。分别指向圣殿仓库、中文入口和英文入口。核对[神谕](blog-oracle.md)里的默认起点。三个裸地址能指向相同位置，但会丢失名称和语言提示。
+将 [llms.txt](../shared/blog/llms.txt) 放在站点根路径。保留 Markdown 标题和三条带名称的链接。分别指向圣殿仓库、中文入口和英文入口。核对[神谕](blog-oracle.md)里的默认起点与备用地址。三个裸地址能指向相同位置，但会丢失名称和语言提示。

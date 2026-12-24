@@ -6,7 +6,12 @@
 
 ## 当前实现
 
-给可收录页面设置当前页的绝对 canonical 和真实版本的 hreflang。按语言声明 zh-CN 或 en，Open Graph 用 zh_CN 或 en_US。首页的 JSON-LD 类型为 WebSite，随笔为 BlogPosting，其余普通页面为 WebPage。随笔同时给出标题、当前语言发布日期和以站名表示的组织作者。404 页设置 noindex。
+可收录页用本页绝对 canonical 和实际存在的 hreflang。JSON-LD 首页为 WebSite，随笔为 BlogPosting，其他普通页为 WebPage。按当前语言版本取发布日期。
+
+| 语言键 | HTML lang 与 JSON-LD inLanguage | Open Graph locale |
+|---|---|---|
+| zh | zh-CN | zh_CN |
+| en | en | en_US |
 
 随笔优先用明确的 description，否则把自动摘要转为纯文本并还原实体。先将有别名的双链换为别名，再去掉其余双链的方括号。用 Hugo 的 truncate 150 处理并去掉首尾空白。此时还没有运行[正文链接解析](blog-links.md)。因此摘要显示别名不能证明目标有效。
 
@@ -20,7 +25,7 @@
 
 首页标题只用站名。其他页面的标题用「页面名 · 站名」。可收录页面的 JSON-LD 都有 @context、@type、name、url、description、inLanguage 和 image。随笔加 headline、datePublished 和 author。同步设置 article:published_time。twitter:card 为 summary_large_image。Open Graph 包含 title、site_name、type、locale、url、description、image、image:alt、image:width 和 image:height。随笔类型为 article，其余为 website。图片使用绝对地址。
 
-原方案还为 posts、fiction 和分章书目录生成 index.xml。每份文件的 self 指向自身，条目仍取同语言随笔。用[虚构样稿](blog-fixtures.md)比对路径和条目。其他技术栈若只保留主订阅，应记录兼容差异。
+原方案还为 posts、fiction 和分章书目录生成 index.xml。每份文件的 self 指向自身，条目仍取同语言随笔。用[虚构样稿](blog-fixtures.md)比对路径和条目。其他技术栈若只保留主订阅，应记录兼容差异。 对照原栈时另查 sitemap.xml、zh/sitemap.xml 和 en/sitemap.xml 的实际产物。
 
 ## 哪些字段随页面类型变化？
 

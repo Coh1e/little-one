@@ -10,6 +10,16 @@ After Hugo renders HTML, scan index.html one directory below writing for each la
 
 Resolve [links](blog-links.md) first. Index headings, paragraphs, code blocks, list items, table cells, definition terms and descriptions, and captions in document order. Skip descendants with aria-hidden set to true and footnote backlinks. Count nested blocks once. Convert breaks to spaces, collapse whitespace and skip empty blocks. Preserve anchors. Allocate from p-1, skipping IDs used anywhere on the page. Write anchors back.
 
+## What does the public index contain?
+
+The original stack writes /zh/search.json and /en/search.json separately. This Chinese index contains one essay.
+
+```json
+[{"title":"渡口","url":"/zh/writing/ferry/","date":"2025-11-21","blocks":[{"id":"p-1","text":"第一班船靠岸了。"}]}]
+```
+
+After sorting, emit only title, url, date and blocks. Use weight for sorting and omit it from the output. Each block contains only id and text. The url is the essay path in this language without a fragment. For a body match in this example, appending #p-1 to url must reach the paragraph. Emit [] when there are no public essays.
+
 ## How do you search and return?
 
 Limit input to 128 UTF-16 code units. Wait for composition to finish. Collapse and trim whitespace. Fetch the same-origin index only on the first nonempty query. Share pending requests and display only the latest result. Restore the archive on failure and allow a retry.
