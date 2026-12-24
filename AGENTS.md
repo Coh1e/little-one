@@ -19,6 +19,7 @@ zh/README.md 和 en/README.md 保留人工漫游入口。目录由 tools/index.m
 - **原子笔记**。每篇笔记都能独立阅读、验证和引用。把结论、适用条件、依据和验证方法放在一起。两个结论如果可以分别修订或复用，就拆成两篇。
 - **双向链接**。用正文中的 Markdown 链接连接前提、后续问题或反例。写清读者为什么要沿链接继续读。新增或修改链接时，从目标笔记查回来源。反向阅读也有价值时，在目标笔记中补上回链，说明反向关系。
 - **受控中英文**。英文参照 ASD-STE100（Simplified Technical English，STE）。中文借鉴 STE 的术语和句法原则，按中文习惯写短句。同一概念在每种语言中固定用一个术语。一句只写一个动作或判断。写明谁在什么条件下做什么，以及怎样判断结果。中英文逐项核对结论、适用范围、证据和链接。
+- **区分使用目标、人工操作和 AI 执行。** 写清人类希望获得的体验和可验证的结果。人工操作步骤标明适用对象。AI 根据当前环境和授权选择执行方式。只有工具本身属于明确要求时，才将其作为执行约束。需要人工验证而尚未验证的部分，如实标明。
 
 ## 索引和关联
 
@@ -29,6 +30,8 @@ zh/README.md 和 en/README.md 保留人工漫游入口。目录由 tools/index.m
 仅在获准维护时编辑。仓库全部公开。只收录可公开的证据和可独立验证的示例。在候选副本生成双语目录。提交前核对差异。可运行 node check.mjs 检查结构。
 
 ## Editing
+
+Distinguish user goals, manual steps and AI actions. Describe the intended experience and observable results. Identify who performs each manual step. AI agents choose methods that fit the environment and their permissions. Require a specific tool only when it is an explicit requirement. Identify any outstanding manual checks.
 
 Organize the repository so people can open it as a vault in Obsidian and explore the notes. AI agents work directly with Markdown files. They do not need to start Obsidian.
 

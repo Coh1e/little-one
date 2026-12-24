@@ -1,6 +1,6 @@
 # Why does Ctrl+T do nothing in CMD after a Scoop install?
 
-Use this check for the older setup where Scoop installs the tools, Windows Terminal starts CMD and Clink loads clink-fzf. Keep the existing configuration. Test in the affected window and investigate the first unexpected result.
+Use this check for the older setup where Scoop installs the tools, Windows Terminal starts CMD and Clink loads clink-fzf. Keep the existing configuration. For a manual check, test in the affected window and investigate the first unexpected result.
 
 ## Follow one file
 
@@ -17,8 +17,8 @@ fd --type f | fzf
 1. For missing commands, check the Scoop installation and PATH in a fresh window. For multiple matches, identify the active version.
 2. The first search should list the sample. If it does not, check the working directory and ignore rules. Select the sample in the pipeline and press Enter. Seeing the filename confirms only that the two programs work together.
 3. Run `clink info` in the same window. Compare the script directory with `--scripts` in the startup command. Look for `fzf.lua` there. Running clink.exe alone cannot confirm that this CMD session loaded the extension.
-4. Run `clink set fzf.default_bindings`. If the setting is missing, check extension loading and version. If disabled, check for custom bindings to preserve before running `clink set fzf.default_bindings true`. Reopen the same profile.
-5. Type `echo ` with the trailing space. Press Ctrl+T, select the sample and press Enter. Look for the filename on the pending command line. If the picker opens without the sample, inspect `FZF_CTRL_T_COMMAND`. If nothing opens, check whether the terminal intercepts the key.
+4. Run `clink set fzf.default_bindings`. If the setting is missing, check extension loading and version. If disabled, check for custom bindings to preserve before running `clink set fzf.default_bindings true`. Start a test session with the same profile. Leave the original window open.
+5. **Manual check**  Type `echo ` with the trailing space. Press Ctrl+T, select the sample and press Enter. Look for the filename on the pending command line. If the picker opens without the sample, inspect `FZF_CTRL_T_COMMAND`. If nothing opens, check whether the terminal intercepts the key.
 
 ## Evidence
 

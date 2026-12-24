@@ -24,7 +24,7 @@ set "FZF_CTRL_T_COMMAND=fd --type f --hidden --exclude .git --exclude node_modul
 set "FZF_ALT_C_COMMAND=fd --type d --hidden --exclude .git --exclude node_modules"
 ```
 
-Open a new session. Restart the terminal after these commands.
+Run these commands in a new CMD session. Use another fresh session to check that the extensions load. Leave existing terminal windows open.
 
 ```bat
 clink set fzf.default_bindings true
@@ -48,7 +48,7 @@ zoxide query --list
 | `z foo` | Jump to a directory with zoxide |
 | `zi` | Select a directory interactively with zoxide + fzf |
 
-Press Alt+C in a test directory. Expect to select an existing child directory. If the shortcut fails, check the script path and plugin versions.
+**Manual check**  Press Alt+C in a test directory. Expect to select an existing child directory. If the shortcut fails, check the script path and plugin versions.
 
 ## Duplicate extension loading or directory preview errors
 

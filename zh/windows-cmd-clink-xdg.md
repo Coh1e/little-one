@@ -20,7 +20,7 @@ setx XDG_STATE_HOME "%USERPROFILE%\.local\state"
 setx XDG_CACHE_HOME "%USERPROFILE%\.cache"
 ```
 
-关闭所有 Windows Terminal 窗口。重新打开 CMD。确认新变量已生效后创建目录。
+创建目录前，在新的 CMD 会话中核对 HOME 和各项 XDG 变量。若仍是旧值，先检查会话继承的环境。保留用户正在使用的窗口。
 
 ```bat
 mkdir "%XDG_CONFIG_HOME%\clink\scripts"
@@ -36,11 +36,9 @@ mkdir "%XDG_CACHE_HOME%"
 
 ## 4. Clink 启动脚本
 
-用以下命令打开启动文件。示例只保留目录设置和 Clink 注入。搜索和外观可以单独配置。
+示例只保留目录设置和 Clink 注入。搜索和外观可以单独配置。
 
-```bat
-notepad "%XDG_CONFIG_HOME%\clink\start.cmd"
-```
+目标文件为 `%XDG_CONFIG_HOME%\clink\start.cmd`。
 
 ```bat
 @echo off
@@ -67,7 +65,7 @@ clink inject --quiet --profile "%CLINK_PROFILE%" --scripts "%XDG_CONFIG_HOME%\cl
 
 ## 7. Windows Terminal 添加入口
 
-在 Windows Terminal 设置中复制「命令提示符」配置文件。命名为 CMD + Clink。将起始目录设为 `%USERPROFILE%`。以下命令使用默认的配置目录。
+手动配置时，在 Windows Terminal 设置中复制「命令提示符」配置文件。命名为 CMD + Clink。将起始目录设为 `%USERPROFILE%`。以下命令使用默认的配置目录。
 
 ```bat
 cmd.exe /d /k "%USERPROFILE%\.config\clink\start.cmd"

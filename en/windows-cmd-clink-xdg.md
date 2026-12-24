@@ -20,7 +20,7 @@ setx XDG_STATE_HOME "%USERPROFILE%\.local\state"
 setx XDG_CACHE_HOME "%USERPROFILE%\.cache"
 ```
 
-Close all Windows Terminal windows. Open CMD again. Check the new variables before you create directories.
+Before creating directories, check HOME and the XDG variables in a new CMD session. If the values are stale, check the environment the session inherited. Leave the user’s existing windows open.
 
 ```bat
 mkdir "%XDG_CONFIG_HOME%\clink\scripts"
@@ -36,11 +36,9 @@ For file search and directory selection, [install the Lua extensions](clink-sear
 
 ## 4. Create the Clink startup script
 
-Open the startup file with this command. The example sets paths and loads Clink. You can configure search and appearance separately.
+The example sets paths and loads Clink. You can configure search and appearance separately.
 
-```bat
-notepad "%XDG_CONFIG_HOME%\clink\start.cmd"
-```
+Target file `%XDG_CONFIG_HOME%\clink\start.cmd`.
 
 ```bat
 @echo off
@@ -67,7 +65,7 @@ clink inject --quiet --profile "%CLINK_PROFILE%" --scripts "%XDG_CONFIG_HOME%\cl
 
 ## 7. Add a Windows Terminal profile
 
-Duplicate the Command Prompt profile in Windows Terminal settings. Name it CMD + Clink. Set the starting directory to `%USERPROFILE%`. This command uses the default configuration directory.
+**Manual setup**  Duplicate the Command Prompt profile in Windows Terminal settings. Name it CMD + Clink. Set the starting directory to `%USERPROFILE%`. This command uses the default configuration directory.
 
 ```bat
 cmd.exe /d /k "%USERPROFILE%\.config\clink\start.cmd"

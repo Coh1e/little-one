@@ -2,9 +2,7 @@
 
 确认 Clink 从 XDG_CONFIG_HOME 下的 `clink\scripts` 加载脚本。备份已有的 prompt.lua。将以下过滤器写入该文件。
 
-```bat
-notepad "%XDG_CONFIG_HOME%\clink\scripts\prompt.lua"
-```
+目标文件为 `%XDG_CONFIG_HOME%\clink\scripts\prompt.lua`。
 
 ```lua
 local prompt = clink.promptfilter(50)
@@ -15,7 +13,7 @@ function prompt:filter()
 end
 ```
 
-打开新会话。运行以下命令去掉提示符前的空行。
+在加载了该脚本的新 CMD 会话中运行以下命令，去掉提示符前的空行。
 
 ```bat
 clink set prompt.spacing compact

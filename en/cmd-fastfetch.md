@@ -2,9 +2,7 @@
 
 Install fastfetch. Create a fastfetch directory under XDG_CONFIG_HOME. Back up the existing configuration. Write these settings to config.jsonc.
 
-```bat
-notepad "%XDG_CONFIG_HOME%\fastfetch\config.jsonc"
-```
+Target file `%XDG_CONFIG_HOME%\fastfetch\config.jsonc`.
 
 ```json
 {

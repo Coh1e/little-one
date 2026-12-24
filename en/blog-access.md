@@ -10,11 +10,11 @@ Render a skip link to #main in the common template. Link the site name to the ho
 
 Use the site owner’s contact address for the email link. On an essay page, encode the title as the subject. Do not add an essay title elsewhere. Link the feed to index.xml under the current language home page. Generate an error page for each language. Use the Chinese version for the root error page.
 
-Use only the keyboard on an essay with no translation. Check the skip link, visible focus and return to the same language home page. A title with & must survive in full in the email subject. Disable scripts and check reading and subscription. Request a missing path. Check the response status and the home link to detect a home page served in place of the error page.
+**Manual check**  Use only the keyboard on an essay with no translation. Check the skip link, visible focus and return to the same language home page. A title with & must survive in full in the email subject. Disable scripts and check reading and subscription. Request a missing path. Check the response status and the home link to detect a home page served in place of the error page.
 
 ## Current implementation and checks
 
-1. Press Tab at the start and skip to the text. Check for a 2px accent outline with a 4px offset. Use the keyboard for the contents and invitation. Check focus return after Escape. Touch must not require hover.
+1. **Manual check**  Press Tab at the start and skip to the text. Check for a 2px accent outline with a 4px offset. Use the keyboard for the contents and invitation. Check focus return after Escape. Touch must not require hover.
 2. At the [layout breakpoints](blog-layout.md) test the header, long titles, code and tables. Individual controls normally measure at least 44px high. Check for overlap. Enlarge text and check the first paragraph.
 3. In [both themes](blog-theme.md) check text, secondary labels, search hits and focus. Block font requests and check actual glyphs and wrapping against the [fallback rules](blog-fonts.md).
 4. Animate the invitation only when motion is allowed and the control is closed, unfocused and not hovered. Keep static feedback with reduced motion.

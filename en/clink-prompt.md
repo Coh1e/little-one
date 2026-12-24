@@ -2,9 +2,7 @@
 
 Check that Clink loads scripts from `clink\scripts` under XDG_CONFIG_HOME. Back up the existing prompt.lua file. Write this filter to the file.
 
-```bat
-notepad "%XDG_CONFIG_HOME%\clink\scripts\prompt.lua"
-```
+Target file `%XDG_CONFIG_HOME%\clink\scripts\prompt.lua`.
 
 ```lua
 local prompt = clink.promptfilter(50)
@@ -15,7 +13,7 @@ function prompt:filter()
 end
 ```
 
-Open a new session. Remove the extra blank line before the prompt.
+Run this command in a new CMD session that loaded the script to remove the extra blank line before the prompt.
 
 ```bat
 clink set prompt.spacing compact

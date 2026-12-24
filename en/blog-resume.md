@@ -16,4 +16,6 @@ Show Resume only if the saved URL still exists in the contents. Open the matchin
 
 ## Verification
 
-Switch modes across a volume boundary. Reorder paragraphs and resume. Also test repeated footnote IDs, identical openings, network failure, blocked storage and a removed chapter. Test [essay return](blog-reading.md) separately.
+For a manual check, switch modes across a volume boundary. Reorder paragraphs and resume.
+
+Also test repeated footnote IDs, identical openings, network failure, blocked storage and a removed chapter. Test [essay return](blog-reading.md) separately.

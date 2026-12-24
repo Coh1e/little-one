@@ -24,7 +24,7 @@ set "FZF_CTRL_T_COMMAND=fd --type f --hidden --exclude .git --exclude node_modul
 set "FZF_ALT_C_COMMAND=fd --type d --hidden --exclude .git --exclude node_modules"
 ```
 
-打开新会话。设置扩展后重新打开终端。
+在新的 CMD 会话中运行以下命令。设置后，另用新会话验证扩展是否加载。保留现有终端窗口。
 
 ```bat
 clink set fzf.default_bindings true
@@ -48,7 +48,7 @@ zoxide query --list
 |`z foo`|zoxide 智能跳转|
 |`zi`|zoxide + fzf 交互式目录选择|
 
-在临时目录按 Alt+C。应能选择已有子目录。若快捷键无效，核对脚本目录和插件版本。
+**人工验收**　在临时目录按 Alt+C。应能选择已有子目录。若快捷键无效，核对脚本目录和插件版本。
 
 ## 扩展重复加载或目录预览报错
 

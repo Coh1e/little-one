@@ -1,6 +1,6 @@
 # Scoop 装好了，为什么 CMD 里 Ctrl+T 没反应？
 
-适用于用 Scoop 安装工具、用 Windows Terminal 启动 CMD、用 Clink 加载 clink-fzf 的旧配置。先在出问题的窗口逐项验证。保留原配置，找到第一个不符合预期的结果再改。
+适用于用 Scoop 安装工具、用 Windows Terminal 启动 CMD、用 Clink 加载 clink-fzf 的旧配置。人工排查时，先在出问题的窗口逐项验证。保留原配置，找到第一个不符合预期的结果再改。
 
 ## 用同一个文件验证
 
@@ -17,8 +17,8 @@ fd --type f | fzf
 1. 找不到命令时，核对 Scoop 安装结果和新窗口的 PATH。出现多个路径时，先确认使用哪个版本。
 2. 第一次搜索应列出样本。若没有，检查当前目录和忽略规则。管道中选中样本并回车，应输出文件名。这只验证了两个程序能配合。
 3. 在同一窗口运行 `clink info`。对照启动命令里的 `--scripts`，确认脚本目录包含 `fzf.lua`。能运行 clink.exe 本身不能证明当前 CMD 已加载扩展。
-4. 运行 `clink set fzf.default_bindings`。若设置不存在，先查扩展加载和版本。若为关闭，确认没有要保留的自定义绑定后，才用 `clink set fzf.default_bindings true` 启用。重新打开同一配置档。
-5. 输入 `echo `，保留空格，按 Ctrl+T，选中样本并回车。检查文件名是否出现在待执行的命令中。若选择框打开但缺少样本，检查 `FZF_CTRL_T_COMMAND`。若完全没有响应，检查终端是否截获按键。
+4. 运行 `clink set fzf.default_bindings`。若设置不存在，先查扩展加载和版本。若为关闭，确认没有要保留的自定义绑定后，才用 `clink set fzf.default_bindings true` 启用。用同一配置档新建测试会话，保留原窗口。
+5. **人工验收**　输入 `echo `，保留空格，按 Ctrl+T，选中样本并回车。检查文件名是否出现在待执行的命令中。若选择框打开但缺少样本，检查 `FZF_CTRL_T_COMMAND`。若完全没有响应，检查终端是否截获按键。
 
 ## 来源与证据
 

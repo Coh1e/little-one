@@ -4,7 +4,7 @@ Let readers start reading when they open a link. Keep the text in one continuous
 
 ## Start with one article
 
-Use an article with a heading, long paragraphs, links and code. Try the sample palette below. Switch between light and dark themes on the same paragraph. Check body text, secondary text, links and keyboard focus in each theme.
+Use an article with a heading, long paragraphs, links and code. Try the sample palette below. For a manual check, switch between light and dark themes on the same paragraph. Check body text, secondary text, links and keyboard focus in each theme.
 
 | Role | Light | Dark |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Use Noto Sans SC for Chinese. Fall back to PingFang SC, Microsoft YaHei and sans
 - On a documentation site, put the contents beside the text on wide screens. Collapse them on narrow screens. Keep horizontal scrolling inside long code blocks.
 - In a book reader, link to the next chapter at the end. When the toolbar closes, keep a keyboard-accessible button to show it again.
 
-## Check the result
+## Manual checks
 
 Read a page at phone and desktop widths in both themes. Check that the first paragraph is visible and the text fits without horizontal scrolling. Use Tab to reach a link and return to the text. Check glyph coverage in the build. Inspect the fonts that the browser renders for Chinese. CSS declarations alone cannot reveal fallback for missing glyphs.
 
