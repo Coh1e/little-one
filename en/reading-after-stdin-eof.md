@@ -35,4 +35,4 @@ The Termole tests specify the expected bytes and exit codes. The large output ch
 - [What if success arrives after cancellation?](late-success-after-cancellation.md) If the caller stops waiting, could a late success mean there are resources to release?
 - [Did the destination receive the bytes from this write?](checking-write-bytes.md) Once you have the full output, how can you tell whether those bytes reached the destination file?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

@@ -24,4 +24,4 @@
 
 这些摘录来自同一旧核心。链接指向版本依据和相关用例，未附原始回放日志。修改[会话选择](unsleep-session.md)时，按[证据更正原则](independent-evidence.md)保留历史差异。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

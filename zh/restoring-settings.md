@@ -23,4 +23,4 @@
 - [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 恢复终端设置前，先分清哪些目录存配置，哪些保存后来积累的历史和数据。
 - [怎样让 CMD 启动时只显示五项系统信息？](cmd-fastfetch.md) 用 fastfetch 的字段清单做一次对照。部署后手工改一项，恢复时检查这项选择是否保留。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

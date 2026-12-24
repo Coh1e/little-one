@@ -17,7 +17,7 @@
 - [How can readers recognize the same blog in two languages?](blog-identity.md)
 - [How much width should text, the home page and narrow navigation use?](blog-layout.md)
 - [How do wiki links avoid a wrong target after a collision or missing translation?](blog-links.md)
-- [How do readers give the Oracle prompt to their own AI?](blog-oracle.md)
+- [How do readers give the invitation to their own AI?](blog-oracle.md)
 - [Where do you start to rebuild Coh1e’s blog?](blog-purpose.md)
 - [When does an essay need a contents panel and how do readers return?](blog-reading.md)
 - [How do you check that GitHub references in a blog are public?](blog-references.md)

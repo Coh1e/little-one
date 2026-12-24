@@ -12,4 +12,4 @@ If an application or a display-only release fails while active, the old product 
 
 On Modern Standby systems running on battery, Windows terminates SystemRequired and ExecutionRequired requests 5 minutes after the system sleep timeout expires. Use the reference point in the PowerSetRequest documentation above. Do not count from the application call or extend this claim to display requests. Even without an app timer, verify [actual download behavior](windows-download-awake.md). Decide separately how to report lost effectiveness and handle remaining display requests.
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

@@ -22,4 +22,4 @@ www-editor `62ee07b` 在刷新时[重新判断目标与替换缓存](https://git
 - [笔记没改，为什么双链失效？](ambiguous-wiki-links.md) 刷新前后链接总数相同，目标也相同吗？试着在来源笔记旁增加同名文件。
 - [取消之后收到成功回调怎么办？](late-success-after-cancellation.md) 旧扫描完成时，新索引可能已经可用。若旧请求还改变了外部状态，忽略结果够吗？
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

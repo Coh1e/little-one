@@ -19,4 +19,4 @@ This is a proposed test. A check of source files alone cannot confirm the conten
 - [What did a save preserve?](verifying-saved-data.md) The packaged file matches the expected version byte for byte. How can you check whether its creator omitted a record?
 - [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) An extra note with the same name can redirect a wiki link. Check the resolved path even when the link opens.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

@@ -19,7 +19,7 @@
 
 ## 重建核对
 
-完成空站和首稿测试后，另建测试站。[sample.json](../shared/blog/sample.json) 按相对路径保存虚构输入。不要把样稿放入生产站。[expected.json](../shared/blog/expected.json) 记录 29 个 HTML、10 个 XML 和 11 张分享图的预期清单。逐项比较路径和图片尺寸，另查[旧址](blog-deploy.md)和[神谕首次激活](blog-oracle.md)。
+完成空站和首稿测试后，另建测试站。[sample.json](../shared/blog/sample.json) 按相对路径保存虚构输入。不要把样稿放入生产站。[expected.json](../shared/blog/expected.json) 记录 29 个 HTML、10 个 XML 和 11 张分享图的预期清单。逐项比较路径和图片尺寸，另查[旧址](blog-deploy.md)和[邀请首次激活](blog-oracle.md)。
 
 参照图为中文首页和 /zh/writing/walk/，使用 Edge 159，视口高 820px，设备像素比 1，减少动效。字体与年份会改变像素。
 

@@ -14,4 +14,4 @@ Keep power, policy and idle conditions fixed. Compare the downloader alone, the 
 
 Imagine another independent holder. Staying awake after the first holder stops cannot establish a release failure. [powercfg /requests](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options) helps inspect application and driver requests. If instances with the same name are indistinguishable, observe each holder’s actions separately and mark unresolved attribution. This control does not require a multi-instance product.
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

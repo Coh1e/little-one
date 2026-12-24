@@ -40,4 +40,4 @@ This example comes from a Clink setup the author used. Change directories twice.
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Check the startup command if the filter does not load.
 - [How can Clink search files, history and directories?](clink-search.md) If both the prompt and search shortcuts fail, check whether both Lua scripts are in the directory Clink actually loads.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

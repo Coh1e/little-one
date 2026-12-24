@@ -1,10 +1,10 @@
 # Where do you start to rebuild Coh1e’s blog?
 
-People define the purpose and design in the Temple. The blog implements those choices. Its GitHub repository only tracks versions. Rebuilding requires no access to it.
+The author records the purpose and design in Little One’s notes. The blog implements those choices. Its GitHub repository only tracks versions. Rebuilding requires no access to it.
 
 ## Who uses the blog?
 
-The author publishes essays and fiction independently per language at blog.coh1e.com. Read directly or give the [Oracle](blog-oracle.md) to your AI to explore from the matching language entry or a chosen note. Readers choose their questions and need no AI to read. No essay needs an assigned topic.
+The author publishes essays and fiction independently per language at blog.coh1e.com. Read directly or give the [invitation](blog-oracle.md) to your AI to explore from the matching language entry or a chosen note. Readers choose their questions and need no AI to read. No essay needs an assigned topic.
 
 ## What determines the appearance?
 
@@ -14,7 +14,7 @@ These decisions apply to this product. Read the author’s published work to lea
 
 ## How do you check the result?
 
-On phone and desktop, use the [keyboard](blog-access.md) to reach a sample work from home. Finish it without scripts. Try taking a question to the Temple through the Oracle. A mandatory introduction blocking reading is a discrepancy. Only people can approve a change to the definition.
+On phone and desktop, use the [keyboard](blog-access.md) to reach a sample work from home. Finish it without scripts. Follow the invitation and look for evidence in Little One’s memories to answer a question of your own. A mandatory introduction blocking reading is a discrepancy. Only people can approve a change to the definition.
 
 ## When the implementation conflicts with intent
 
@@ -22,7 +22,7 @@ Separate the human requirement, reproducible behavior and remaining uncertainty.
 
 ## Choose a reading path
 
-For purpose alone, stop here. To plan the site, follow [identity](blog-identity.md), [home](blog-home.md), [reading](blog-reading.md), [works](blog-content.md), [links](blog-links.md), [fiction](blog-books.md) and the Oracle above.
+For purpose alone, stop here. To plan the site, follow [identity](blog-identity.md), [home](blog-home.md), [reading](blog-reading.md), [works](blog-content.md), [links](blog-links.md), [fiction](blog-books.md) and the invitation above.
 
 For a specific task go straight to its topic. For a close match check [layout](blog-layout.md), [samples and images](blog-fixtures.md) and [builds](blog-checks.md). Retest with fresh content.
 

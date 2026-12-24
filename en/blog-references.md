@@ -2,7 +2,7 @@
 
 ## Product requirements
 
-Readers must be able to consult references without the author’s account access. Cite public pages or Temple notes. Do not require readers to open blog source files, internal records or restricted repositories.
+Readers must be able to consult references without the author’s account access. Cite public pages or Little One notes. Do not require readers to open blog source files, internal records or restricted repositories.
 
 ## Current implementation
 

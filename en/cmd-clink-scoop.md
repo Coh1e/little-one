@@ -29,4 +29,4 @@ The older setup installed programs, loaded Lua extensions and enabled key bindin
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Trace how the profile runs start.cmd and sets the script directory.
 - [How can Clink search files, history and directories?](clink-search.md) Install missing extensions and compare file filters.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

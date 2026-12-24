@@ -17,7 +17,7 @@
 - [怎样让读者在双语博客中认出同一个站点？](blog-identity.md)
 - [正文、首页和窄屏导航怎样分配宽度？](blog-layout.md)
 - [双链重名或缺译时，怎样避免把读者带错地方？](blog-links.md)
-- [读者怎样把神谕交给自己的 AI？](blog-oracle.md)
+- [读者怎样把邀请交给自己的 AI？](blog-oracle.md)
 - [要重建 Coh1e 的博客，先从哪里开始？](blog-purpose.md)
 - [长随笔何时显示目录，怎样让读者回到原处？](blog-reading.md)
 - [怎样核对博客里的 GitHub 引用可以公开？](blog-references.md)

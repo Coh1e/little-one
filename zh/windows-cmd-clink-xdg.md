@@ -128,4 +128,4 @@ clink info
 - [Scoop 装好了，为什么 CMD 里 Ctrl+T 没反应？](cmd-clink-scoop.md) 目录正确后，再验证程序和绑定。
 - [恢复配置时怎样识别部署后的手工修改？](restoring-settings.md) 部署脚本设置了用户变量，随后你又改了它。恢复时怎样区分这两次修改？
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

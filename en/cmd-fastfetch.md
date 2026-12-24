@@ -44,4 +44,4 @@ This example comes from a fastfetch setup the author used. Check the five fields
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) After a separate test, check the command position in the startup script.
 - [How can you identify manual edits after deployment?](restoring-settings.md) Suppose you edit the fields after deploying the five-field setup. Can the original backup alone identify those edits?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

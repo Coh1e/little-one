@@ -20,4 +20,4 @@ In one Unsleep simulation, both Haskell and C reduced an interval to its final s
 
 Inputs can also hide a distinction. If an interface delivers one event per cycle, exit followed by sleep cannot check [same-cycle priority](unsleep-session.md). Name the two outcomes first. Check whether the difference can be triggered and seen. Mark it uncovered if it cannot be expressed.
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

@@ -24,4 +24,4 @@ With system inhibition effective, lock during a pending display request. Success
 
 All excerpts share the same old core. Links identify versioned sources and related cases. Raw replay logs are not included. When changing [session choices](unsleep-session.md), preserve historical differences under the [evidence correction guidance](independent-evidence.md).
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

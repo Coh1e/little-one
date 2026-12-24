@@ -20,4 +20,4 @@
 
 按 [SYSTEM_POWER_STATUS](https://learn.microsoft.com/en-us/windows/win32/api/winbase/ns-winbase-system_power_status) 分字段解释。BatteryFlag 为 255 时未知，其中也含 128 位。先排除未知，再判断无电池。BatteryLifePercent 的 0 是有效读数，255 才表示未知。读取成功且已明确插电时，按表独立放行。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

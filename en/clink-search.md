@@ -66,4 +66,4 @@ This example comes from a terminal setup the author used. An isolated session co
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Check the Clink script path if shortcuts fail.
 - [How can Clink show the prompt below the current path?](clink-prompt.md) If Ctrl+R fails, compare it with a custom prompt in the same directory. A working prompt only confirms that its own script loaded.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

@@ -1,9 +1,9 @@
 ---
 name: wiki
-description: 按问题查询、推荐、收录和复核圣殿中的双语知识。Use for reading, proposing, editing or verifying bilingual notes.
+description: 按问题查询、推荐、收录和复核瓶中小人中的双语知识。Use for reading, proposing, editing or verifying bilingual notes.
 ---
 
-# 圣殿维护
+# 瓶中小人维护
 
 从技能目录向上三级定位仓库。先读 AGENTS.md 和对应语言索引。所有路径以本仓库为准。无需其他仓库。
 

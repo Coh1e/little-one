@@ -66,4 +66,4 @@ zoxide query --list
 - [如何把 CMD 配置、历史和数据分开？](windows-cmd-clink-xdg.md) 快捷键无效时，先核对 Clink 的脚本路径。
 - [怎样让 Clink 在路径下一行显示提示符？](clink-prompt.md) Ctrl+R 失效时，可用同目录的自定义提示符作对照。提示符生效只说明它自己的脚本已加载。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

@@ -12,4 +12,4 @@
 
 在 Modern Standby 设备上使用电池时，系统睡眠超时到期 5 分钟后，Windows 会终止 SystemRequired 和 ExecutionRequired 请求。按上面的 PowerSetRequest 文档确定起算点。别从申请时刻开始算，也别推广到显示请求。应用不限时仍需核实[实际下载效果](windows-download-awake.md)。请求失效后如何提示、怎样处理剩余显示请求，需要单独决定。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

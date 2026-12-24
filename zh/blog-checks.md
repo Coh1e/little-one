@@ -20,7 +20,7 @@ hugo --minify --cleanDestinationDir
 
 推送前运行 npm run check:release，依次执行 npm run build、npm test 和 node scripts/check-links.mjs --online。最后一步重新扫描同一批产物，匿名核验仓库公开性。任一步失败即停。准备好依赖和字体后，模拟接口拒绝访问，构建与预览应不发起仓库请求，发布检查应停止。另用源码链接和禁用仓库验证本地拒绝。
 
-按[撤稿样例](blog-fixtures.md)连建两次，核对磁盘、搜索和订阅。另测小说与双语神谕。
+按[撤稿样例](blog-fixtures.md)连建两次，核对磁盘、搜索和订阅。另测小说与双语邀请。
 
 1. 用 permalinks.json 核对冻结路径下的 index.html。遍历 HTML 中的 href、src、data-index 和 og:image。同源目录补 index.html。检查文件和目标 HTML 的片段 id。拒绝残留的 agent.md。按[公开引用](blog-references.md)规则本地拦截源码链接、非法仓库名和禁用仓库。构建不调用 GitHub 仓库接口。安装依赖或补齐缺失字体源仍可能联网。
 2. 核对两种语言的年表、订阅顺序、首页前 5 篇、搜索结果集合和锚点。摘句必须完整落在对应文章的一个索引块中。检查导航、互译、规范网址、站点地图、结构化日期、分享图尺寸和对比度。检查[字体二进制](blog-subset.md)。

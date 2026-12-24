@@ -43,4 +43,4 @@ The Unsleep model tests inject late results. The cited Windows code reports resu
 - [Why read output after closing stdin?](reading-after-stdin-eof.md) Stopping a wait does not guarantee the work has stopped. What can a child still send after its input closes?
 - [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) Why can you discard a partial scan after cancellation but still have to deal with a request that keeps the screen on?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

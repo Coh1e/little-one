@@ -20,4 +20,4 @@ While active, sample at intervals of at most 5 seconds. Record actual sample tim
 
 Interpret each [SYSTEM_POWER_STATUS](https://learn.microsoft.com/en-us/windows/win32/api/winbase/ns-winbase-system_power_status) field separately. BatteryFlag value 255 means unknown and includes bit 128. Exclude unknown before testing for no battery. BatteryLifePercent value 0 is valid and 255 means unknown. A successful read that confirms AC independently permits operation under the table.
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

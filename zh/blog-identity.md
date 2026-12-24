@@ -22,4 +22,4 @@
 
 [symbols.json](../shared/blog/symbols.json) 保存九个内联 SVG。wordmark 使用上面的双行字标样式。seal-zh 和 seal-en 按页面语言选择。oracle 的星形保留 spark 类。light 和 dark 表示将要切换到的主题。mail、rss 和 quote 分别用于邮件、订阅和[首页摘句](blog-home.md)。语言切换直接写 EN 或中。图形继承文字颜色。控件提供可访问名称。不要把图形自身读第二遍。
 
-神谕图形显示为 20 × 20px，允许星形越界。RSS 为 22 × 22px。控件与图形分别定尺寸。字标中的文字仍依赖系统字体。
+邀请图形显示为 20 × 20px，允许星形越界。RSS 为 22 × 22px。控件与图形分别定尺寸。字标中的文字仍依赖系统字体。

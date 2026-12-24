@@ -6,7 +6,7 @@ The author selects one essay and one language. Show that copy with the existing 
 
 ## Current implementation
 
-Use [translation key](blog-content.md) sample, language zh and slug first-walk. A preview needs no assigned Temple topic.
+Use [translation key](blog-content.md) sample, language zh and slug first-walk. A preview needs no assigned Little One topic.
 
 1. Accept zh or en. Start keys and slugs with an ASCII letter or digit. Allow underscores and hyphens after that. Read top-level TOML fields translationKey, slug and draft. The key must match the argument and draft must be true.
 2. Inspect the same language file in each content/posts subdirectory. Allow at most one match by key. Preserve the existing slug. Stop if another key uses the slug or target directory. If both versions changed, compare the text first. Identity checks cannot tell which copy is newer.

@@ -362,4 +362,4 @@ Reconfirm access. Use the handoff to locate source discussions. Without snapshot
 
 Compare [thread loading](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/skills/penn-review/scripts/penn.cjs) and [query output](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/skills/penn-review/scripts/review.cjs) in 0.21.18. In a test vault, put a convention, a correction and a counterexample in different chapters. Start a fresh process. Query the target first, then the source chapter. Compare pending results with `--all`. Change the quote and its context separately. Reading saved records in another process cannot prove automatic recall across AI clients.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

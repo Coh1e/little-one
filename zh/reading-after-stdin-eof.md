@@ -32,4 +32,4 @@
 - [取消之后收到成功回调怎么办？](late-success-after-cancellation.md) 如果调用方中途取消等待，迟到的成功是否意味着还要清理外部资源？
 - [目标文件收到本次写入的字节了吗？](checking-write-bytes.md) 收到完整输出后，怎样证明目标文件也收到了同一批字节？
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

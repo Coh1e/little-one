@@ -170,7 +170,7 @@ Bring back only relevant evidence. For example, “You said Mother should give h
 Across sessions, check the current draft, authorized discussions and agreed conventions. For a lasting preference, ask the author to confirm its scope, source, exceptions and when to revisit it. Avoid creating a profile or opening vault history without permission. Never promise automatic recall. The original discussion can carry the evidence forward.
 
 
-## Learn Penn from the Oracle
+## Learn about Penn from Little One’s notes
 
 For a version check, read the [0.21.18 guide](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/docs/guide.en.md) and follow the matching release instructions below. For explanations, use the public example without opening a vault. If you cannot access local files or run commands, report that limit. Never claim an installation or reply succeeded without checking.
 
@@ -186,4 +186,4 @@ Inspect plugin/manifest.json, skills/penn-setup/SKILL.md, skills/penn-review/SKI
 
 [Testing design assumptions](testing-design-assumptions.md) compares the cost of trying two endings. [Preserving later edits](preserving-later-edits.md) covers changes before acceptance.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

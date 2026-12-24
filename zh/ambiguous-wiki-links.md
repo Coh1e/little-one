@@ -25,4 +25,4 @@ www-editor `62ee07b` 的[同名解析规则](https://github.com/Coh1e/www-editor
 - [发布包里装的是正确版本吗？](verifying-release-packages.md) 本地能跳转的链接，打包时漏掉译文后还能打开吗？在解压目录里再查一次。
 - [正文没变时，哪些索引结果可以复用？](refreshing-backlinks.md) 新增同名文件后，旧笔记的文字没变。哪些解析结果可以留下，哪些链接需要重新判断？
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

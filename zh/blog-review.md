@@ -6,7 +6,7 @@
 
 ## 当前实现
 
-以[翻译键](blog-content.md) sample、语言 zh、短名 first-walk 为例。预览稿无需指定圣殿主题。
+以[翻译键](blog-content.md) sample、语言 zh、短名 first-walk 为例。预览稿无需指定瓶中小人主题。
 
 1. 检查语言为 zh 或 en。键和短名以英文字母或数字开头，后续也可用下划线和连字符。读取 TOML 顶层的 translationKey、slug 和 draft。键应与参数相同，draft 必须为 true。
 2. 在 content/posts 的各子目录中检查同语言文件。同键只允许一个匹配，原短名必须保持。另一个键占用短名或目标目录时停止。若正式稿和候选稿都改过，先人工比较正文。身份检查不能判断哪份更新。

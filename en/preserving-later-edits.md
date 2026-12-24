@@ -24,4 +24,4 @@ The project guides specify the procedure and expected results. No tests were rer
 - [Did the destination receive the bytes from this write?](checking-write-bytes.md) After approval, verify the bytes at the destination.
 - [How can you identify manual edits after deployment?](restoring-settings.md) A save uses the version at open. Why can a backup taken before deployment mislead you during recovery?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

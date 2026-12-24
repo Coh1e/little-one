@@ -362,4 +362,4 @@ node scripts/review.cjs context 作品目录 revision 批注ID 候选ID 年表.m
 
 对照 0.21.18 的[讨论读取](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/skills/penn-review/scripts/penn.cjs)和[查询输出](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/skills/penn-review/scripts/review.cjs)。用测试库在不同章节留下约定、修正与反例。新进程先只查目标篇，再查约定出处。比较普通查询和 `--all`。分别改变引文与语境。进程能重读记录，不能证明不同 AI 客户端会自动继承记忆。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

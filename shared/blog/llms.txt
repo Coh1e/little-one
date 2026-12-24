@@ -1,5 +1,5 @@
-# 圣殿 · The Temple
+# 瓶中小人 · Little One
 
-- [GitHub](https://github.com/Coh1e/llm-wiki)
-- [中文索引](https://raw.githubusercontent.com/Coh1e/llm-wiki/main/zh/README.md)
-- [English index](https://raw.githubusercontent.com/Coh1e/llm-wiki/main/en/README.md)
+- [GitHub](https://github.com/Coh1e/little-one)
+- [中文索引](https://raw.githubusercontent.com/Coh1e/little-one/main/zh/README.md)
+- [English index](https://raw.githubusercontent.com/Coh1e/little-one/main/en/README.md)

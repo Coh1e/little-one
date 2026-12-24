@@ -1,8 +1,8 @@
-# How do readers give the Oracle prompt to their own AI?
+# How do readers give the invitation to their own AI?
 
 ## Product requirements
 
-Readers can finish the [blog](blog-purpose.md) without AI. To explore further, they copy the Oracle prompt to their AI. Their question or curiosity sets the direction. An essay can supply a starting point. Do not include the article text, search terms or reading progress.
+Visitors and their AI can read public memories. Only Digby asks Little One questions or assigns work. Readers can finish the [blog](blog-purpose.md) without AI. To explore further, they copy the invitation to their AI. Their question or curiosity sets the direction. An essay can supply a starting point. Do not include the article text, search terms or reading progress.
 
 ## Entry and prompt
 
@@ -18,7 +18,7 @@ Use both URLs as visible link text and destinations. Copy the trimmed textConten
 
 ## Verification
 
-Check both home pages and both versions of a selected topic. The copied prompt must contain exactly two absolute URLs. Setting only `wikiTopics = ["*"]` associates the essay with the whole Temple. It still starts at README in the same language. Add `wiki = "sujian"` and expect sujian.md in that language instead. Generating a URL does not prove the note exists. Check each target and the fallback before release.
+Check both home pages and both versions of a selected topic. The copied prompt must contain exactly two absolute URLs. Setting only `wikiTopics = ["*"]` associates the essay with all of Little One’s memories. It still starts at README in the same language. Add `wiki = "sujian"` and expect sujian.md in that language instead. Generating a URL does not prove the note exists. Check each target and the fallback before release.
 
 ## Rebuild checks
 

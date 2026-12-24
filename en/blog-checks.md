@@ -20,7 +20,7 @@ Copy public/zh/404.html to public/404.html. Resolve links and backlinks per lang
 
 Before pushing, run npm run check:release. In order, run npm run build, npm test and node scripts/check-links.mjs --online. The last step rescans the same output and verifies repository visibility anonymously. Stop on any failure. With dependencies and fonts ready, simulate API refusal. Builds and previews must make no repository requests, and release verification must block the push. Test local rejection with source links and prohibited repositories.
 
-Run the [withdrawal case](blog-fixtures.md) across two builds. Check disk, search and feeds. Test fiction and the bilingual Oracle separately.
+Run the [withdrawal case](blog-fixtures.md) across two builds. Check disk, search and feeds. Test fiction and the bilingual invitation separately.
 
 1. Check index.html for frozen routes in permalinks.json. Inspect href, src, data-index and og:image in HTML. Append index.html to same-origin directories. Check files and fragment IDs in target HTML. Reject remaining agent.md files. Apply the [reference rules](blog-references.md) locally to reject source links, invalid repository names and prohibited repositories. Builds do not call the GitHub repository API. Installing dependencies or fetching missing font sources may still require network access.
 2. Check both archives, feed order, the first 5 essays on each home page, search membership and anchors. Each excerpt must fit in one index block of its essay. Check navigation, reciprocal translations, canonical URLs, sitemap, structured dates, image dimensions and contrast. Inspect the [font binary](blog-subset.md).

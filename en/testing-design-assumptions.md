@@ -25,4 +25,4 @@ This is a proposed comparison. No user study took place.
 
 - [How can AI suggest edits in context?](penn.md) · Check preview, discussion and acceptance in Penn.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

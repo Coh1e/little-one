@@ -170,7 +170,7 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 跨会话用作者指定的原讨论、现稿和已有约定重新核对。需要长期沿用时，可以请作者确认一条带范围的约定，注明出处、例外和何时重看。未经同意不另建作者档案、不读取全库历史、不承诺自动记住。讨论留在原处就能为下次提供依据。
 
 
-## 从神谕了解 Penn
+## 从瓶中小人的笔记了解 Penn
 
 复核发行版时查[0.21.18 手册](https://github.com/Coh1e/penn/blob/5113b88000bd1ae59b6ca430800f19d517a8d3bb/docs/guide.md)，再按任务查对应版本的说明。只问用法时，用公开示例回答即可。无需访问本地库。没有文件访问或命令执行能力时，说明限制，不声称已安装或写回。
 
@@ -186,4 +186,4 @@ node scripts/review.cjs list "<作品目录>" "<相对文稿路径>" --all
 
 [如何检验设计假设？](testing-design-assumptions.md) 比较试读两个结尾的操作成本。[如何保护后续修改？](preserving-later-edits.md) 核对采纳前发生的改动。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

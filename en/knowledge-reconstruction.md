@@ -16,4 +16,4 @@ If removing code forces another person to rediscover quoting, path or process bo
 
 Hide the implementation. Explain the choice most likely to go wrong. Then hide the new rule. Can old evidence still expose a wrong choice? If both checks work, stop for now. Split a note when a decision deserves independent reference or revision.
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

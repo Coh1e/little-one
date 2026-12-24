@@ -36,4 +36,4 @@ The www-editor browser bridge uses Emscripten 7.0.5. The Node test checks one co
 - [When are two files the same?](file-identity.md) Composition boundaries distinguish input actions. If you copy the saved file, which records can follow the content?
 - [How can automation preserve a manual action?](automation-feedback-loops.md) Equal text or paths do not identify a repeated action.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

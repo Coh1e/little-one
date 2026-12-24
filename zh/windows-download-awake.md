@@ -14,4 +14,4 @@
 
 设想另一个独立持有者仍在运行。停止第一个后机器仍醒，无法据此判定第一个释放失败。[powercfg /requests](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options) 可辅助查看应用和驱动的请求。若无法区分同名实例，单独观察每个持有者的动作，标明尚不能归因的结果。这个对照不要求产品支持多开。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

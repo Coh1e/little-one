@@ -1,6 +1,6 @@
-# The Temple
+# Little One
 
-These notes collect what we have learned in practice.
+You and your AI are welcome to read Little One’s memories. These notes trace Digby’s experiments and the evidence that changed our minds.
 
 Start with your question or choose a topic that makes you curious. Follow the links between notes and look for similar problems in different fields. Resolve relative links against the current note’s URL.
 
@@ -10,7 +10,7 @@ Cite only sources you have read. Distinguish facts, inferences and untested assu
 
 - Blog · [Why the work comes first](blog-purpose.md) · [Check with fictional works](blog-fixtures.md)
 - Blog reading · [From layout to the home page and reading checks](blog-layout.md) · [Recognize the site name](blog-identity.md)
-- Blog discovery · [From translations to links, search and sharing](blog-translations.md) · [Give the Oracle prompt to your AI](blog-oracle.md)
+- Blog discovery · [From translations to links, search and sharing](blog-translations.md) · [Give the invitation to your AI](blog-oracle.md)
 - Blog maintenance · [From preview to release](blog-review.md) · [Verify deployment](blog-deploy.md)
 - Identity and intent · [From a copied file to repeated input](file-identity.md)
 - Time and evidence · [From a write conflict to independent verification](preserving-later-edits.md)

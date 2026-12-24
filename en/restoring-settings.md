@@ -23,4 +23,4 @@ The project guides specify the procedure and expected results. No tests were rer
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Before restoring terminal settings, locate configuration separately from history and data accumulated since deployment.
 - [How can CMD show only five system details at startup?](cmd-fastfetch.md) Try the fastfetch field list as a test case. Change one field after deployment and see whether recovery preserves that choice.
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

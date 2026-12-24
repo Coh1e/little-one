@@ -14,4 +14,4 @@ Exit → sleep or resume → low or unknown power → request failure → expiry
 
 Take the first observed match in that cycle. Removing the timer drops timing and expiry only. The [old low-power and expiry collision](unsleep-observations.md) checks this ordering. The final stopped state alone cannot distinguish the two orders.
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

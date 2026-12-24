@@ -14,4 +14,4 @@ Choose the implementation when a reversible per-user solution meets the need. If
 
 For a complex task, write down commitments, exclusions and a case that separates two interpretations. Have a reviewer read the original words, environment and [historical evidence](independent-evidence.md) first. Ask what is missing before comparing commitments. Keep one-off choices local to the task. See [what survives a rewrite](knowledge-reconstruction.md).
 
-[↩ The Temple](README.md)
+[↩ Little One](README.md)

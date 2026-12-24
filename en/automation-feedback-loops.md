@@ -26,4 +26,4 @@ This example illustrates the decision. No test ran on a real inbox.
 - [How can an editor commit an IME result once?](ime-single-commit.md) Two moves can share a path. How can entering 好 twice expose the same mistake in an editor?
 - [What if success arrives after cancellation?](late-success-after-cancellation.md) Even if the notification is yours, the user may have cancelled. What should you do if the request already took effect?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

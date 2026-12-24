@@ -29,4 +29,4 @@ The www-editor report records backlink removal and recovery on Windows and WSL U
 - [Does a package contain the intended release?](verifying-release-packages.md) A local link works. Will it still open if a translation is missing from the package? Check the extracted files.
 - [Which index results can you reuse for unchanged notes?](refreshing-backlinks.md) Adding a namesake leaves the source text intact. Which parsed data can stay and which links need a new decision?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

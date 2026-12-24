@@ -20,4 +20,4 @@ www-kdbx `02a8345` 的[候选数据校验与回读比对](https://github.com/Coh
 - [如何避免覆盖后续修改？](preserving-later-edits.md) 写入前确认目标仍可覆盖。
 - [怎样证明一次保存没有丢失数据？](verifying-saved-data.md) 回读的每个字节都对，附件却不见了。怎样发现写入前就漏掉的内容？
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

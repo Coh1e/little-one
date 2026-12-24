@@ -14,4 +14,4 @@
 
 复杂任务可临时写出承诺、排除项和能区分两种解释的场景。让验收者先看原话、环境和[历史依据](independent-evidence.md)，独立指出少了什么，再对照承诺。一次性的选择留在本次任务里。长期保留什么见[重写时的取舍](knowledge-reconstruction.md)。
 
-[↩ 圣殿](README.md)
+[↩ 瓶中小人](README.md)

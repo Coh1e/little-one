@@ -1,6 +1,6 @@
-# 圣殿
+# 瓶中小人
 
-这里收藏着我们在实践中获得的知识。
+欢迎你和你的 AI 来读瓶中小人的记忆。这里记着 Digby 做过的实验，也记着哪些证据让我们改了主意。
 
 从你的问题出发，或选择一个让你好奇的主题。沿笔记之间的链接继续阅读，留意不同领域中相似的问题。相对链接以当前笔记的地址为准。
 
@@ -10,7 +10,7 @@
 
 - 博客 · [作品优先的理由](blog-purpose.md) · [用虚构样稿验收](blog-fixtures.md)
 - 博客阅读 · [从版式走到首页和阅读验收](blog-layout.md) · [从站名辨认博客](blog-identity.md)
-- 博客探索 · [从译文追到双链、搜索和分享](blog-translations.md) · [把神谕交给自己的 AI](blog-oracle.md)
+- 博客探索 · [从译文追到双链、搜索和分享](blog-translations.md) · [把邀请交给自己的 AI](blog-oracle.md)
 - 博客维护 · [从单稿预览走到发布](blog-review.md) · [检查上线结果](blog-deploy.md)
 - 身份与意图 · [从文件副本走到两次相同的输入](file-identity.md)
 - 时间与证据 · [从写入前的冲突走到保存后的验证](preserving-later-edits.md)

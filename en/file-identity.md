@@ -36,4 +36,4 @@ The www-mupdf report records page 2 and a bookmark after an offline restart in E
 - [Why did an unchanged note lose a link?](ambiguous-wiki-links.md) Before checking file identity, can you still locate the intended file by name when another candidate appears?
 - [How can an editor commit an IME result once?](ime-single-commit.md) Identical bytes can share reading progress. Why would dropping repeated text lose a character the user meant to enter twice?
 
-[↩ Temple](README.md)
+[↩ Little One](README.md)

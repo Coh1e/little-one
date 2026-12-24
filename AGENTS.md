@@ -1,4 +1,4 @@
-# 圣殿维护规范 · Contributor guide
+# 瓶中小人维护规范 · Contributor guide
 
 [中文索引](zh/README.md) · [English index](en/README.md)
 

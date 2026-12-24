@@ -2,7 +2,7 @@
 
 ## Product requirements
 
-The author chooses the work, language and revision to release. Preview, permission to publish and successful deployment are separate states. Readers use the site. The Temple ships independently. The blog repository on GitHub tracks implementation versions. The [definition in the Temple](blog-purpose.md) sets the product requirements.
+The author chooses the work, language and revision to release. Preview, permission to publish and successful deployment are separate states. Readers use the site. Little One ships independently. The blog repository on GitHub tracks implementation versions. The [definition in Little One](blog-purpose.md) sets the product requirements.
 
 ## Current implementation
 
@@ -13,9 +13,9 @@ The author chooses the work, language and revision to release. Preview, permissi
 
 ## Routes and failure
 
-Redirect the root to /zh/ with 302. Copy the Chinese 404 page to the root 404.html. Unknown paths must return an error status. Redirect /wiki and /wiki/ to the Chinese Temple entry with 301. Map existing language entries, old topic slugs and .html paths to Markdown in the same language first. Use /wiki/* last to pass remaining paths to raw files on the main branch of the Temple. The old /AGENTS.md also has a migration rule. Do not assume every new short path exists.
+Redirect the root to /zh/ with 302. Copy the Chinese 404 page to the root 404.html. Unknown paths must return an error status. Redirect /wiki and /wiki/ to the Chinese Little One entry with 301. Map existing language entries, old topic slugs and .html paths to Markdown in the same language first. Use /wiki/* last to pass remaining paths to raw files on the main branch of Little One. The old /AGENTS.md also has a migration rule. Do not assume every new short path exists.
 
-Keep Temple snapshots out of public. On failure or mismatch report the visible version and unchecked items. Keep approved work. Rollback or republication requires authorization.
+Keep Little One snapshots out of public. On failure or mismatch report the visible version and unchecked items. Keep approved work. Rollback or republication requires authorization.
 
 ## Rebuild checks
 
