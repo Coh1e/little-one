@@ -36,7 +36,9 @@ In a new conversation, start with memory and project documents. If gaps remain, 
 
 ## 本地查阅 · Local lookup
 
-直接用 Obsidian 打开仓库，或浏览 [全部问题](zh/INDEX.md) · [All questions](en/INDEX.md)。无需数据库文件。Open this folder as a vault or follow the Markdown links.
+你可以用 Obsidian 将仓库作为知识库打开，自由探索笔记之间的联系，也可以直接浏览[全部问题](zh/INDEX.md)。无需数据库文件。
+
+You can open this repository as a vault in Obsidian to explore connections between notes, or browse [all questions](en/INDEX.md) directly. No database file is required.
 
 可选命令使用 Node.js 24 的内存 SQLite。每次从当前 Markdown 构建，按路径排序。find 对标题、文件名和正文做字面子串匹配，每篇只返回第一处。in 和 out 只沿当前语言主题的显式链接查询。Optional Node.js 24 commands rebuild an in-memory index from the current files. Search returns the first literal match per note. Graph queries follow explicit links from topics in the selected language.
 

@@ -4,7 +4,9 @@
 
 ## 入口与写入边界
 
-直接用 Obsidian 打开仓库。主题按语言平铺，中文为源，英文由 AI 生成，对照意图、数值、失败分支、反例和证据后入库。文件名稳定，链接使用标准相对路径。标题、语言和反链由工具推导。其他属性仅在需要时补充。保留原始依据，区分事实、偏好和历史经验。
+仓库按 Obsidian 可直接打开的知识库组织，供人类浏览和探索。AI 直接操作 Markdown 文件，无需启动 Obsidian。
+
+主题按语言平铺，中文为源，英文由 AI 生成，对照意图、数值、失败分支、反例和证据后入库。文件名稳定，链接使用标准相对路径。标题、语言和反链由工具推导。其他属性仅在需要时补充。保留原始依据，区分事实、偏好和历史经验。
 
 普通检索只读。写入前必须使用 [.agents/skills/wiki/SKILL.md](.agents/skills/wiki/SKILL.md)，展示候选差异、行为影响、验证和未验项。未经人类明确确认，不写入正式工作树。提交和发布另需授权。
 
@@ -27,6 +29,8 @@ zh/README.md 和 en/README.md 保留人工漫游入口。目录由 tools/index.m
 仅在获准维护时编辑。仓库全部公开。只收录可公开的证据和可独立验证的示例。在候选副本生成双语目录。提交前核对差异。可运行 node check.mjs 检查结构。
 
 ## Editing
+
+Organize the repository so people can open it as a vault in Obsidian and explore the notes. AI agents work directly with Markdown files. They do not need to start Obsidian.
 
 Edit only when authorized. All files are public. Use one note per question. Include conditions, evidence, checks and counterexamples. Explain related links. Use consistent terms and short sentences. Match claims, limits and links across languages. Update both indexes. Review the diff and optionally run node check.mjs.
 
