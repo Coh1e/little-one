@@ -20,6 +20,6 @@
 
 验证时，Alt+F 选中中文文件后在原会话定位成功。Alt+R 显示同一文件的多行命中，取消后仍停在原位置。保留 Ctrl+F 的原生翻页功能。删除 broot 前检查共享预览入口能否独立工作。原生入口只负责启动 lf，助手和 Clink 脚本需要单独恢复。
 
-使用 [配置模板](../shared/lfrc.in) 时把 @OPT@ 替换成用正斜杠表示的 lf 安装目录。本例安装目录不含空格。将 lf.exe、用 MinGW GCC 的 -municode 编译的 lf-preview.exe 和用 .NET Framework csc 编译的 [lf-action.exe](../shared/lf-action.cs) 放在用户 .local/opt/lf 下。[Clink 脚本](../shared/lf.lua)放在实际扫描的脚本目录中。重开 CMD。检查中文、空格、&、拒绝覆盖和搜索取消。未在所有终端或网络路径上验证。
+个人配置严禁硬编码绝对路径。直接使用[配置模板](../shared/lfrc.in)。将 lf.exe、用 MinGW GCC 的 -municode 编译的 lf-preview.exe 和用 .NET Framework csc 编译的 [lf-action.exe](../shared/lf-action.cs) 放在用户 .local/opt/lf 下。为两个助手在 PATH 中的 .local/bin 建立相对目标入口。分别运行 `where.exe lf-preview.exe` 和 `where.exe lf-action.exe`。若找不到命令或首项不符，先修正入口或 PATH。再验证文件预览和搜索。[Clink 脚本](../shared/lf.lua)放在实际扫描的脚本目录中。重开 CMD。检查中文、空格、&、拒绝覆盖和搜索取消。未在所有终端或网络路径上验证。
 
 [↩ 瓶中小人](README.md)
