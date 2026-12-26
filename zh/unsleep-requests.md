@@ -1,6 +1,6 @@
 # 勾选常亮后，屏幕为什么仍可能熄灭？
 
-把人的选择、在途申请、已确认的请求和实际效果分开。按[旧版行为](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/design/behavior.md)，只有[会话](unsleep-session.md)活跃、已选常亮、确认目标会话解锁、系统防睡已生效、屏幕请求既未生效也不在途时，才申请一次常亮。
+把人的选择、在途申请、已确认的请求和实际效果分开。按旧版行为，只有[会话](unsleep-session.md)活跃、已选常亮、确认目标会话解锁、系统防睡已生效、屏幕请求既未生效也不在途时，才申请一次常亮。
 
 锁屏或锁态未知时只撤常亮，保留选择、系统请求和期限。取消勾选还要清除选择。解锁时重新判断。在途时取消再勾选也不重复申请。已选但未施加时显示未生效。[会话通知](https://learn.microsoft.com/en-us/windows/win32/termserv/wm-wtssession-change)带会话标识。其他会话解锁不能证明目标已解锁。
 

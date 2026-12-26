@@ -27,8 +27,18 @@ Unsleep 分别请求系统防休眠和屏幕常亮。让系统防休眠先生效
 
 ## 来源与证据
 
-- Unsleep `0c580ec` · [请求状态与故障规则](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/design/behavior.md#L24-L64)、[结果处理与释放判断](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/src/core/model.c#L450-L521)和 [Windows 调用](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/src/win32/app.c#L312-L360)。
-- [锁屏用例](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/tests/test_c4_lock_sleep.c#L107-L128)和[停止用例](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/tests/test_c5_failure.c#L249-L269)手动注入迟到的结果，检查模型排出的动作。该版 Windows 实现同步回填调用结果。[项目记录](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/plan/README.md#L5-L14)中实机电源行为仍待复验，不能由模型测试推断 Windows 实际发生过相同时序。
+Unsleep `0c580ec` 的模型测试手动注入常亮申请的迟到成功。锁屏用例要求只撤常亮，保留系统防睡。手停用例要求停止时全撤一次，迟到成功时再全撤一次，会话仍停止。
+
+该版 Windows 实现调用 `SetThreadExecutionState`，同步回填结果。
+
+- 防睡并常亮用 `ES_CONTINUOUS | ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED`。
+- 仅撤常亮用 `ES_CONTINUOUS | ES_SYSTEM_REQUIRED`。
+- 全撤用 `ES_CONTINUOUS`。
+
+仅撤常亮会重新申请系统防睡。因此，若动作排队后会话已停止，执行时改为全撤。
+
+模型测试不能证明 Windows 实机发生过相同时序。项目记录显示，v1.0.0 的实机电源行为仍待复验。真实电池设备上的插拔电、合盖和 Modern Standby 均未验证。
+
 - www-kdbx `02a8345` · [关闭视图和丢弃过期列表结果](https://github.com/Coh1e/www-kdbx/blob/02a83453b166b4c3343f7d8610bcd1e4adae831f/c/web/vault_io.c#L86-L112)。收录时核对了以上实现和用例，未重跑测试。
 
 ## 关联

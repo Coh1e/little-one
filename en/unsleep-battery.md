@@ -1,6 +1,6 @@
 # Which power states permit Unsleep to run?
 
-The old product protected battery life when power information was insufficient. Take the first match in the [original design](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/design/behavior.md). On denial, refuse to start or stop immediately if active.
+The old product protected battery life when power information was insufficient. Take the first match in the original design. On denial, refuse to start or stop immediately if active.
 
 | Condition | Result |
 | --- | --- |

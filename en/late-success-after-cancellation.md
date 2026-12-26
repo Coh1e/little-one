@@ -27,14 +27,20 @@ Distinguish stopping, confirming release of this holder’s share and releasing 
 
 ## Evidence
 
-The Unsleep model tests inject late results. The cited Windows code reports results synchronously. Actual power behavior still needs a device test. The www-kdbx example covers only a view update. No tests were rerun for this review.
+The Unsleep model tests at `0c580ec` injected a late display success. The lock test required a display-only release with sleep prevention still active. The manual stop test required one full release at stop and another on late success. The session had to stay stopped.
 
-- [unsleep / docs/design/behavior.md#L24-L64](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/design/behavior.md#L24-L64)
-- [unsleep / src/core/model.c#L450-L521](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/src/core/model.c#L450-L521)
-- [unsleep / src/win32/app.c#L312-L360](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/src/win32/app.c#L312-L360)
-- [unsleep / tests/test_c4_lock_sleep.c#L107-L128](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/tests/test_c4_lock_sleep.c#L107-L128)
-- [unsleep / tests/test_c5_failure.c#L249-L269](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/tests/test_c5_failure.c#L249-L269)
-- [unsleep / docs/plan/README.md#L5-L14](https://github.com/Coh1e/unsleep/blob/0c580ec6ac28bf5464b462ecb0e848a8e649d4a4/docs/plan/README.md#L5-L14)
+The Windows implementation called `SetThreadExecutionState` and reported the result synchronously.
+
+- Prevent sleep and keep the display on with `ES_CONTINUOUS | ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED`.
+- Release only the display request with `ES_CONTINUOUS | ES_SYSTEM_REQUIRED`.
+- Release both requests with `ES_CONTINUOUS`.
+
+A display-only release requests sleep prevention again. If the session stopped after queuing, the implementation released both requests at execution time.
+
+The model tests cannot show that the same sequence occurred on Windows. Project records show that power behavior on a device still needed a retest for v1.0.0. Changes between AC and battery power, lid closure and Modern Standby were unverified on battery-equipped devices.
+
+The www-kdbx example covers only a view update. No tests were rerun for this review.
+
 - [www-kdbx / c/web/vault_io.c#L86-L112](https://github.com/Coh1e/www-kdbx/blob/02a83453b166b4c3343f7d8610bcd1e4adae831f/c/web/vault_io.c#L86-L112)
 
 ## Related
