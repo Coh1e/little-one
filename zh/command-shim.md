@@ -12,6 +12,21 @@
 
 历史记录覆盖 GCC 和 TinyCC 下的参数、管道、退出码与环境覆盖。重建后另测空参数、带空格路径、父进程环境不变和目标缺失。
 
+## 如何重建一组 Windows 入口？
+
+[入口清单](../shared/shims.json)记录一次 Windows 布局中的 40 个通用入口（含 lf）。每项保存命令名、相对目标以及必要的固定参数或环境缺省值。仅从标记读取目标会遗漏 emcc、send2trash 和 trash 的前置参数，也会遗漏 bat 与 zig 的目录变量。更改入口后同步清单。
+
+在仓库根目录运行构建工具。需要 Node.js 和可独立运行的 MinGW GCC。先找到实际编译器，避免依赖待恢复的 gcc 入口。按本机布局调整编译器路径。第一条生成全部入口及独立的[原生预览程序](native-preview.md)。第二条只重建 bat。
+
+```powershell
+node tools/build-shims.mjs ./new-bin "$HOME/.local/opt/mingw-winlibs/bin/gcc.exe"
+node tools/build-shims.mjs ./one-bin "$HOME/.local/opt/mingw-winlibs/bin/gcc.exe" bat.exe
+```
+
+输出目录必须尚不存在。先检查每个相对目标能否从计划中的 bin 目录到达。核对现有文件和手改后再部署。构建工具不安装依赖，也不写入在用目录。普通程序、脚本、Emacs 专用启动器和 lf 专用助手不属于这 40 项。
+
+新增的 lf 入口已单独重建，在相对安装布局中执行版本查询返回 r42。原有 39 项用测试程序代替目标，对照原入口和重建入口。两组共通过 86 次测试，覆盖空参数、中文、引号、末尾反斜杠、管道、退出码和目录变量的缺省、覆盖与回退。另测所有入口的目标缺失分支。新版统一写入 add-pkg 标记。验收行为，不要求旧版二进制或诊断文字相同。
+
 ## 依据
 
 README.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:README.md`) · SKILL.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:.agents/skills/win-manage-pkg/SKILL.md`)
@@ -19,3 +34,4 @@ README.md (本地备份 `workstation a9f3b2dbf6ad66dfef0a802e0d56e7af548c8783:RE
 ## 关联
 
 - [核对 PATH 优先级](portable-home.md)
+- [排查 Clink 预览](clink-search.md)。单独复制 bat 的入口曾导致目标启动失败。换成实际程序后，同一文本测试通过。隔离测试应保留相对目录结构，或明确使用实际程序。

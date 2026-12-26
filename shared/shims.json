@@ -1,0 +1,170 @@
+[
+  {
+    "name": "7z.exe",
+    "target": "../opt/7zip/7z.exe"
+  },
+  {
+    "name": "ar.exe",
+    "target": "../opt/mingw-winlibs/bin/ar.exe"
+  },
+  {
+    "name": "bat.exe",
+    "target": "../opt/bat/bat.exe",
+    "variable": "BAT_CONFIG_DIR",
+    "dir": "bat"
+  },
+  {
+    "name": "cat.exe",
+    "target": "../opt/git/usr/bin/cat.exe"
+  },
+  {
+    "name": "clangd.exe",
+    "target": "../opt/clangd/bin/clangd.exe"
+  },
+  {
+    "name": "cmake.exe",
+    "target": "../opt/mingw-winlibs/bin/cmake.exe"
+  },
+  {
+    "name": "cp.exe",
+    "target": "../opt/git/usr/bin/cp.exe"
+  },
+  {
+    "name": "ctest.exe",
+    "target": "../opt/mingw-winlibs/bin/ctest.exe"
+  },
+  {
+    "name": "cut.exe",
+    "target": "../opt/git/usr/bin/cut.exe"
+  },
+  {
+    "name": "du.exe",
+    "target": "../opt/git/usr/bin/du.exe"
+  },
+  {
+    "name": "emacs.exe",
+    "target": "../opt/emacs/bin/emacs.exe"
+  },
+  {
+    "name": "emacsclient.exe",
+    "target": "../opt/emacs/bin/emacsclient.exe"
+  },
+  {
+    "name": "emcc.exe",
+    "target": "../opt/emscripten/python/python.exe",
+    "args": "-B -X utf8 -m emcc"
+  },
+  {
+    "name": "fastfetch.exe",
+    "target": "../opt/fastfetch/fastfetch.exe"
+  },
+  {
+    "name": "g++.exe",
+    "target": "../opt/mingw-winlibs/bin/g++.exe"
+  },
+  {
+    "name": "gcc-ar.exe",
+    "target": "../opt/mingw-winlibs/bin/gcc-ar.exe"
+  },
+  {
+    "name": "gcc-ranlib.exe",
+    "target": "../opt/mingw-winlibs/bin/gcc-ranlib.exe"
+  },
+  {
+    "name": "gcc.exe",
+    "target": "../opt/mingw-winlibs/bin/gcc.exe"
+  },
+  {
+    "name": "gdb.exe",
+    "target": "../opt/mingw-winlibs/bin/gdb.exe"
+  },
+  {
+    "name": "git-bash.exe",
+    "target": "../opt/git/git-bash.exe"
+  },
+  {
+    "name": "git.exe",
+    "target": "../opt/git/cmd/git.exe"
+  },
+  {
+    "name": "gpg.exe",
+    "target": "../opt/git/usr/bin/gpg.exe"
+  },
+  {
+    "name": "gsort.exe",
+    "target": "../opt/git/usr/bin/sort.exe"
+  },
+  {
+    "name": "head.exe",
+    "target": "../opt/git/usr/bin/head.exe"
+  },
+  {
+    "name": "lf.exe",
+    "target": "../opt/lf/lf.exe"
+  },
+  {
+    "name": "ls.exe",
+    "target": "../opt/git/usr/bin/ls.exe"
+  },
+  {
+    "name": "make.exe",
+    "target": "../opt/mingw-winlibs/bin/make.exe"
+  },
+  {
+    "name": "mingw32-make.exe",
+    "target": "../opt/mingw-winlibs/bin/mingw32-make.exe"
+  },
+  {
+    "name": "mv.exe",
+    "target": "../opt/git/usr/bin/mv.exe"
+  },
+  {
+    "name": "ninja.exe",
+    "target": "../opt/mingw-winlibs/bin/ninja.exe"
+  },
+  {
+    "name": "ranlib.exe",
+    "target": "../opt/mingw-winlibs/bin/ranlib.exe"
+  },
+  {
+    "name": "send2trash.exe",
+    "target": "../opt/send2trash/python.exe",
+    "args": "-B -m send2trash"
+  },
+  {
+    "name": "sh.exe",
+    "target": "../opt/git/bin/sh.exe"
+  },
+  {
+    "name": "tail.exe",
+    "target": "../opt/git/usr/bin/tail.exe"
+  },
+  {
+    "name": "touch.exe",
+    "target": "../opt/git/usr/bin/touch.exe"
+  },
+  {
+    "name": "trash.exe",
+    "target": "../opt/send2trash/python.exe",
+    "args": "-B -m send2trash"
+  },
+  {
+    "name": "uniq.exe",
+    "target": "../opt/git/usr/bin/uniq.exe"
+  },
+  {
+    "name": "wc.exe",
+    "target": "../opt/git/usr/bin/wc.exe"
+  },
+  {
+    "name": "windres.exe",
+    "target": "../opt/mingw-winlibs/bin/windres.exe"
+  },
+  {
+    "name": "zig.exe",
+    "target": "../opt/zig/zig.exe",
+    "variable": "ZIG_GLOBAL_CACHE_DIR",
+    "dir": "zig",
+    "cache": true
+  }
+]

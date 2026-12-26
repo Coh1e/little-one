@@ -56,6 +56,8 @@ In an isolated Windows CMD session, Clink scanned the same extension in two loca
 
 If fzf previews are enabled, check the candidate path type first. List the entries for a directory. Show the content for a text file. Do not pass a directory to a text reader. This distinction restored directory previews in that session. Retest with Chinese paths that contain spaces. Use Ctrl+T to check file selection. Use Alt+C to check directory previews and navigation.
 
+On Windows, fzf and lf can share one native preview command. Use fd for directories, bat for text, chafa for images and 7-Zip for archive listings. Pass the matching line number to bat to highlight the line. Test a Chinese path with spaces and an ampersand. Check [how a shim resolves its target](command-shim.md), then check Clink and the restore manifest for references to the old script.
+
 ## Evidence
 
 This example comes from a terminal setup the author used. An isolated session covered extension loading and directory previews. The full setup was not retested on a fresh installation.
@@ -65,5 +67,9 @@ This example comes from a terminal setup the author used. An isolated session co
 - [Why does Ctrl+T do nothing in CMD after a Scoop install?](cmd-clink-scoop.md) Distinguish an empty picker from an unresponsive shortcut.
 - [How can CMD keep configuration, history and data separate?](windows-cmd-clink-xdg.md) Check the Clink script path if shortcuts fail.
 - [How can Clink show the prompt below the current path?](clink-prompt.md) If Ctrl+R fails, compare it with a custom prompt in the same directory. A working prompt only confirms that its own script loaded.
+
+- [Return from fzf to lf](lf-workflow.md). Distinguish a matching line from a file node in the tree.
+
+See [native preview](native-preview.md) to rebuild and test the external viewer.
 
 [↩ Little One](README.md)

@@ -1,0 +1,16 @@
+# Native movement, directory previews and za remain unchanged.
+set ratios 1:2:3
+set preview
+set nopreload
+set nodirpreviews
+set previewer "@OPT@/lf-preview.exe"
+set shellopts /d
+set scrolloff 3
+map <a-f> $@OPT@/lf-action.exe fd
+map <a-r> $@OPT@/lf-action.exe rg
+map <a-enter> $@OPT@/lf-action.exe here
+map zp $@OPT@/lf-action.exe pack
+map zx $@OPT@/lf-action.exe unpack
+map zd $@OPT@/lf-action.exe dest
+map zl $@OPT@/lf-action.exe list
+map <c-m> $@OPT@/lf-action.exe here
